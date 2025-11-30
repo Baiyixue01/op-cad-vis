@@ -1,0 +1,810 @@
+[
+  {
+    "Sketch-Extrude pair 0": {
+      "origin": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "operation": 1,
+      "type": 0,
+      "extent_one": 0.14352682248760334,
+      "extent_two": -0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Line",
+            "start": [
+              0.5971128053415449,
+              -0.11269401534835609
+            ],
+            "end": [
+              -0.2750000000000001,
+              -0.11269401534835609
+            ]
+          },
+          {
+            "type": "Line",
+            "start": [
+              -0.2750000000000001,
+              -0.11269401534835609
+            ],
+            "end": [
+              -0.2750000000000001,
+              -0.1306940153483562
+            ]
+          },
+          {
+            "type": "Line",
+            "start": [
+              -0.2750000000000001,
+              -0.1306940153483562
+            ],
+            "end": [
+              0.5971128053415449,
+              -0.13069401534835606
+            ]
+          },
+          {
+            "type": "Line",
+            "start": [
+              0.5971128053415449,
+              -0.13069401534835606
+            ],
+            "end": [
+              0.5971128053415449,
+              -0.11269401534835609
+            ]
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Sketch-Extrude pair 1": {
+      "origin": [
+        -0.0,
+        -0.11269401534835609,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 2,
+      "type": 0,
+      "extent_one": -0.32,
+      "extent_two": 0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              0.48250000000000065,
+              -0.028000000000000073
+            ],
+            "radius": 0.00425
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Sketch-Extrude pair 2": {
+      "origin": [
+        -0.0,
+        -0.11269401534835609,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 2,
+      "type": 0,
+      "extent_one": -0.32,
+      "extent_two": 0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              0.48250000000000065,
+              -0.06600000000000007
+            ],
+            "radius": 0.00425
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Sketch-Extrude pair 3": {
+      "origin": [
+        -0.0,
+        -0.11269401534835609,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 2,
+      "type": 0,
+      "extent_one": -0.02,
+      "extent_two": 0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              0.25250000000000067,
+              -0.06600000000000003
+            ],
+            "radius": 0.00425
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Sketch-Extrude pair 4": {
+      "origin": [
+        -0.0,
+        -0.11269401534835609,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 2,
+      "type": 0,
+      "extent_one": -0.02,
+      "extent_two": 0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              0.02250000000000063,
+              -0.028000000000000032
+            ],
+            "radius": 0.00425
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Sketch-Extrude pair 5": {
+      "origin": [
+        -0.0,
+        -0.11269401534835609,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 2,
+      "type": 0,
+      "extent_one": -0.02,
+      "extent_two": 0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              0.25250000000000067,
+              -0.028000000000000032
+            ],
+            "radius": 0.00425
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Sketch-Extrude pair 6": {
+      "origin": [
+        -0.0,
+        -0.11269401534835609,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 2,
+      "type": 0,
+      "extent_one": -0.02,
+      "extent_two": 0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              0.02250000000000063,
+              -0.06600000000000003
+            ],
+            "radius": 0.00425
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Sketch-Extrude pair 7": {
+      "origin": [
+        -0.0,
+        -0.11269401534835609,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 2,
+      "type": 0,
+      "extent_one": -0.02,
+      "extent_two": 0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              -0.2074999999999994,
+              -0.06600000000000003
+            ],
+            "radius": 0.00425
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Sketch-Extrude pair 8": {
+      "origin": [
+        -0.0,
+        -0.11269401534835609,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 2,
+      "type": 0,
+      "extent_one": -0.02,
+      "extent_two": 0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              -0.2074999999999994,
+              -0.028000000000000032
+            ],
+            "radius": 0.00425
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Sketch-Extrude pair 9": {
+      "origin": [
+        -0.0,
+        -0.11269401534835609,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 2,
+      "type": 0,
+      "extent_one": -0.008,
+      "extent_two": 0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              0.02250000000000063,
+              -0.06600000000000003
+            ],
+            "radius": 0.00725
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Sketch-Extrude pair 10": {
+      "origin": [
+        -0.0,
+        -0.11269401534835609,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 2,
+      "type": 0,
+      "extent_one": -0.008,
+      "extent_two": 0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              -0.2074999999999994,
+              -0.028000000000000032
+            ],
+            "radius": 0.00725
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Sketch-Extrude pair 11": {
+      "origin": [
+        -0.0,
+        -0.11269401534835609,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 2,
+      "type": 0,
+      "extent_one": -0.008,
+      "extent_two": 0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              0.48250000000000065,
+              -0.028000000000000073
+            ],
+            "radius": 0.00725
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Sketch-Extrude pair 12": {
+      "origin": [
+        -0.0,
+        -0.11269401534835609,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 2,
+      "type": 0,
+      "extent_one": -0.008,
+      "extent_two": 0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              0.25250000000000067,
+              -0.06600000000000003
+            ],
+            "radius": 0.00725
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Sketch-Extrude pair 13": {
+      "origin": [
+        -0.0,
+        -0.11269401534835609,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 2,
+      "type": 0,
+      "extent_one": -0.008,
+      "extent_two": 0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              0.48250000000000065,
+              -0.06600000000000007
+            ],
+            "radius": 0.00725
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Sketch-Extrude pair 14": {
+      "origin": [
+        -0.0,
+        -0.11269401534835609,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 2,
+      "type": 0,
+      "extent_one": -0.008,
+      "extent_two": 0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              -0.2074999999999994,
+              -0.06600000000000003
+            ],
+            "radius": 0.00725
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Sketch-Extrude pair 15": {
+      "origin": [
+        -0.0,
+        -0.11269401534835609,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 2,
+      "type": 0,
+      "extent_one": -0.008,
+      "extent_two": 0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              0.02250000000000063,
+              -0.028000000000000032
+            ],
+            "radius": 0.00725
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Sketch-Extrude pair 16": {
+      "origin": [
+        -0.0,
+        -0.11269401534835609,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 2,
+      "type": 0,
+      "extent_one": -0.008,
+      "extent_two": 0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              0.25250000000000067,
+              -0.028000000000000032
+            ],
+            "radius": 0.00725
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Sketch-Extrude pair 17": {
+      "origin": [
+        2.0797123968904652e-17,
+        -0.13069401534835615,
+        -0.0
+      ],
+      "normal": [
+        1.591283572814816e-16,
+        -1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        1.591283572814816e-16,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "operation": 2,
+      "type": 0,
+      "extent_one": -0.026,
+      "extent_two": 0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              0.3671128053415449,
+              0.069
+            ],
+            "radius": 0.015
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "properties": {
+      "bounding_box": {
+        "max_point": {
+          "z": 0.14352682248760334,
+          "x": 0.5971128053415449,
+          "y": -0.11269401534835609
+        },
+        "min_point": {
+          "z": 0.0,
+          "x": -0.2750000000000001,
+          "y": -0.13069401534835606
+        }
+      }
+    }
+  }
+]

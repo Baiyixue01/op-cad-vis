@@ -1,0 +1,60 @@
+[
+  {
+    "Sketch-Extrude pair 0": {
+      "origin": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 1,
+      "type": 0,
+      "extent_one": 0.6,
+      "extent_two": -0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              0.0,
+              0.0
+            ],
+            "radius": 0.0125
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "properties": {
+      "bounding_box": {
+        "max_point": {
+          "z": 0.0125,
+          "x": 0.0125,
+          "y": 0.6
+        },
+        "min_point": {
+          "z": -0.0125,
+          "x": -0.0125,
+          "y": 0.0
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,3390 @@
+solid 
+ facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  1.200000e-02  3.335698e-03  4.796010e-04
+     vertex  1.200000e-02  0.000000e+00  0.000000e+00
+     vertex  1.200000e-02  3.370000e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  1.200000e-02  4.796010e-04  3.335698e-03
+     vertex  1.200000e-02  2.063530e-19  3.370000e-03
+     vertex  1.200000e-02  0.000000e+00  0.000000e+00
+   endloop
+ endfacet
+ facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  1.200000e-02  3.233491e-03  9.494387e-04
+     vertex  1.200000e-02  0.000000e+00  0.000000e+00
+     vertex  1.200000e-02  3.335698e-03  4.796010e-04
+   endloop
+ endfacet
+ facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  1.200000e-02  9.494387e-04  3.233491e-03
+     vertex  1.200000e-02  4.796010e-04  3.335698e-03
+     vertex  1.200000e-02  0.000000e+00  0.000000e+00
+   endloop
+ endfacet
+ facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  1.200000e-02  3.065460e-03  1.399949e-03
+     vertex  1.200000e-02  0.000000e+00  0.000000e+00
+     vertex  1.200000e-02  3.233491e-03  9.494387e-04
+   endloop
+ endfacet
+ facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  1.200000e-02  1.399949e-03  3.065460e-03
+     vertex  1.200000e-02  9.494387e-04  3.233491e-03
+     vertex  1.200000e-02  0.000000e+00  0.000000e+00
+   endloop
+ endfacet
+ facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  1.200000e-02  1.821960e-03  2.835024e-03
+     vertex  1.200000e-02  1.399949e-03  3.065460e-03
+     vertex  1.200000e-02  0.000000e+00  0.000000e+00
+   endloop
+ endfacet
+ facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  1.200000e-02  2.835024e-03  1.821960e-03
+     vertex  1.200000e-02  0.000000e+00  0.000000e+00
+     vertex  1.200000e-02  3.065460e-03  1.399949e-03
+   endloop
+ endfacet
+ facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  1.200000e-02  2.546876e-03  2.206881e-03
+     vertex  1.200000e-02  0.000000e+00  0.000000e+00
+     vertex  1.200000e-02  2.835024e-03  1.821960e-03
+   endloop
+ endfacet
+ facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  1.200000e-02  2.206881e-03  2.546876e-03
+     vertex  1.200000e-02  1.821960e-03  2.835024e-03
+     vertex  1.200000e-02  0.000000e+00  0.000000e+00
+   endloop
+ endfacet
+ facet normal  1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  1.200000e-02  2.206881e-03  2.546876e-03
+     vertex  1.200000e-02  0.000000e+00  0.000000e+00
+     vertex  1.200000e-02  2.546876e-03  2.206881e-03
+   endloop
+ endfacet
+ facet normal -7.018890e-17  3.061617e-17 -1.000000e+00
+   outer loop
+     vertex  4.064214e-03  4.044536e-03  0.000000e+00
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  5.808750e-03  1.778417e-19
+   endloop
+ endfacet
+ facet normal -0.000000e+00  0.000000e+00 -1.000000e+00
+   outer loop
+     vertex  4.367287e-03  3.795811e-03  0.000000e+00
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  4.064214e-03  4.044536e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal -0.000000e+00  0.000000e+00 -1.000000e+00
+   outer loop
+     vertex  4.713060e-03  3.610991e-03  0.000000e+00
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  4.367287e-03  3.795811e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal -0.000000e+00  0.000000e+00 -1.000000e+00
+   outer loop
+     vertex  5.088246e-03  3.497179e-03  0.000000e+00
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  4.713060e-03  3.610991e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal -0.000000e+00  0.000000e+00 -1.000000e+00
+   outer loop
+     vertex  5.478427e-03  3.458750e-03  0.000000e+00
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  5.088246e-03  3.497179e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal -0.000000e+00  0.000000e+00 -1.000000e+00
+   outer loop
+     vertex  6.212528e-03  3.458750e-03  0.000000e+00
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  5.478427e-03  3.458750e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal  0.000000e+00  0.000000e+00 -1.000000e+00
+   outer loop
+     vertex  1.200000e-02  0.000000e+00  0.000000e+00
+     vertex  6.212528e-03  3.458750e-03  0.000000e+00
+     vertex  7.150000e-03  4.000000e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal  0.000000e+00  0.000000e+00 -1.000000e+00
+   outer loop
+     vertex  1.200000e-02  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  6.212528e-03  3.458750e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal  0.000000e+00  0.000000e+00 -1.000000e+00
+   outer loop
+     vertex  1.137000e-02  4.000000e-03  0.000000e+00
+     vertex  1.200000e-02  3.370000e-03  0.000000e+00
+     vertex  1.200000e-02  0.000000e+00  0.000000e+00
+   endloop
+ endfacet
+ facet normal -0.000000e+00 -0.000000e+00 -1.000000e+00
+   outer loop
+     vertex  1.137000e-02  4.000000e-03  0.000000e+00
+     vertex  1.200000e-02  0.000000e+00  0.000000e+00
+     vertex  7.150000e-03  4.000000e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal  7.064609e-01  4.273301e-02  7.064609e-01
+   outer loop
+     vertex  1.168500e-02  4.441777e-04  3.658132e-03
+     vertex  1.137000e-02  4.821467e-04  3.970835e-03
+     vertex  1.137000e-02  2.449294e-19  4.000000e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  4.273301e-02  7.064609e-01
+   outer loop
+     vertex  1.168500e-02  4.441777e-04  3.658132e-03
+     vertex  1.137000e-02  2.449294e-19  4.000000e-03
+     vertex  1.200000e-02  2.063530e-19  3.370000e-03
+   endloop
+ endfacet
+ facet normal  7.116478e-01  5.011837e-02  7.007464e-01
+   outer loop
+     vertex  1.168500e-02  4.441777e-04  3.658132e-03
+     vertex  1.200000e-02  2.063530e-19  3.370000e-03
+     vertex  1.200000e-02  4.796010e-04  3.335698e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  1.275759e-01  6.961591e-01
+   outer loop
+     vertex  1.168500e-02  8.818782e-04  3.577921e-03
+     vertex  1.137000e-02  9.572627e-04  3.883767e-03
+     vertex  1.137000e-02  4.821467e-04  3.970835e-03
+   endloop
+ endfacet
+ facet normal  7.150478e-01  1.485992e-01  6.830995e-01
+   outer loop
+     vertex  1.168500e-02  8.818782e-04  3.577921e-03
+     vertex  1.200000e-02  4.796010e-04  3.335698e-03
+     vertex  1.200000e-02  9.494387e-04  3.233491e-03
+   endloop
+ endfacet
+ facet normal  7.023077e-01  1.283188e-01  7.002129e-01
+   outer loop
+     vertex  1.168500e-02  8.818782e-04  3.577921e-03
+     vertex  1.168500e-02  4.441777e-04  3.658132e-03
+     vertex  1.200000e-02  4.796010e-04  3.335698e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  1.275759e-01  6.961591e-01
+   outer loop
+     vertex  1.168500e-02  8.818782e-04  3.577921e-03
+     vertex  1.137000e-02  4.821467e-04  3.970835e-03
+     vertex  1.168500e-02  4.441777e-04  3.658132e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  2.105584e-01  6.757057e-01
+   outer loop
+     vertex  1.168500e-02  1.306719e-03  3.445535e-03
+     vertex  1.137000e-02  1.418420e-03  3.740065e-03
+     vertex  1.137000e-02  9.572627e-04  3.883767e-03
+   endloop
+ endfacet
+ facet normal  7.164898e-01  2.437854e-01  6.536138e-01
+   outer loop
+     vertex  1.168500e-02  1.306719e-03  3.445535e-03
+     vertex  1.200000e-02  9.494387e-04  3.233491e-03
+     vertex  1.200000e-02  1.399949e-03  3.065460e-03
+   endloop
+ endfacet
+ facet normal  6.999683e-01  2.124689e-01  6.818367e-01
+   outer loop
+     vertex  1.168500e-02  1.306719e-03  3.445535e-03
+     vertex  1.168500e-02  8.818782e-04  3.577921e-03
+     vertex  1.200000e-02  9.494387e-04  3.233491e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  2.105584e-01  6.757057e-01
+   outer loop
+     vertex  1.168500e-02  1.306719e-03  3.445535e-03
+     vertex  1.137000e-02  9.572627e-04  3.883767e-03
+     vertex  1.168500e-02  8.818782e-04  3.577921e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  2.904705e-01  6.453990e-01
+   outer loop
+     vertex  1.168500e-02  1.712505e-03  3.262905e-03
+     vertex  1.137000e-02  1.858893e-03  3.541824e-03
+     vertex  1.137000e-02  1.418420e-03  3.740065e-03
+   endloop
+ endfacet
+ facet normal  7.160101e-01  3.345589e-01  6.126988e-01
+   outer loop
+     vertex  1.168500e-02  1.712505e-03  3.262905e-03
+     vertex  1.200000e-02  1.399949e-03  3.065460e-03
+     vertex  1.200000e-02  1.821960e-03  2.835024e-03
+   endloop
+ endfacet
+ facet normal  6.994977e-01  2.932953e-01  6.516754e-01
+   outer loop
+     vertex  1.168500e-02  1.712505e-03  3.262905e-03
+     vertex  1.168500e-02  1.306719e-03  3.445535e-03
+     vertex  1.200000e-02  1.399949e-03  3.065460e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  2.904705e-01  6.453990e-01
+   outer loop
+     vertex  1.168500e-02  1.712505e-03  3.262905e-03
+     vertex  1.137000e-02  1.418420e-03  3.740065e-03
+     vertex  1.168500e-02  1.306719e-03  3.445535e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  3.661469e-01  6.056810e-01
+   outer loop
+     vertex  1.168500e-02  2.093319e-03  3.032696e-03
+     vertex  1.137000e-02  2.272259e-03  3.291935e-03
+     vertex  1.137000e-02  1.858893e-03  3.541824e-03
+   endloop
+ endfacet
+ facet normal  7.135967e-01  4.198280e-01  5.608246e-01
+   outer loop
+     vertex  1.168500e-02  2.093319e-03  3.032696e-03
+     vertex  1.200000e-02  1.821960e-03  2.835024e-03
+     vertex  1.200000e-02  2.206881e-03  2.546876e-03
+   endloop
+ endfacet
+ facet normal  7.009069e-01  3.689927e-01  6.103884e-01
+   outer loop
+     vertex  1.168500e-02  2.093319e-03  3.032696e-03
+     vertex  1.168500e-02  1.712505e-03  3.262905e-03
+     vertex  1.200000e-02  1.821960e-03  2.835024e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  3.661469e-01  6.056810e-01
+   outer loop
+     vertex  1.168500e-02  2.093319e-03  3.032696e-03
+     vertex  1.137000e-02  1.858893e-03  3.541824e-03
+     vertex  1.168500e-02  1.712505e-03  3.262905e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  4.364841e-01  5.571308e-01
+   outer loop
+     vertex  1.168500e-02  2.443607e-03  2.758262e-03
+     vertex  1.137000e-02  2.652491e-03  2.994043e-03
+     vertex  1.137000e-02  2.272259e-03  3.291935e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  4.364841e-01  5.571308e-01
+   outer loop
+     vertex  1.168500e-02  2.443607e-03  2.758262e-03
+     vertex  1.137000e-02  2.272259e-03  3.291935e-03
+     vertex  1.168500e-02  2.093319e-03  3.032696e-03
+   endloop
+ endfacet
+ facet normal  7.041627e-01  4.378942e-01  5.589307e-01
+   outer loop
+     vertex  1.168500e-02  2.443607e-03  2.758262e-03
+     vertex  1.168500e-02  2.093319e-03  3.032696e-03
+     vertex  1.200000e-02  2.206881e-03  2.546876e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  5.004563e-01  5.004563e-01
+   outer loop
+     vertex  1.168500e-02  2.758262e-03  2.443607e-03
+     vertex  1.137000e-02  2.994043e-03  2.652491e-03
+     vertex  1.137000e-02  2.652491e-03  2.994043e-03
+   endloop
+ endfacet
+ facet normal  7.091889e-01  4.985234e-01  4.985234e-01
+   outer loop
+     vertex  1.168500e-02  2.758262e-03  2.443607e-03
+     vertex  1.200000e-02  2.206881e-03  2.546876e-03
+     vertex  1.200000e-02  2.546876e-03  2.206881e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  5.004563e-01  5.004563e-01
+   outer loop
+     vertex  1.168500e-02  2.758262e-03  2.443607e-03
+     vertex  1.137000e-02  2.652491e-03  2.994043e-03
+     vertex  1.168500e-02  2.443607e-03  2.758262e-03
+   endloop
+ endfacet
+ facet normal  7.091889e-01  4.985234e-01  4.985234e-01
+   outer loop
+     vertex  1.168500e-02  2.758262e-03  2.443607e-03
+     vertex  1.168500e-02  2.443607e-03  2.758262e-03
+     vertex  1.200000e-02  2.206881e-03  2.546876e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  5.571308e-01  4.364841e-01
+   outer loop
+     vertex  1.168500e-02  3.032696e-03  2.093319e-03
+     vertex  1.137000e-02  3.291935e-03  2.272259e-03
+     vertex  1.137000e-02  2.994043e-03  2.652491e-03
+   endloop
+ endfacet
+ facet normal  7.135967e-01  5.608246e-01  4.198280e-01
+   outer loop
+     vertex  1.168500e-02  3.032696e-03  2.093319e-03
+     vertex  1.200000e-02  2.546876e-03  2.206881e-03
+     vertex  1.200000e-02  2.835024e-03  1.821960e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  5.571308e-01  4.364841e-01
+   outer loop
+     vertex  1.168500e-02  3.032696e-03  2.093319e-03
+     vertex  1.137000e-02  2.994043e-03  2.652491e-03
+     vertex  1.168500e-02  2.758262e-03  2.443607e-03
+   endloop
+ endfacet
+ facet normal  7.041627e-01  5.589307e-01  4.378942e-01
+   outer loop
+     vertex  1.168500e-02  3.032696e-03  2.093319e-03
+     vertex  1.168500e-02  2.758262e-03  2.443607e-03
+     vertex  1.200000e-02  2.546876e-03  2.206881e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  6.056810e-01  3.661469e-01
+   outer loop
+     vertex  1.168500e-02  3.262905e-03  1.712505e-03
+     vertex  1.137000e-02  3.541824e-03  1.858893e-03
+     vertex  1.137000e-02  3.291935e-03  2.272259e-03
+   endloop
+ endfacet
+ facet normal  7.160101e-01  6.126988e-01  3.345589e-01
+   outer loop
+     vertex  1.168500e-02  3.262905e-03  1.712505e-03
+     vertex  1.200000e-02  2.835024e-03  1.821960e-03
+     vertex  1.200000e-02  3.065460e-03  1.399949e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  6.056810e-01  3.661469e-01
+   outer loop
+     vertex  1.168500e-02  3.262905e-03  1.712505e-03
+     vertex  1.137000e-02  3.291935e-03  2.272259e-03
+     vertex  1.168500e-02  3.032696e-03  2.093319e-03
+   endloop
+ endfacet
+ facet normal  7.009069e-01  6.103884e-01  3.689927e-01
+   outer loop
+     vertex  1.168500e-02  3.262905e-03  1.712505e-03
+     vertex  1.168500e-02  3.032696e-03  2.093319e-03
+     vertex  1.200000e-02  2.835024e-03  1.821960e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  6.453990e-01  2.904705e-01
+   outer loop
+     vertex  1.168500e-02  3.445535e-03  1.306719e-03
+     vertex  1.137000e-02  3.740065e-03  1.418420e-03
+     vertex  1.137000e-02  3.541824e-03  1.858893e-03
+   endloop
+ endfacet
+ facet normal  7.164898e-01  6.536138e-01  2.437854e-01
+   outer loop
+     vertex  1.168500e-02  3.445535e-03  1.306719e-03
+     vertex  1.200000e-02  3.065460e-03  1.399949e-03
+     vertex  1.200000e-02  3.233491e-03  9.494387e-04
+   endloop
+ endfacet
+ facet normal  6.994977e-01  6.516754e-01  2.932953e-01
+   outer loop
+     vertex  1.168500e-02  3.445535e-03  1.306719e-03
+     vertex  1.168500e-02  3.262905e-03  1.712505e-03
+     vertex  1.200000e-02  3.065460e-03  1.399949e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  6.453990e-01  2.904705e-01
+   outer loop
+     vertex  1.168500e-02  3.445535e-03  1.306719e-03
+     vertex  1.137000e-02  3.541824e-03  1.858893e-03
+     vertex  1.168500e-02  3.262905e-03  1.712505e-03
+   endloop
+ endfacet
+ facet normal  7.064609e-01  6.757057e-01  2.105584e-01
+   outer loop
+     vertex  1.168500e-02  3.577921e-03  8.818782e-04
+     vertex  1.137000e-02  3.883767e-03  9.572627e-04
+     vertex  1.137000e-02  3.740065e-03  1.418420e-03
+   endloop
+ endfacet
+ facet normal  7.150478e-01  6.830995e-01  1.485992e-01
+   outer loop
+     vertex  1.168500e-02  3.577921e-03  8.818782e-04
+     vertex  1.200000e-02  3.233491e-03  9.494387e-04
+     vertex  1.200000e-02  3.335698e-03  4.796010e-04
+   endloop
+ endfacet
+ facet normal  7.064609e-01  6.757057e-01  2.105584e-01
+   outer loop
+     vertex  1.168500e-02  3.577921e-03  8.818782e-04
+     vertex  1.137000e-02  3.740065e-03  1.418420e-03
+     vertex  1.168500e-02  3.445535e-03  1.306719e-03
+   endloop
+ endfacet
+ facet normal  6.999683e-01  6.818367e-01  2.124689e-01
+   outer loop
+     vertex  1.168500e-02  3.577921e-03  8.818782e-04
+     vertex  1.168500e-02  3.445535e-03  1.306719e-03
+     vertex  1.200000e-02  3.233491e-03  9.494387e-04
+   endloop
+ endfacet
+ facet normal  7.064609e-01  7.064609e-01  4.273301e-02
+   outer loop
+     vertex  1.168500e-02  3.658132e-03  4.441777e-04
+     vertex  1.137000e-02  4.000000e-03  0.000000e+00
+     vertex  1.137000e-02  3.970835e-03  4.821467e-04
+   endloop
+ endfacet
+ facet normal  7.064609e-01  6.961591e-01  1.275759e-01
+   outer loop
+     vertex  1.168500e-02  3.658132e-03  4.441777e-04
+     vertex  1.137000e-02  3.970835e-03  4.821467e-04
+     vertex  1.137000e-02  3.883767e-03  9.572627e-04
+   endloop
+ endfacet
+ facet normal  7.116478e-01  7.007464e-01  5.011837e-02
+   outer loop
+     vertex  1.168500e-02  3.658132e-03  4.441777e-04
+     vertex  1.200000e-02  3.335698e-03  4.796010e-04
+     vertex  1.200000e-02  3.370000e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal  7.064609e-01  7.064609e-01  4.273301e-02
+   outer loop
+     vertex  1.168500e-02  3.658132e-03  4.441777e-04
+     vertex  1.200000e-02  3.370000e-03  0.000000e+00
+     vertex  1.137000e-02  4.000000e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal  7.064609e-01  6.961591e-01  1.275759e-01
+   outer loop
+     vertex  1.168500e-02  3.658132e-03  4.441777e-04
+     vertex  1.137000e-02  3.883767e-03  9.572627e-04
+     vertex  1.168500e-02  3.577921e-03  8.818782e-04
+   endloop
+ endfacet
+ facet normal  7.023077e-01  7.002129e-01  1.283188e-01
+   outer loop
+     vertex  1.168500e-02  3.658132e-03  4.441777e-04
+     vertex  1.168500e-02  3.577921e-03  8.818782e-04
+     vertex  1.200000e-02  3.335698e-03  4.796010e-04
+   endloop
+ endfacet
+ facet normal  1.272617e-16 -1.000000e+00  5.551115e-17
+   outer loop
+     vertex  4.064214e-03  4.490337e-19  4.044536e-03
+     vertex  2.300000e-03  3.224504e-19  5.808750e-03
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+   endloop
+ endfacet
+ facet normal  1.449846e-28 -1.000000e+00  1.110223e-16
+   outer loop
+     vertex  4.367287e-03  4.214197e-19  3.795811e-03
+     vertex  4.064214e-03  4.490337e-19  4.044536e-03
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+   endloop
+ endfacet
+ facet normal  1.396386e-29 -1.000000e+00  1.110223e-16
+   outer loop
+     vertex  4.713060e-03  4.009005e-19  3.610991e-03
+     vertex  4.367287e-03  4.214197e-19  3.795811e-03
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+   endloop
+ endfacet
+ facet normal  8.949157e-30 -1.000000e+00  1.110223e-16
+   outer loop
+     vertex  5.088246e-03  3.882649e-19  3.497179e-03
+     vertex  4.713060e-03  4.009005e-19  3.610991e-03
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+   endloop
+ endfacet
+ facet normal -2.342370e-28 -1.000000e+00  1.110223e-16
+   outer loop
+     vertex  5.478427e-03  3.839984e-19  3.458750e-03
+     vertex  5.088246e-03  3.882649e-19  3.497179e-03
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+   endloop
+ endfacet
+ facet normal  0.000000e+00 -1.000000e+00  1.110223e-16
+   outer loop
+     vertex  6.212528e-03  3.839984e-19  3.458750e-03
+     vertex  5.478427e-03  3.839984e-19  3.458750e-03
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+   endloop
+ endfacet
+ facet normal  3.658350e-29 -1.000000e+00  1.110223e-16
+   outer loop
+     vertex  1.200000e-02  0.000000e+00  0.000000e+00
+     vertex  7.150000e-03  4.440892e-19  4.000000e-03
+     vertex  6.212528e-03  3.839984e-19  3.458750e-03
+   endloop
+ endfacet
+ facet normal  0.000000e+00 -1.000000e+00  1.110223e-16
+   outer loop
+     vertex  1.200000e-02  0.000000e+00  0.000000e+00
+     vertex  6.212528e-03  3.839984e-19  3.458750e-03
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+   endloop
+ endfacet
+ facet normal -1.012660e-28 -1.000000e+00  6.123234e-17
+   outer loop
+     vertex  1.137000e-02  2.449294e-19  4.000000e-03
+     vertex  1.200000e-02  0.000000e+00  0.000000e+00
+     vertex  1.200000e-02  2.063530e-19  3.370000e-03
+   endloop
+ endfacet
+ facet normal -4.719428e-17 -1.000000e+00  5.379924e-17
+   outer loop
+     vertex  1.137000e-02  2.449294e-19  4.000000e-03
+     vertex  7.150000e-03  4.440892e-19  4.000000e-03
+     vertex  1.200000e-02  0.000000e+00  0.000000e+00
+   endloop
+ endfacet
+ facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  3.224504e-19  5.808750e-03
+     vertex  2.300000e-03  4.796828e-04  5.788910e-03
+   endloop
+ endfacet
+ facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  4.796828e-04  5.788910e-03
+     vertex  2.300000e-03  9.560888e-04  5.729526e-03
+   endloop
+ endfacet
+ facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  9.560888e-04  5.729526e-03
+     vertex  2.300000e-03  1.425964e-03  5.631004e-03
+   endloop
+ endfacet
+ facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  1.425964e-03  5.631004e-03
+     vertex  2.300000e-03  1.886098e-03  5.494016e-03
+   endloop
+ endfacet
+ facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  1.886098e-03  5.494016e-03
+     vertex  2.300000e-03  2.333348e-03  5.319498e-03
+   endloop
+ endfacet
+ facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  2.333348e-03  5.319498e-03
+     vertex  2.300000e-03  2.764659e-03  5.108643e-03
+   endloop
+ endfacet
+ facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  2.764659e-03  5.108643e-03
+     vertex  2.300000e-03  3.177085e-03  4.862891e-03
+   endloop
+ endfacet
+ facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  3.177085e-03  4.862891e-03
+     vertex  2.300000e-03  3.567808e-03  4.583920e-03
+   endloop
+ endfacet
+ facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  3.567808e-03  4.583920e-03
+     vertex  2.300000e-03  3.934159e-03  4.273636e-03
+   endloop
+ endfacet
+ facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  3.934159e-03  4.273636e-03
+     vertex  2.300000e-03  4.273636e-03  3.934159e-03
+   endloop
+ endfacet
+ facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  4.273636e-03  3.934159e-03
+     vertex  2.300000e-03  4.583920e-03  3.567808e-03
+   endloop
+ endfacet
+ facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  4.583920e-03  3.567808e-03
+     vertex  2.300000e-03  4.862891e-03  3.177085e-03
+   endloop
+ endfacet
+ facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  4.862891e-03  3.177085e-03
+     vertex  2.300000e-03  5.108643e-03  2.764659e-03
+   endloop
+ endfacet
+ facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  5.108643e-03  2.764659e-03
+     vertex  2.300000e-03  5.319498e-03  2.333348e-03
+   endloop
+ endfacet
+ facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  5.319498e-03  2.333348e-03
+     vertex  2.300000e-03  5.494016e-03  1.886098e-03
+   endloop
+ endfacet
+ facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  5.494016e-03  1.886098e-03
+     vertex  2.300000e-03  5.631004e-03  1.425964e-03
+   endloop
+ endfacet
+ facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  5.631004e-03  1.425964e-03
+     vertex  2.300000e-03  5.729526e-03  9.560888e-04
+   endloop
+ endfacet
+ facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  5.729526e-03  9.560888e-04
+     vertex  2.300000e-03  5.788910e-03  4.796828e-04
+   endloop
+ endfacet
+ facet normal -1.000000e+00  0.000000e+00  0.000000e+00
+   outer loop
+     vertex  2.300000e-03  0.000000e+00  0.000000e+00
+     vertex  2.300000e-03  5.788910e-03  4.796828e-04
+     vertex  2.300000e-03  5.808750e-03  1.778417e-19
+   endloop
+ endfacet
+ facet normal  7.120781e-01  4.239176e-02  7.008194e-01
+   outer loop
+     vertex  3.623160e-03  3.704171e-04  4.470269e-03
+     vertex  4.064214e-03  4.490337e-19  4.044536e-03
+     vertex  4.064214e-03  4.875150e-04  4.015047e-03
+   endloop
+ endfacet
+ facet normal  7.125047e-01  1.264791e-01  6.901740e-01
+   outer loop
+     vertex  3.623160e-03  7.383038e-04  4.424412e-03
+     vertex  4.064214e-03  4.875150e-04  4.015047e-03
+     vertex  4.064214e-03  9.679209e-04  3.927010e-03
+   endloop
+ endfacet
+ facet normal  7.040317e-01  8.784262e-02  7.047149e-01
+   outer loop
+     vertex  3.623160e-03  7.383038e-04  4.424412e-03
+     vertex  3.623160e-03  3.704171e-04  4.470269e-03
+     vertex  4.064214e-03  4.875150e-04  4.015047e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  2.923365e-02  7.068046e-01
+   outer loop
+     vertex  3.182107e-03  4.068390e-04  4.909816e-03
+     vertex  2.300000e-03  3.224504e-19  5.808750e-03
+     vertex  4.064214e-03  4.490337e-19  4.044536e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  2.923365e-02  7.068046e-01
+   outer loop
+     vertex  3.182107e-03  4.068390e-04  4.909816e-03
+     vertex  4.064214e-03  4.490337e-19  4.044536e-03
+     vertex  3.623160e-03  3.704171e-04  4.470269e-03
+   endloop
+ endfacet
+ facet normal  7.060157e-01  1.453327e-01  6.931235e-01
+   outer loop
+     vertex  3.623160e-03  1.101147e-03  4.348332e-03
+     vertex  3.623160e-03  7.383038e-04  4.424412e-03
+     vertex  4.064214e-03  9.679209e-04  3.927010e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  8.750126e-02  7.019764e-01
+   outer loop
+     vertex  3.182107e-03  8.108988e-04  4.859450e-03
+     vertex  3.623160e-03  3.704171e-04  4.470269e-03
+     vertex  3.623160e-03  7.383038e-04  4.424412e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  8.750126e-02  7.019764e-01
+   outer loop
+     vertex  3.182107e-03  8.108988e-04  4.859450e-03
+     vertex  3.182107e-03  4.068390e-04  4.909816e-03
+     vertex  3.623160e-03  3.704171e-04  4.470269e-03
+   endloop
+ endfacet
+ facet normal  7.077215e-01  2.015876e-01  6.771209e-01
+   outer loop
+     vertex  3.623160e-03  1.456469e-03  4.242548e-03
+     vertex  3.623160e-03  1.101147e-03  4.348332e-03
+     vertex  4.064214e-03  9.679209e-04  3.927010e-03
+   endloop
+ endfacet
+ facet normal  7.115080e-01  2.090489e-01  6.708613e-01
+   outer loop
+     vertex  3.623160e-03  1.456469e-03  4.242548e-03
+     vertex  4.064214e-03  9.679209e-04  3.927010e-03
+     vertex  4.064214e-03  1.434212e-03  3.781707e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  2.923365e-02  7.068046e-01
+   outer loop
+     vertex  2.741053e-03  4.432609e-04  5.349363e-03
+     vertex  2.300000e-03  4.796828e-04  5.788910e-03
+     vertex  2.300000e-03  3.224504e-19  5.808750e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  2.923365e-02  7.068046e-01
+   outer loop
+     vertex  2.741053e-03  4.432609e-04  5.349363e-03
+     vertex  2.300000e-03  3.224504e-19  5.808750e-03
+     vertex  3.182107e-03  4.068390e-04  4.909816e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  1.451712e-01  6.923530e-01
+   outer loop
+     vertex  3.182107e-03  1.209419e-03  4.775889e-03
+     vertex  3.623160e-03  7.383038e-04  4.424412e-03
+     vertex  3.623160e-03  1.101147e-03  4.348332e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  1.451712e-01  6.923530e-01
+   outer loop
+     vertex  3.182107e-03  1.209419e-03  4.775889e-03
+     vertex  3.182107e-03  8.108988e-04  4.859450e-03
+     vertex  3.623160e-03  7.383038e-04  4.424412e-03
+   endloop
+ endfacet
+ facet normal  7.127887e-01  2.878549e-01  6.395873e-01
+   outer loop
+     vertex  3.623160e-03  1.801841e-03  4.107784e-03
+     vertex  4.064214e-03  1.434212e-03  3.781707e-03
+     vertex  4.064214e-03  1.879590e-03  3.581259e-03
+   endloop
+ endfacet
+ facet normal  7.041645e-01  2.581041e-01  6.614640e-01
+   outer loop
+     vertex  3.623160e-03  1.801841e-03  4.107784e-03
+     vertex  3.623160e-03  1.456469e-03  4.242548e-03
+     vertex  4.064214e-03  1.434212e-03  3.781707e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  8.750126e-02  7.019764e-01
+   outer loop
+     vertex  2.741053e-03  8.834938e-04  5.294488e-03
+     vertex  2.300000e-03  9.560888e-04  5.729526e-03
+     vertex  2.300000e-03  4.796828e-04  5.788910e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  8.750126e-02  7.019764e-01
+   outer loop
+     vertex  2.741053e-03  8.834938e-04  5.294488e-03
+     vertex  3.182107e-03  4.068390e-04  4.909816e-03
+     vertex  3.182107e-03  8.108988e-04  4.859450e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  8.750126e-02  7.019764e-01
+   outer loop
+     vertex  2.741053e-03  8.834938e-04  5.294488e-03
+     vertex  2.300000e-03  4.796828e-04  5.788910e-03
+     vertex  2.741053e-03  4.432609e-04  5.349363e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  8.750126e-02  7.019764e-01
+   outer loop
+     vertex  2.741053e-03  8.834938e-04  5.294488e-03
+     vertex  2.741053e-03  4.432609e-04  5.349363e-03
+     vertex  3.182107e-03  4.068390e-04  4.909816e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  2.018494e-01  6.780001e-01
+   outer loop
+     vertex  3.182107e-03  1.599678e-03  4.659704e-03
+     vertex  3.182107e-03  1.209419e-03  4.775889e-03
+     vertex  3.623160e-03  1.101147e-03  4.348332e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  2.018494e-01  6.780001e-01
+   outer loop
+     vertex  3.182107e-03  1.599678e-03  4.659704e-03
+     vertex  3.623160e-03  1.101147e-03  4.348332e-03
+     vertex  3.623160e-03  1.456469e-03  4.242548e-03
+   endloop
+ endfacet
+ facet normal  7.053562e-01  3.113258e-01  6.368271e-01
+   outer loop
+     vertex  3.623160e-03  2.134905e-03  3.944959e-03
+     vertex  3.623160e-03  1.801841e-03  4.107784e-03
+     vertex  4.064214e-03  1.879590e-03  3.581259e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  1.451712e-01  6.923530e-01
+   outer loop
+     vertex  2.741053e-03  1.317692e-03  5.203447e-03
+     vertex  2.300000e-03  1.425964e-03  5.631004e-03
+     vertex  2.300000e-03  9.560888e-04  5.729526e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  1.451712e-01  6.923530e-01
+   outer loop
+     vertex  2.741053e-03  1.317692e-03  5.203447e-03
+     vertex  2.741053e-03  8.834938e-04  5.294488e-03
+     vertex  3.182107e-03  8.108988e-04  4.859450e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  1.451712e-01  6.923530e-01
+   outer loop
+     vertex  2.741053e-03  1.317692e-03  5.203447e-03
+     vertex  3.182107e-03  8.108988e-04  4.859450e-03
+     vertex  3.182107e-03  1.209419e-03  4.775889e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  1.451712e-01  6.923530e-01
+   outer loop
+     vertex  2.741053e-03  1.317692e-03  5.203447e-03
+     vertex  2.300000e-03  9.560888e-04  5.729526e-03
+     vertex  2.741053e-03  8.834938e-04  5.294488e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  2.571488e-01  6.590158e-01
+   outer loop
+     vertex  3.182107e-03  1.979010e-03  4.511688e-03
+     vertex  3.623160e-03  1.456469e-03  4.242548e-03
+     vertex  3.623160e-03  1.801841e-03  4.107784e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  2.571488e-01  6.590158e-01
+   outer loop
+     vertex  3.182107e-03  1.979010e-03  4.511688e-03
+     vertex  3.182107e-03  1.599678e-03  4.659704e-03
+     vertex  3.623160e-03  1.456469e-03  4.242548e-03
+   endloop
+ endfacet
+ facet normal  7.107935e-01  3.638958e-01  6.019572e-01
+   outer loop
+     vertex  3.623160e-03  2.453385e-03  3.755185e-03
+     vertex  4.064214e-03  1.879590e-03  3.581259e-03
+     vertex  4.064214e-03  2.297559e-03  3.328588e-03
+   endloop
+ endfacet
+ facet normal  7.087650e-01  3.611066e-01  6.060150e-01
+   outer loop
+     vertex  3.623160e-03  2.453385e-03  3.755185e-03
+     vertex  3.623160e-03  2.134905e-03  3.944959e-03
+     vertex  4.064214e-03  1.879590e-03  3.581259e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  2.018494e-01  6.780001e-01
+   outer loop
+     vertex  2.741053e-03  1.742888e-03  5.076860e-03
+     vertex  2.300000e-03  1.886098e-03  5.494016e-03
+     vertex  2.300000e-03  1.425964e-03  5.631004e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  2.571488e-01  6.590158e-01
+   outer loop
+     vertex  2.741053e-03  1.742888e-03  5.076860e-03
+     vertex  2.300000e-03  2.333348e-03  5.319498e-03
+     vertex  2.300000e-03  1.886098e-03  5.494016e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  2.018494e-01  6.780001e-01
+   outer loop
+     vertex  2.741053e-03  1.742888e-03  5.076860e-03
+     vertex  2.300000e-03  1.425964e-03  5.631004e-03
+     vertex  2.741053e-03  1.317692e-03  5.203447e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  2.018494e-01  6.780001e-01
+   outer loop
+     vertex  2.741053e-03  1.742888e-03  5.076860e-03
+     vertex  2.741053e-03  1.317692e-03  5.203447e-03
+     vertex  3.182107e-03  1.209419e-03  4.775889e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  2.018494e-01  6.780001e-01
+   outer loop
+     vertex  2.741053e-03  1.742888e-03  5.076860e-03
+     vertex  3.182107e-03  1.209419e-03  4.775889e-03
+     vertex  3.182107e-03  1.599678e-03  4.659704e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  3.106916e-01  6.355297e-01
+   outer loop
+     vertex  3.182107e-03  2.344823e-03  4.332853e-03
+     vertex  3.623160e-03  1.801841e-03  4.107784e-03
+     vertex  3.623160e-03  2.134905e-03  3.944959e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  3.106916e-01  6.355297e-01
+   outer loop
+     vertex  3.182107e-03  2.344823e-03  4.332853e-03
+     vertex  3.182107e-03  1.979010e-03  4.511688e-03
+     vertex  3.623160e-03  1.801841e-03  4.107784e-03
+   endloop
+ endfacet
+ facet normal  7.129306e-01  4.324646e-01  5.520003e-01
+   outer loop
+     vertex  3.623160e-03  2.755106e-03  3.539761e-03
+     vertex  4.064214e-03  2.297559e-03  3.328588e-03
+     vertex  4.064214e-03  2.682024e-03  3.027379e-03
+   endloop
+ endfacet
+ facet normal  7.044298e-01  4.124330e-01  5.776483e-01
+   outer loop
+     vertex  3.623160e-03  2.755106e-03  3.539761e-03
+     vertex  3.623160e-03  2.453385e-03  3.755185e-03
+     vertex  4.064214e-03  2.297559e-03  3.328588e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  3.106916e-01  6.355297e-01
+   outer loop
+     vertex  2.741053e-03  2.156179e-03  4.915593e-03
+     vertex  2.300000e-03  2.764659e-03  5.108643e-03
+     vertex  2.300000e-03  2.333348e-03  5.319498e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  2.571488e-01  6.590158e-01
+   outer loop
+     vertex  2.741053e-03  2.156179e-03  4.915593e-03
+     vertex  3.182107e-03  1.599678e-03  4.659704e-03
+     vertex  3.182107e-03  1.979010e-03  4.511688e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  2.571488e-01  6.590158e-01
+   outer loop
+     vertex  2.741053e-03  2.156179e-03  4.915593e-03
+     vertex  2.741053e-03  1.742888e-03  5.076860e-03
+     vertex  3.182107e-03  1.599678e-03  4.659704e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  2.571488e-01  6.590158e-01
+   outer loop
+     vertex  2.741053e-03  2.156179e-03  4.915593e-03
+     vertex  2.300000e-03  2.333348e-03  5.319498e-03
+     vertex  2.741053e-03  1.742888e-03  5.076860e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  3.621120e-01  6.077024e-01
+   outer loop
+     vertex  3.182107e-03  2.694618e-03  4.124421e-03
+     vertex  3.623160e-03  2.134905e-03  3.944959e-03
+     vertex  3.623160e-03  2.453385e-03  3.755185e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  3.621120e-01  6.077024e-01
+   outer loop
+     vertex  3.182107e-03  2.694618e-03  4.124421e-03
+     vertex  3.182107e-03  2.344823e-03  4.332853e-03
+     vertex  3.623160e-03  2.134905e-03  3.944959e-03
+   endloop
+ endfacet
+ facet normal  7.048273e-01  4.584710e-01  5.413157e-01
+   outer loop
+     vertex  3.623160e-03  3.038007e-03  3.300156e-03
+     vertex  3.623160e-03  2.755106e-03  3.539761e-03
+     vertex  4.064214e-03  2.682024e-03  3.027379e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  3.621120e-01  6.077024e-01
+   outer loop
+     vertex  2.741053e-03  2.554741e-03  4.720748e-03
+     vertex  2.300000e-03  3.177085e-03  4.862891e-03
+     vertex  2.300000e-03  2.764659e-03  5.108643e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  3.106916e-01  6.355297e-01
+   outer loop
+     vertex  2.741053e-03  2.554741e-03  4.720748e-03
+     vertex  2.300000e-03  2.764659e-03  5.108643e-03
+     vertex  2.741053e-03  2.156179e-03  4.915593e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  3.106916e-01  6.355297e-01
+   outer loop
+     vertex  2.741053e-03  2.554741e-03  4.720748e-03
+     vertex  3.182107e-03  1.979010e-03  4.511688e-03
+     vertex  3.182107e-03  2.344823e-03  4.332853e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  3.106916e-01  6.355297e-01
+   outer loop
+     vertex  2.741053e-03  2.554741e-03  4.720748e-03
+     vertex  2.741053e-03  2.156179e-03  4.915593e-03
+     vertex  3.182107e-03  1.979010e-03  4.511688e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  4.110589e-01  5.757238e-01
+   outer loop
+     vertex  3.182107e-03  3.026007e-03  3.887814e-03
+     vertex  3.623160e-03  2.453385e-03  3.755185e-03
+     vertex  3.623160e-03  2.755106e-03  3.539761e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  4.110589e-01  5.757238e-01
+   outer loop
+     vertex  3.182107e-03  3.026007e-03  3.887814e-03
+     vertex  3.182107e-03  2.694618e-03  4.124421e-03
+     vertex  3.623160e-03  2.453385e-03  3.755185e-03
+   endloop
+ endfacet
+ facet normal  7.099332e-01  4.979934e-01  4.979934e-01
+   outer loop
+     vertex  3.623160e-03  3.300156e-03  3.038007e-03
+     vertex  4.064214e-03  2.682024e-03  3.027379e-03
+     vertex  4.064214e-03  3.027379e-03  2.682024e-03
+   endloop
+ endfacet
+ facet normal  7.099332e-01  4.979934e-01  4.979934e-01
+   outer loop
+     vertex  3.623160e-03  3.300156e-03  3.038007e-03
+     vertex  3.623160e-03  3.038007e-03  3.300156e-03
+     vertex  4.064214e-03  2.682024e-03  3.027379e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  4.110589e-01  5.757238e-01
+   outer loop
+     vertex  2.741053e-03  2.935852e-03  4.493656e-03
+     vertex  2.300000e-03  3.567808e-03  4.583920e-03
+     vertex  2.300000e-03  3.177085e-03  4.862891e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  3.621120e-01  6.077024e-01
+   outer loop
+     vertex  2.741053e-03  2.935852e-03  4.493656e-03
+     vertex  2.300000e-03  3.177085e-03  4.862891e-03
+     vertex  2.741053e-03  2.554741e-03  4.720748e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  3.621120e-01  6.077024e-01
+   outer loop
+     vertex  2.741053e-03  2.935852e-03  4.493656e-03
+     vertex  3.182107e-03  2.344823e-03  4.332853e-03
+     vertex  3.182107e-03  2.694618e-03  4.124421e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  3.621120e-01  6.077024e-01
+   outer loop
+     vertex  2.741053e-03  2.935852e-03  4.493656e-03
+     vertex  2.741053e-03  2.554741e-03  4.720748e-03
+     vertex  3.182107e-03  2.344823e-03  4.332853e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  4.571978e-01  5.398124e-01
+   outer loop
+     vertex  3.182107e-03  3.336725e-03  3.624649e-03
+     vertex  3.182107e-03  3.026007e-03  3.887814e-03
+     vertex  3.623160e-03  2.755106e-03  3.539761e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  4.571978e-01  5.398124e-01
+   outer loop
+     vertex  3.182107e-03  3.336725e-03  3.624649e-03
+     vertex  3.623160e-03  2.755106e-03  3.539761e-03
+     vertex  3.623160e-03  3.038007e-03  3.300156e-03
+   endloop
+ endfacet
+ facet normal  7.129306e-01  5.520003e-01  4.324646e-01
+   outer loop
+     vertex  3.623160e-03  3.539761e-03  2.755106e-03
+     vertex  4.064214e-03  3.027379e-03  2.682024e-03
+     vertex  4.064214e-03  3.328588e-03  2.297559e-03
+   endloop
+ endfacet
+ facet normal  7.048273e-01  5.413157e-01  4.584710e-01
+   outer loop
+     vertex  3.623160e-03  3.539761e-03  2.755106e-03
+     vertex  3.623160e-03  3.300156e-03  3.038007e-03
+     vertex  4.064214e-03  3.027379e-03  2.682024e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  4.571978e-01  5.398124e-01
+   outer loop
+     vertex  2.741053e-03  3.296907e-03  4.235867e-03
+     vertex  2.300000e-03  3.934159e-03  4.273636e-03
+     vertex  2.300000e-03  3.567808e-03  4.583920e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  4.110589e-01  5.757238e-01
+   outer loop
+     vertex  2.741053e-03  3.296907e-03  4.235867e-03
+     vertex  2.300000e-03  3.567808e-03  4.583920e-03
+     vertex  2.741053e-03  2.935852e-03  4.493656e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  4.110589e-01  5.757238e-01
+   outer loop
+     vertex  2.741053e-03  3.296907e-03  4.235867e-03
+     vertex  3.182107e-03  2.694618e-03  4.124421e-03
+     vertex  3.182107e-03  3.026007e-03  3.887814e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  4.110589e-01  5.757238e-01
+   outer loop
+     vertex  2.741053e-03  3.296907e-03  4.235867e-03
+     vertex  2.741053e-03  2.935852e-03  4.493656e-03
+     vertex  3.182107e-03  2.694618e-03  4.124421e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  5.002136e-01  5.002136e-01
+   outer loop
+     vertex  3.182107e-03  3.624649e-03  3.336725e-03
+     vertex  3.623160e-03  3.038007e-03  3.300156e-03
+     vertex  3.623160e-03  3.300156e-03  3.038007e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  5.002136e-01  5.002136e-01
+   outer loop
+     vertex  3.182107e-03  3.624649e-03  3.336725e-03
+     vertex  3.182107e-03  3.336725e-03  3.624649e-03
+     vertex  3.623160e-03  3.038007e-03  3.300156e-03
+   endloop
+ endfacet
+ facet normal  7.107935e-01  6.019572e-01  3.638958e-01
+   outer loop
+     vertex  3.623160e-03  3.755185e-03  2.453385e-03
+     vertex  4.064214e-03  3.328588e-03  2.297559e-03
+     vertex  4.064214e-03  3.581259e-03  1.879590e-03
+   endloop
+ endfacet
+ facet normal  7.044298e-01  5.776483e-01  4.124330e-01
+   outer loop
+     vertex  3.623160e-03  3.755185e-03  2.453385e-03
+     vertex  3.623160e-03  3.539761e-03  2.755106e-03
+     vertex  4.064214e-03  3.328588e-03  2.297559e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  5.002136e-01  5.002136e-01
+   outer loop
+     vertex  2.741053e-03  3.635442e-03  3.949143e-03
+     vertex  2.300000e-03  4.273636e-03  3.934159e-03
+     vertex  2.300000e-03  3.934159e-03  4.273636e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  4.571978e-01  5.398124e-01
+   outer loop
+     vertex  2.741053e-03  3.635442e-03  3.949143e-03
+     vertex  3.182107e-03  3.026007e-03  3.887814e-03
+     vertex  3.182107e-03  3.336725e-03  3.624649e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  4.571978e-01  5.398124e-01
+   outer loop
+     vertex  2.741053e-03  3.635442e-03  3.949143e-03
+     vertex  2.741053e-03  3.296907e-03  4.235867e-03
+     vertex  3.182107e-03  3.026007e-03  3.887814e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  4.571978e-01  5.398124e-01
+   outer loop
+     vertex  2.741053e-03  3.635442e-03  3.949143e-03
+     vertex  2.300000e-03  3.934159e-03  4.273636e-03
+     vertex  2.741053e-03  3.296907e-03  4.235867e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  5.398124e-01  4.571978e-01
+   outer loop
+     vertex  3.182107e-03  3.887814e-03  3.026007e-03
+     vertex  3.623160e-03  3.300156e-03  3.038007e-03
+     vertex  3.623160e-03  3.539761e-03  2.755106e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  5.398124e-01  4.571978e-01
+   outer loop
+     vertex  3.182107e-03  3.887814e-03  3.026007e-03
+     vertex  3.182107e-03  3.624649e-03  3.336725e-03
+     vertex  3.623160e-03  3.300156e-03  3.038007e-03
+   endloop
+ endfacet
+ facet normal  7.087650e-01  6.060150e-01  3.611066e-01
+   outer loop
+     vertex  3.623160e-03  3.944959e-03  2.134905e-03
+     vertex  3.623160e-03  3.755185e-03  2.453385e-03
+     vertex  4.064214e-03  3.581259e-03  1.879590e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  5.398124e-01  4.571978e-01
+   outer loop
+     vertex  2.741053e-03  3.949143e-03  3.635442e-03
+     vertex  2.300000e-03  4.583920e-03  3.567808e-03
+     vertex  2.300000e-03  4.273636e-03  3.934159e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  5.002136e-01  5.002136e-01
+   outer loop
+     vertex  2.741053e-03  3.949143e-03  3.635442e-03
+     vertex  2.300000e-03  4.273636e-03  3.934159e-03
+     vertex  2.741053e-03  3.635442e-03  3.949143e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  5.002136e-01  5.002136e-01
+   outer loop
+     vertex  2.741053e-03  3.949143e-03  3.635442e-03
+     vertex  3.182107e-03  3.336725e-03  3.624649e-03
+     vertex  3.182107e-03  3.624649e-03  3.336725e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  5.002136e-01  5.002136e-01
+   outer loop
+     vertex  2.741053e-03  3.949143e-03  3.635442e-03
+     vertex  2.741053e-03  3.635442e-03  3.949143e-03
+     vertex  3.182107e-03  3.336725e-03  3.624649e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  5.757238e-01  4.110589e-01
+   outer loop
+     vertex  3.182107e-03  4.124421e-03  2.694618e-03
+     vertex  3.182107e-03  3.887814e-03  3.026007e-03
+     vertex  3.623160e-03  3.539761e-03  2.755106e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  5.757238e-01  4.110589e-01
+   outer loop
+     vertex  3.182107e-03  4.124421e-03  2.694618e-03
+     vertex  3.623160e-03  3.539761e-03  2.755106e-03
+     vertex  3.623160e-03  3.755185e-03  2.453385e-03
+   endloop
+ endfacet
+ facet normal  7.127887e-01  6.395873e-01  2.878549e-01
+   outer loop
+     vertex  3.623160e-03  4.107784e-03  1.801841e-03
+     vertex  4.064214e-03  3.581259e-03  1.879590e-03
+     vertex  4.064214e-03  3.781707e-03  1.434212e-03
+   endloop
+ endfacet
+ facet normal  7.053562e-01  6.368271e-01  3.113258e-01
+   outer loop
+     vertex  3.623160e-03  4.107784e-03  1.801841e-03
+     vertex  3.623160e-03  3.944959e-03  2.134905e-03
+     vertex  4.064214e-03  3.581259e-03  1.879590e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  5.757238e-01  4.110589e-01
+   outer loop
+     vertex  2.741053e-03  4.235867e-03  3.296907e-03
+     vertex  2.300000e-03  4.862891e-03  3.177085e-03
+     vertex  2.300000e-03  4.583920e-03  3.567808e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  5.398124e-01  4.571978e-01
+   outer loop
+     vertex  2.741053e-03  4.235867e-03  3.296907e-03
+     vertex  2.300000e-03  4.583920e-03  3.567808e-03
+     vertex  2.741053e-03  3.949143e-03  3.635442e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  5.398124e-01  4.571978e-01
+   outer loop
+     vertex  2.741053e-03  4.235867e-03  3.296907e-03
+     vertex  3.182107e-03  3.624649e-03  3.336725e-03
+     vertex  3.182107e-03  3.887814e-03  3.026007e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  5.398124e-01  4.571978e-01
+   outer loop
+     vertex  2.741053e-03  4.235867e-03  3.296907e-03
+     vertex  2.741053e-03  3.949143e-03  3.635442e-03
+     vertex  3.182107e-03  3.624649e-03  3.336725e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.077024e-01  3.621120e-01
+   outer loop
+     vertex  3.182107e-03  4.332853e-03  2.344823e-03
+     vertex  3.623160e-03  3.755185e-03  2.453385e-03
+     vertex  3.623160e-03  3.944959e-03  2.134905e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.077024e-01  3.621120e-01
+   outer loop
+     vertex  3.182107e-03  4.332853e-03  2.344823e-03
+     vertex  3.182107e-03  4.124421e-03  2.694618e-03
+     vertex  3.623160e-03  3.755185e-03  2.453385e-03
+   endloop
+ endfacet
+ facet normal  7.115080e-01  6.708613e-01  2.090489e-01
+   outer loop
+     vertex  3.623160e-03  4.242548e-03  1.456469e-03
+     vertex  4.064214e-03  3.781707e-03  1.434212e-03
+     vertex  4.064214e-03  3.927010e-03  9.679209e-04
+   endloop
+ endfacet
+ facet normal  7.041645e-01  6.614640e-01  2.581041e-01
+   outer loop
+     vertex  3.623160e-03  4.242548e-03  1.456469e-03
+     vertex  3.623160e-03  4.107784e-03  1.801841e-03
+     vertex  4.064214e-03  3.781707e-03  1.434212e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.077024e-01  3.621120e-01
+   outer loop
+     vertex  2.741053e-03  4.493656e-03  2.935852e-03
+     vertex  2.300000e-03  5.108643e-03  2.764659e-03
+     vertex  2.300000e-03  4.862891e-03  3.177085e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  5.757238e-01  4.110589e-01
+   outer loop
+     vertex  2.741053e-03  4.493656e-03  2.935852e-03
+     vertex  2.300000e-03  4.862891e-03  3.177085e-03
+     vertex  2.741053e-03  4.235867e-03  3.296907e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  5.757238e-01  4.110589e-01
+   outer loop
+     vertex  2.741053e-03  4.493656e-03  2.935852e-03
+     vertex  2.741053e-03  4.235867e-03  3.296907e-03
+     vertex  3.182107e-03  3.887814e-03  3.026007e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  5.757238e-01  4.110589e-01
+   outer loop
+     vertex  2.741053e-03  4.493656e-03  2.935852e-03
+     vertex  3.182107e-03  3.887814e-03  3.026007e-03
+     vertex  3.182107e-03  4.124421e-03  2.694618e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.355297e-01  3.106916e-01
+   outer loop
+     vertex  3.182107e-03  4.511688e-03  1.979010e-03
+     vertex  3.623160e-03  3.944959e-03  2.134905e-03
+     vertex  3.623160e-03  4.107784e-03  1.801841e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.355297e-01  3.106916e-01
+   outer loop
+     vertex  3.182107e-03  4.511688e-03  1.979010e-03
+     vertex  3.182107e-03  4.332853e-03  2.344823e-03
+     vertex  3.623160e-03  3.944959e-03  2.134905e-03
+   endloop
+ endfacet
+ facet normal  7.077215e-01  6.771209e-01  2.015876e-01
+   outer loop
+     vertex  3.623160e-03  4.348332e-03  1.101147e-03
+     vertex  3.623160e-03  4.242548e-03  1.456469e-03
+     vertex  4.064214e-03  3.927010e-03  9.679209e-04
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.355297e-01  3.106916e-01
+   outer loop
+     vertex  2.741053e-03  4.720748e-03  2.554741e-03
+     vertex  2.300000e-03  5.319498e-03  2.333348e-03
+     vertex  2.300000e-03  5.108643e-03  2.764659e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.077024e-01  3.621120e-01
+   outer loop
+     vertex  2.741053e-03  4.720748e-03  2.554741e-03
+     vertex  2.300000e-03  5.108643e-03  2.764659e-03
+     vertex  2.741053e-03  4.493656e-03  2.935852e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.077024e-01  3.621120e-01
+   outer loop
+     vertex  2.741053e-03  4.720748e-03  2.554741e-03
+     vertex  3.182107e-03  4.124421e-03  2.694618e-03
+     vertex  3.182107e-03  4.332853e-03  2.344823e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.077024e-01  3.621120e-01
+   outer loop
+     vertex  2.741053e-03  4.720748e-03  2.554741e-03
+     vertex  2.741053e-03  4.493656e-03  2.935852e-03
+     vertex  3.182107e-03  4.124421e-03  2.694618e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.590158e-01  2.571488e-01
+   outer loop
+     vertex  3.182107e-03  4.659704e-03  1.599678e-03
+     vertex  3.623160e-03  4.107784e-03  1.801841e-03
+     vertex  3.623160e-03  4.242548e-03  1.456469e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.590158e-01  2.571488e-01
+   outer loop
+     vertex  3.182107e-03  4.659704e-03  1.599678e-03
+     vertex  3.182107e-03  4.511688e-03  1.979010e-03
+     vertex  3.623160e-03  4.107784e-03  1.801841e-03
+   endloop
+ endfacet
+ facet normal  7.125047e-01  6.901740e-01  1.264791e-01
+   outer loop
+     vertex  3.623160e-03  4.424412e-03  7.383038e-04
+     vertex  4.064214e-03  3.927010e-03  9.679209e-04
+     vertex  4.064214e-03  4.015047e-03  4.875150e-04
+   endloop
+ endfacet
+ facet normal  7.060157e-01  6.931235e-01  1.453327e-01
+   outer loop
+     vertex  3.623160e-03  4.424412e-03  7.383038e-04
+     vertex  3.623160e-03  4.348332e-03  1.101147e-03
+     vertex  4.064214e-03  3.927010e-03  9.679209e-04
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.590158e-01  2.571488e-01
+   outer loop
+     vertex  2.741053e-03  4.915593e-03  2.156179e-03
+     vertex  2.300000e-03  5.494016e-03  1.886098e-03
+     vertex  2.300000e-03  5.319498e-03  2.333348e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.355297e-01  3.106916e-01
+   outer loop
+     vertex  2.741053e-03  4.915593e-03  2.156179e-03
+     vertex  2.300000e-03  5.319498e-03  2.333348e-03
+     vertex  2.741053e-03  4.720748e-03  2.554741e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.355297e-01  3.106916e-01
+   outer loop
+     vertex  2.741053e-03  4.915593e-03  2.156179e-03
+     vertex  3.182107e-03  4.332853e-03  2.344823e-03
+     vertex  3.182107e-03  4.511688e-03  1.979010e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.355297e-01  3.106916e-01
+   outer loop
+     vertex  2.741053e-03  4.915593e-03  2.156179e-03
+     vertex  2.741053e-03  4.720748e-03  2.554741e-03
+     vertex  3.182107e-03  4.332853e-03  2.344823e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.780001e-01  2.018494e-01
+   outer loop
+     vertex  3.182107e-03  4.775889e-03  1.209419e-03
+     vertex  3.623160e-03  4.242548e-03  1.456469e-03
+     vertex  3.623160e-03  4.348332e-03  1.101147e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.780001e-01  2.018494e-01
+   outer loop
+     vertex  3.182107e-03  4.775889e-03  1.209419e-03
+     vertex  3.182107e-03  4.659704e-03  1.599678e-03
+     vertex  3.623160e-03  4.242548e-03  1.456469e-03
+   endloop
+ endfacet
+ facet normal  7.120781e-01  7.008194e-01  4.239176e-02
+   outer loop
+     vertex  3.623160e-03  4.470269e-03  3.704171e-04
+     vertex  4.064214e-03  4.015047e-03  4.875150e-04
+     vertex  4.064214e-03  4.044536e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal  7.040317e-01  7.047149e-01  8.784262e-02
+   outer loop
+     vertex  3.623160e-03  4.470269e-03  3.704171e-04
+     vertex  3.623160e-03  4.424412e-03  7.383038e-04
+     vertex  4.064214e-03  4.015047e-03  4.875150e-04
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.590158e-01  2.571488e-01
+   outer loop
+     vertex  2.741053e-03  5.076860e-03  1.742888e-03
+     vertex  2.741053e-03  4.915593e-03  2.156179e-03
+     vertex  3.182107e-03  4.511688e-03  1.979010e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.780001e-01  2.018494e-01
+   outer loop
+     vertex  2.741053e-03  5.076860e-03  1.742888e-03
+     vertex  2.300000e-03  5.631004e-03  1.425964e-03
+     vertex  2.300000e-03  5.494016e-03  1.886098e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.590158e-01  2.571488e-01
+   outer loop
+     vertex  2.741053e-03  5.076860e-03  1.742888e-03
+     vertex  2.300000e-03  5.494016e-03  1.886098e-03
+     vertex  2.741053e-03  4.915593e-03  2.156179e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.590158e-01  2.571488e-01
+   outer loop
+     vertex  2.741053e-03  5.076860e-03  1.742888e-03
+     vertex  3.182107e-03  4.511688e-03  1.979010e-03
+     vertex  3.182107e-03  4.659704e-03  1.599678e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.923530e-01  1.451712e-01
+   outer loop
+     vertex  3.182107e-03  4.859450e-03  8.108988e-04
+     vertex  3.182107e-03  4.775889e-03  1.209419e-03
+     vertex  3.623160e-03  4.348332e-03  1.101147e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.923530e-01  1.451712e-01
+   outer loop
+     vertex  3.182107e-03  4.859450e-03  8.108988e-04
+     vertex  3.623160e-03  4.348332e-03  1.101147e-03
+     vertex  3.623160e-03  4.424412e-03  7.383038e-04
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.780001e-01  2.018494e-01
+   outer loop
+     vertex  2.741053e-03  5.203447e-03  1.317692e-03
+     vertex  2.300000e-03  5.631004e-03  1.425964e-03
+     vertex  2.741053e-03  5.076860e-03  1.742888e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.780001e-01  2.018494e-01
+   outer loop
+     vertex  2.741053e-03  5.203447e-03  1.317692e-03
+     vertex  2.741053e-03  5.076860e-03  1.742888e-03
+     vertex  3.182107e-03  4.659704e-03  1.599678e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.923530e-01  1.451712e-01
+   outer loop
+     vertex  2.741053e-03  5.203447e-03  1.317692e-03
+     vertex  2.300000e-03  5.729526e-03  9.560888e-04
+     vertex  2.300000e-03  5.631004e-03  1.425964e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.780001e-01  2.018494e-01
+   outer loop
+     vertex  2.741053e-03  5.203447e-03  1.317692e-03
+     vertex  3.182107e-03  4.659704e-03  1.599678e-03
+     vertex  3.182107e-03  4.775889e-03  1.209419e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  7.068046e-01  2.923365e-02
+   outer loop
+     vertex  3.182107e-03  4.909816e-03  4.068390e-04
+     vertex  3.623160e-03  4.470269e-03  3.704171e-04
+     vertex  4.064214e-03  4.044536e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal  7.068046e-01  7.019764e-01  8.750126e-02
+   outer loop
+     vertex  3.182107e-03  4.909816e-03  4.068390e-04
+     vertex  3.182107e-03  4.859450e-03  8.108988e-04
+     vertex  3.623160e-03  4.424412e-03  7.383038e-04
+   endloop
+ endfacet
+ facet normal  7.068046e-01  7.068046e-01  2.923365e-02
+   outer loop
+     vertex  3.182107e-03  4.909816e-03  4.068390e-04
+     vertex  4.064214e-03  4.044536e-03  0.000000e+00
+     vertex  2.300000e-03  5.808750e-03  1.778417e-19
+   endloop
+ endfacet
+ facet normal  7.068046e-01  7.019764e-01  8.750126e-02
+   outer loop
+     vertex  3.182107e-03  4.909816e-03  4.068390e-04
+     vertex  3.623160e-03  4.424412e-03  7.383038e-04
+     vertex  3.623160e-03  4.470269e-03  3.704171e-04
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.923530e-01  1.451712e-01
+   outer loop
+     vertex  2.741053e-03  5.294488e-03  8.834938e-04
+     vertex  2.741053e-03  5.203447e-03  1.317692e-03
+     vertex  3.182107e-03  4.775889e-03  1.209419e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  7.019764e-01  8.750126e-02
+   outer loop
+     vertex  2.741053e-03  5.294488e-03  8.834938e-04
+     vertex  2.300000e-03  5.788910e-03  4.796828e-04
+     vertex  2.300000e-03  5.729526e-03  9.560888e-04
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.923530e-01  1.451712e-01
+   outer loop
+     vertex  2.741053e-03  5.294488e-03  8.834938e-04
+     vertex  3.182107e-03  4.775889e-03  1.209419e-03
+     vertex  3.182107e-03  4.859450e-03  8.108988e-04
+   endloop
+ endfacet
+ facet normal  7.068046e-01  6.923530e-01  1.451712e-01
+   outer loop
+     vertex  2.741053e-03  5.294488e-03  8.834938e-04
+     vertex  2.300000e-03  5.729526e-03  9.560888e-04
+     vertex  2.741053e-03  5.203447e-03  1.317692e-03
+   endloop
+ endfacet
+ facet normal  7.068046e-01  7.019764e-01  8.750126e-02
+   outer loop
+     vertex  2.741053e-03  5.349363e-03  4.432609e-04
+     vertex  2.300000e-03  5.788910e-03  4.796828e-04
+     vertex  2.741053e-03  5.294488e-03  8.834938e-04
+   endloop
+ endfacet
+ facet normal  7.068046e-01  7.068046e-01  2.923365e-02
+   outer loop
+     vertex  2.741053e-03  5.349363e-03  4.432609e-04
+     vertex  2.300000e-03  5.808750e-03  1.778417e-19
+     vertex  2.300000e-03  5.788910e-03  4.796828e-04
+   endloop
+ endfacet
+ facet normal  7.068046e-01  7.068046e-01  2.923365e-02
+   outer loop
+     vertex  2.741053e-03  5.349363e-03  4.432609e-04
+     vertex  3.182107e-03  4.909816e-03  4.068390e-04
+     vertex  2.300000e-03  5.808750e-03  1.778417e-19
+   endloop
+ endfacet
+ facet normal  7.068046e-01  7.019764e-01  8.750126e-02
+   outer loop
+     vertex  2.741053e-03  5.349363e-03  4.432609e-04
+     vertex  2.741053e-03  5.294488e-03  8.834938e-04
+     vertex  3.182107e-03  4.859450e-03  8.108988e-04
+   endloop
+ endfacet
+ facet normal  7.068046e-01  7.019764e-01  8.750126e-02
+   outer loop
+     vertex  2.741053e-03  5.349363e-03  4.432609e-04
+     vertex  3.182107e-03  4.859450e-03  8.108988e-04
+     vertex  3.182107e-03  4.909816e-03  4.068390e-04
+   endloop
+ endfacet
+ facet normal  6.337009e-01  4.670749e-02  7.721668e-01
+   outer loop
+     vertex  4.064214e-03  4.490337e-19  4.044536e-03
+     vertex  4.367287e-03  4.214197e-19  3.795811e-03
+     vertex  4.064214e-03  4.875150e-04  4.015047e-03
+   endloop
+ endfacet
+ facet normal  1.094675e-01  9.914578e-01  7.091046e-02
+   outer loop
+     vertex  5.088246e-03  3.471681e-03  4.215384e-04
+     vertex  5.478427e-03  3.423545e-03  4.922314e-04
+     vertex  5.478427e-03  3.458750e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal  9.784003e-02  9.933865e-01  6.008881e-02
+   outer loop
+     vertex  5.088246e-03  3.471681e-03  4.215384e-04
+     vertex  5.478427e-03  3.458750e-03  0.000000e+00
+     vertex  5.088246e-03  3.497179e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal  2.897996e-01  9.553412e-01  5.778750e-02
+   outer loop
+     vertex  4.713060e-03  3.584663e-03  4.352569e-04
+     vertex  5.088246e-03  3.497179e-03  0.000000e+00
+     vertex  4.713060e-03  3.610991e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal  2.897996e-01  9.553412e-01  5.778750e-02
+   outer loop
+     vertex  4.713060e-03  3.584663e-03  4.352569e-04
+     vertex  5.088246e-03  3.471681e-03  4.215384e-04
+     vertex  5.088246e-03  3.497179e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal  1.168908e-01  9.704483e-01  2.111081e-01
+   outer loop
+     vertex  5.088246e-03  3.395558e-03  8.369298e-04
+     vertex  5.478427e-03  3.318646e-03  9.744425e-04
+     vertex  5.478427e-03  3.423545e-03  4.922314e-04
+   endloop
+ endfacet
+ facet normal  8.834267e-02  9.797741e-01  1.795503e-01
+   outer loop
+     vertex  5.088246e-03  3.395558e-03  8.369298e-04
+     vertex  5.478427e-03  3.423545e-03  4.922314e-04
+     vertex  5.088246e-03  3.471681e-03  4.215384e-04
+   endloop
+ endfacet
+ facet normal  9.799371e-02  9.608037e-01  2.593328e-01
+   outer loop
+     vertex  5.088246e-03  3.355519e-03  9.852693e-04
+     vertex  5.478427e-03  3.318646e-03  9.744425e-04
+     vertex  5.088246e-03  3.395558e-03  8.369298e-04
+   endloop
+ endfacet
+ facet normal  6.337009e-01  7.721668e-01  4.670749e-02
+   outer loop
+     vertex  4.367287e-03  3.768135e-03  4.575344e-04
+     vertex  4.064214e-03  4.044536e-03  0.000000e+00
+     vertex  4.064214e-03  4.015047e-03  4.875150e-04
+   endloop
+ endfacet
+ facet normal  4.707274e-01  8.806690e-01  5.327066e-02
+   outer loop
+     vertex  4.367287e-03  3.768135e-03  4.575344e-04
+     vertex  4.713060e-03  3.610991e-03  0.000000e+00
+     vertex  4.367287e-03  3.795811e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal  6.337009e-01  7.721668e-01  4.670749e-02
+   outer loop
+     vertex  4.367287e-03  3.768135e-03  4.575344e-04
+     vertex  4.367287e-03  3.795811e-03  0.000000e+00
+     vertex  4.064214e-03  4.044536e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal  4.707274e-01  8.806690e-01  5.327066e-02
+   outer loop
+     vertex  4.367287e-03  3.768135e-03  4.575344e-04
+     vertex  4.713060e-03  3.584663e-03  4.352569e-04
+     vertex  4.713060e-03  3.610991e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal  2.897996e-01  9.414102e-01  1.725198e-01
+   outer loop
+     vertex  4.713060e-03  3.506062e-03  8.641667e-04
+     vertex  5.088246e-03  3.471681e-03  4.215384e-04
+     vertex  4.713060e-03  3.584663e-03  4.352569e-04
+   endloop
+ endfacet
+ facet normal  2.897996e-01  9.414102e-01  1.725198e-01
+   outer loop
+     vertex  4.713060e-03  3.506062e-03  8.641667e-04
+     vertex  5.088246e-03  3.395558e-03  8.369298e-04
+     vertex  5.088246e-03  3.471681e-03  4.215384e-04
+   endloop
+ endfacet
+ facet normal  1.200670e-01  9.301716e-01  3.469361e-01
+   outer loop
+     vertex  5.088246e-03  3.269920e-03  1.240117e-03
+     vertex  5.478427e-03  3.146190e-03  1.436817e-03
+     vertex  5.478427e-03  3.318646e-03  9.744425e-04
+   endloop
+ endfacet
+ facet normal  9.794540e-02  9.433971e-01  3.168731e-01
+   outer loop
+     vertex  5.088246e-03  3.269920e-03  1.240117e-03
+     vertex  5.478427e-03  3.318646e-03  9.744425e-04
+     vertex  5.088246e-03  3.355519e-03  9.852693e-04
+   endloop
+ endfacet
+ facet normal  2.902205e-01  9.238972e-01  2.493713e-01
+   outer loop
+     vertex  4.713060e-03  3.464720e-03  1.017334e-03
+     vertex  5.088246e-03  3.355519e-03  9.852693e-04
+     vertex  5.088246e-03  3.395558e-03  8.369298e-04
+   endloop
+ endfacet
+ facet normal  2.902205e-01  9.238972e-01  2.493713e-01
+   outer loop
+     vertex  4.713060e-03  3.464720e-03  1.017334e-03
+     vertex  5.088246e-03  3.395558e-03  8.369298e-04
+     vertex  4.713060e-03  3.506062e-03  8.641667e-04
+   endloop
+ endfacet
+ facet normal  9.796444e-02  9.183863e-01  3.833662e-01
+   outer loop
+     vertex  5.088246e-03  3.181146e-03  1.452781e-03
+     vertex  5.478427e-03  3.146190e-03  1.436817e-03
+     vertex  5.088246e-03  3.269920e-03  1.240117e-03
+   endloop
+ endfacet
+ facet normal  6.337009e-01  7.609069e-01  1.394414e-01
+   outer loop
+     vertex  4.367287e-03  3.685511e-03  9.083970e-04
+     vertex  4.064214e-03  4.015047e-03  4.875150e-04
+     vertex  4.064214e-03  3.927010e-03  9.679209e-04
+   endloop
+ endfacet
+ facet normal  6.337009e-01  7.609069e-01  1.394414e-01
+   outer loop
+     vertex  4.367287e-03  3.685511e-03  9.083970e-04
+     vertex  4.367287e-03  3.768135e-03  4.575344e-04
+     vertex  4.064214e-03  4.015047e-03  4.875150e-04
+   endloop
+ endfacet
+ facet normal  4.707274e-01  8.678269e-01  1.590352e-01
+   outer loop
+     vertex  4.367287e-03  3.685511e-03  9.083970e-04
+     vertex  4.713060e-03  3.506062e-03  8.641667e-04
+     vertex  4.713060e-03  3.584663e-03  4.352569e-04
+   endloop
+ endfacet
+ facet normal  4.707274e-01  8.678269e-01  1.590352e-01
+   outer loop
+     vertex  4.367287e-03  3.685511e-03  9.083970e-04
+     vertex  4.713060e-03  3.584663e-03  4.352569e-04
+     vertex  4.367287e-03  3.768135e-03  4.575344e-04
+   endloop
+ endfacet
+ facet normal  2.900882e-01  9.071929e-01  3.047126e-01
+   outer loop
+     vertex  4.713060e-03  3.376335e-03  1.280475e-03
+     vertex  5.088246e-03  3.269920e-03  1.240117e-03
+     vertex  5.088246e-03  3.355519e-03  9.852693e-04
+   endloop
+ endfacet
+ facet normal  2.900882e-01  9.071929e-01  3.047126e-01
+   outer loop
+     vertex  4.713060e-03  3.376335e-03  1.280475e-03
+     vertex  5.088246e-03  3.355519e-03  9.852693e-04
+     vertex  4.713060e-03  3.464720e-03  1.017334e-03
+   endloop
+ endfacet
+ facet normal  1.190086e-01  8.714415e-01  4.758431e-01
+   outer loop
+     vertex  5.088246e-03  3.096599e-03  1.625220e-03
+     vertex  5.478427e-03  2.909686e-03  1.869941e-03
+     vertex  5.478427e-03  3.146190e-03  1.436817e-03
+   endloop
+ endfacet
+ facet normal  9.798054e-02  8.935622e-01  4.381168e-01
+   outer loop
+     vertex  5.088246e-03  3.096599e-03  1.625220e-03
+     vertex  5.478427e-03  3.146190e-03  1.436817e-03
+     vertex  5.088246e-03  3.181146e-03  1.452781e-03
+   endloop
+ endfacet
+ facet normal  6.237564e-01  7.462278e-01  2.325340e-01
+   outer loop
+     vertex  4.367287e-03  3.642054e-03  1.069403e-03
+     vertex  4.064214e-03  3.927010e-03  9.679209e-04
+     vertex  4.064214e-03  3.781707e-03  1.434212e-03
+   endloop
+ endfacet
+ facet normal  4.713083e-01  8.514969e-01  2.298295e-01
+   outer loop
+     vertex  4.367287e-03  3.642054e-03  1.069403e-03
+     vertex  4.713060e-03  3.506062e-03  8.641667e-04
+     vertex  4.367287e-03  3.685511e-03  9.083970e-04
+   endloop
+ endfacet
+ facet normal  6.343018e-01  7.463757e-01  2.014560e-01
+   outer loop
+     vertex  4.367287e-03  3.642054e-03  1.069403e-03
+     vertex  4.367287e-03  3.685511e-03  9.083970e-04
+     vertex  4.064214e-03  3.927010e-03  9.679209e-04
+   endloop
+ endfacet
+ facet normal  4.713083e-01  8.514969e-01  2.298295e-01
+   outer loop
+     vertex  4.367287e-03  3.642054e-03  1.069403e-03
+     vertex  4.713060e-03  3.464720e-03  1.017334e-03
+     vertex  4.713060e-03  3.506062e-03  8.641667e-04
+   endloop
+ endfacet
+ facet normal  2.901403e-01  8.831290e-01  3.686486e-01
+   outer loop
+     vertex  4.713060e-03  3.284673e-03  1.500060e-03
+     vertex  5.088246e-03  3.181146e-03  1.452781e-03
+     vertex  5.088246e-03  3.269920e-03  1.240117e-03
+   endloop
+ endfacet
+ facet normal  2.901403e-01  8.831290e-01  3.686486e-01
+   outer loop
+     vertex  4.713060e-03  3.284673e-03  1.500060e-03
+     vertex  5.088246e-03  3.269920e-03  1.240117e-03
+     vertex  4.713060e-03  3.376335e-03  1.280475e-03
+   endloop
+ endfacet
+ facet normal  9.792345e-02  8.600355e-01  5.007494e-01
+   outer loop
+     vertex  5.088246e-03  2.942015e-03  1.890718e-03
+     vertex  5.478427e-03  2.909686e-03  1.869941e-03
+     vertex  5.088246e-03  3.096599e-03  1.625220e-03
+   endloop
+ endfacet
+ facet normal  4.711257e-01  8.361590e-01  2.808534e-01
+   outer loop
+     vertex  4.367287e-03  3.549145e-03  1.346013e-03
+     vertex  4.713060e-03  3.376335e-03  1.280475e-03
+     vertex  4.713060e-03  3.464720e-03  1.017334e-03
+   endloop
+ endfacet
+ facet normal  4.711257e-01  8.361590e-01  2.808534e-01
+   outer loop
+     vertex  4.367287e-03  3.549145e-03  1.346013e-03
+     vertex  4.713060e-03  3.464720e-03  1.017334e-03
+     vertex  4.367287e-03  3.642054e-03  1.069403e-03
+   endloop
+ endfacet
+ facet normal  6.341130e-01  7.329972e-01  2.462028e-01
+   outer loop
+     vertex  4.367287e-03  3.549145e-03  1.346013e-03
+     vertex  4.367287e-03  3.642054e-03  1.069403e-03
+     vertex  4.064214e-03  3.781707e-03  1.434212e-03
+   endloop
+ endfacet
+ facet normal  2.901844e-01  8.592473e-01  4.212921e-01
+   outer loop
+     vertex  4.713060e-03  3.197374e-03  1.678111e-03
+     vertex  5.088246e-03  3.096599e-03  1.625220e-03
+     vertex  5.088246e-03  3.181146e-03  1.452781e-03
+   endloop
+ endfacet
+ facet normal  2.901844e-01  8.592473e-01  4.212921e-01
+   outer loop
+     vertex  4.713060e-03  3.197374e-03  1.678111e-03
+     vertex  5.088246e-03  3.181146e-03  1.452781e-03
+     vertex  4.713060e-03  3.284673e-03  1.500060e-03
+   endloop
+ endfacet
+ facet normal  4.711976e-01  8.139573e-01  3.397739e-01
+   outer loop
+     vertex  4.367287e-03  3.452791e-03  1.576837e-03
+     vertex  4.713060e-03  3.376335e-03  1.280475e-03
+     vertex  4.367287e-03  3.549145e-03  1.346013e-03
+   endloop
+ endfacet
+ facet normal  4.711976e-01  8.139573e-01  3.397739e-01
+   outer loop
+     vertex  4.367287e-03  3.452791e-03  1.576837e-03
+     vertex  4.713060e-03  3.284673e-03  1.500060e-03
+     vertex  4.713060e-03  3.376335e-03  1.280475e-03
+   endloop
+ endfacet
+ facet normal  6.341874e-01  7.135094e-01  2.978435e-01
+   outer loop
+     vertex  4.367287e-03  3.452791e-03  1.576837e-03
+     vertex  4.367287e-03  3.549145e-03  1.346013e-03
+     vertex  4.064214e-03  3.781707e-03  1.434212e-03
+   endloop
+ endfacet
+ facet normal  6.230340e-01  7.132833e-01  3.210227e-01
+   outer loop
+     vertex  4.367287e-03  3.452791e-03  1.576837e-03
+     vertex  4.064214e-03  3.781707e-03  1.434212e-03
+     vertex  4.064214e-03  3.581259e-03  1.879590e-03
+   endloop
+ endfacet
+ facet normal  2.900281e-01  8.270444e-01  4.815405e-01
+   outer loop
+     vertex  4.713060e-03  3.037759e-03  1.952249e-03
+     vertex  5.088246e-03  3.096599e-03  1.625220e-03
+     vertex  4.713060e-03  3.197374e-03  1.678111e-03
+   endloop
+ endfacet
+ facet normal  2.900281e-01  8.270444e-01  4.815405e-01
+   outer loop
+     vertex  4.713060e-03  3.037759e-03  1.952249e-03
+     vertex  5.088246e-03  2.942015e-03  1.890718e-03
+     vertex  5.088246e-03  3.096599e-03  1.625220e-03
+   endloop
+ endfacet
+ facet normal  4.712585e-01  7.919281e-01  3.882852e-01
+   outer loop
+     vertex  4.367287e-03  3.361024e-03  1.764001e-03
+     vertex  4.713060e-03  3.197374e-03  1.678111e-03
+     vertex  4.713060e-03  3.284673e-03  1.500060e-03
+   endloop
+ endfacet
+ facet normal  4.712585e-01  7.919281e-01  3.882852e-01
+   outer loop
+     vertex  4.367287e-03  3.361024e-03  1.764001e-03
+     vertex  4.713060e-03  3.284673e-03  1.500060e-03
+     vertex  4.367287e-03  3.452791e-03  1.576837e-03
+   endloop
+ endfacet
+ facet normal  6.342503e-01  6.941779e-01  3.403580e-01
+   outer loop
+     vertex  4.367287e-03  3.361024e-03  1.764001e-03
+     vertex  4.367287e-03  3.452791e-03  1.576837e-03
+     vertex  4.064214e-03  3.581259e-03  1.879590e-03
+   endloop
+ endfacet
+ facet normal  9.776979e-02  7.967059e-01  5.964066e-01
+   outer loop
+     vertex  5.088246e-03  2.642992e-03  2.290165e-03
+     vertex  5.478427e-03  2.613949e-03  2.265000e-03
+     vertex  5.478427e-03  2.909686e-03  1.869941e-03
+   endloop
+ endfacet
+ facet normal  9.776979e-02  7.967059e-01  5.964066e-01
+   outer loop
+     vertex  5.088246e-03  2.642992e-03  2.290165e-03
+     vertex  5.478427e-03  2.909686e-03  1.869941e-03
+     vertex  5.088246e-03  2.942015e-03  1.890718e-03
+   endloop
+ endfacet
+ facet normal  4.710428e-01  7.623099e-01  4.438494e-01
+   outer loop
+     vertex  4.367287e-03  3.193239e-03  2.052170e-03
+     vertex  4.713060e-03  3.037759e-03  1.952249e-03
+     vertex  4.713060e-03  3.197374e-03  1.678111e-03
+   endloop
+ endfacet
+ facet normal  6.340272e-01  6.682865e-01  3.891049e-01
+   outer loop
+     vertex  4.367287e-03  3.193239e-03  2.052170e-03
+     vertex  4.367287e-03  3.361024e-03  1.764001e-03
+     vertex  4.064214e-03  3.581259e-03  1.879590e-03
+   endloop
+ endfacet
+ facet normal  6.251963e-01  6.679095e-01  4.037654e-01
+   outer loop
+     vertex  4.367287e-03  3.193239e-03  2.052170e-03
+     vertex  4.064214e-03  3.581259e-03  1.879590e-03
+     vertex  4.064214e-03  3.328588e-03  2.297559e-03
+   endloop
+ endfacet
+ facet normal  4.710428e-01  7.623099e-01  4.438494e-01
+   outer loop
+     vertex  4.367287e-03  3.193239e-03  2.052170e-03
+     vertex  4.713060e-03  3.197374e-03  1.678111e-03
+     vertex  4.367287e-03  3.361024e-03  1.764001e-03
+   endloop
+ endfacet
+ facet normal  2.896072e-01  7.662345e-01  5.735960e-01
+   outer loop
+     vertex  4.713060e-03  2.729005e-03  2.364696e-03
+     vertex  5.088246e-03  2.942015e-03  1.890718e-03
+     vertex  4.713060e-03  3.037759e-03  1.952249e-03
+   endloop
+ endfacet
+ facet normal  2.896072e-01  7.662345e-01  5.735960e-01
+   outer loop
+     vertex  4.713060e-03  2.729005e-03  2.364696e-03
+     vertex  5.088246e-03  2.642992e-03  2.290165e-03
+     vertex  5.088246e-03  2.942015e-03  1.890718e-03
+   endloop
+ endfacet
+ facet normal  9.780637e-02  7.075709e-01  6.998409e-01
+   outer loop
+     vertex  5.088246e-03  2.319059e-03  2.617676e-03
+     vertex  5.478427e-03  2.613949e-03  2.265000e-03
+     vertex  5.088246e-03  2.642992e-03  2.290165e-03
+   endloop
+ endfacet
+ facet normal  1.041550e-01  7.032609e-01  7.032609e-01
+   outer loop
+     vertex  5.088246e-03  2.319059e-03  2.617676e-03
+     vertex  5.478427e-03  2.265000e-03  2.613949e-03
+     vertex  5.478427e-03  2.613949e-03  2.265000e-03
+   endloop
+ endfacet
+ facet normal  4.704618e-01  7.064139e-01  5.288148e-01
+   outer loop
+     vertex  4.367287e-03  2.868682e-03  2.485727e-03
+     vertex  4.713060e-03  2.729005e-03  2.364696e-03
+     vertex  4.713060e-03  3.037759e-03  1.952249e-03
+   endloop
+ endfacet
+ facet normal  6.301853e-01  6.112045e-01  4.788481e-01
+   outer loop
+     vertex  4.367287e-03  2.868682e-03  2.485727e-03
+     vertex  4.064214e-03  3.328588e-03  2.297559e-03
+     vertex  4.064214e-03  3.027379e-03  2.682024e-03
+   endloop
+ endfacet
+ facet normal  6.444144e-01  6.121551e-01  4.582535e-01
+   outer loop
+     vertex  4.367287e-03  2.868682e-03  2.485727e-03
+     vertex  4.367287e-03  3.193239e-03  2.052170e-03
+     vertex  4.064214e-03  3.328588e-03  2.297559e-03
+   endloop
+ endfacet
+ facet normal  4.704618e-01  7.064139e-01  5.288148e-01
+   outer loop
+     vertex  4.367287e-03  2.868682e-03  2.485727e-03
+     vertex  4.713060e-03  3.037759e-03  1.952249e-03
+     vertex  4.367287e-03  3.193239e-03  2.052170e-03
+   endloop
+ endfacet
+ facet normal  2.897074e-01  6.804896e-01  6.730554e-01
+   outer loop
+     vertex  4.713060e-03  2.394530e-03  2.702866e-03
+     vertex  5.088246e-03  2.642992e-03  2.290165e-03
+     vertex  4.713060e-03  2.729005e-03  2.364696e-03
+   endloop
+ endfacet
+ facet normal  2.897074e-01  6.804896e-01  6.730554e-01
+   outer loop
+     vertex  4.713060e-03  2.394530e-03  2.702866e-03
+     vertex  5.088246e-03  2.319059e-03  2.617676e-03
+     vertex  5.088246e-03  2.642992e-03  2.290165e-03
+   endloop
+ endfacet
+ facet normal  1.137115e-01  5.953906e-01  7.953488e-01
+   outer loop
+     vertex  5.088246e-03  1.986624e-03  2.878122e-03
+     vertex  5.478427e-03  1.869941e-03  2.909686e-03
+     vertex  5.478427e-03  2.265000e-03  2.613949e-03
+   endloop
+ endfacet
+ facet normal  9.256727e-02  6.140709e-01  7.838037e-01
+   outer loop
+     vertex  5.088246e-03  1.986624e-03  2.878122e-03
+     vertex  5.478427e-03  2.265000e-03  2.613949e-03
+     vertex  5.088246e-03  2.319059e-03  2.617676e-03
+   endloop
+ endfacet
+ facet normal  6.337009e-01  5.470024e-01  5.470024e-01
+   outer loop
+     vertex  4.367287e-03  2.517088e-03  2.841205e-03
+     vertex  4.064214e-03  3.027379e-03  2.682024e-03
+     vertex  4.064214e-03  2.682024e-03  3.027379e-03
+   endloop
+ endfacet
+ facet normal  6.376416e-01  5.476913e-01  5.417079e-01
+   outer loop
+     vertex  4.367287e-03  2.517088e-03  2.841205e-03
+     vertex  4.367287e-03  2.868682e-03  2.485727e-03
+     vertex  4.064214e-03  3.027379e-03  2.682024e-03
+   endloop
+ endfacet
+ facet normal  4.706001e-01  6.273305e-01  6.204772e-01
+   outer loop
+     vertex  4.367287e-03  2.517088e-03  2.841205e-03
+     vertex  4.713060e-03  2.394530e-03  2.702866e-03
+     vertex  4.713060e-03  2.729005e-03  2.364696e-03
+   endloop
+ endfacet
+ facet normal  4.706001e-01  6.273305e-01  6.204772e-01
+   outer loop
+     vertex  4.367287e-03  2.517088e-03  2.841205e-03
+     vertex  4.713060e-03  2.729005e-03  2.364696e-03
+     vertex  4.367287e-03  2.868682e-03  2.485727e-03
+   endloop
+ endfacet
+ facet normal  2.897996e-01  5.902538e-01  7.534034e-01
+   outer loop
+     vertex  4.713060e-03  2.051277e-03  2.971787e-03
+     vertex  5.088246e-03  2.319059e-03  2.617676e-03
+     vertex  4.713060e-03  2.394530e-03  2.702866e-03
+   endloop
+ endfacet
+ facet normal  2.897996e-01  5.902538e-01  7.534034e-01
+   outer loop
+     vertex  4.713060e-03  2.051277e-03  2.971787e-03
+     vertex  5.088246e-03  1.986624e-03  2.878122e-03
+     vertex  5.088246e-03  2.319059e-03  2.617676e-03
+   endloop
+ endfacet
+ facet normal  1.190086e-01  4.758431e-01  8.714415e-01
+   outer loop
+     vertex  5.088246e-03  1.625220e-03  3.096599e-03
+     vertex  5.478427e-03  1.436817e-03  3.146190e-03
+     vertex  5.478427e-03  1.869941e-03  2.909686e-03
+   endloop
+ endfacet
+ facet normal  8.517062e-02  5.154580e-01  8.526717e-01
+   outer loop
+     vertex  5.088246e-03  1.625220e-03  3.096599e-03
+     vertex  5.478427e-03  1.869941e-03  2.909686e-03
+     vertex  5.088246e-03  1.986624e-03  2.878122e-03
+   endloop
+ endfacet
+ facet normal  9.798054e-02  4.381168e-01  8.935622e-01
+   outer loop
+     vertex  5.088246e-03  1.452781e-03  3.181146e-03
+     vertex  5.478427e-03  1.436817e-03  3.146190e-03
+     vertex  5.088246e-03  1.625220e-03  3.096599e-03
+   endloop
+ endfacet
+ facet normal  6.337009e-01  4.770802e-01  6.089479e-01
+   outer loop
+     vertex  4.367287e-03  2.156266e-03  3.123891e-03
+     vertex  4.064214e-03  2.682024e-03  3.027379e-03
+     vertex  4.064214e-03  2.297559e-03  3.328588e-03
+   endloop
+ endfacet
+ facet normal  6.337009e-01  4.770802e-01  6.089479e-01
+   outer loop
+     vertex  4.367287e-03  2.156266e-03  3.123891e-03
+     vertex  4.367287e-03  2.517088e-03  2.841205e-03
+     vertex  4.064214e-03  2.682024e-03  3.027379e-03
+   endloop
+ endfacet
+ facet normal  4.707274e-01  5.441179e-01  6.945152e-01
+   outer loop
+     vertex  4.367287e-03  2.156266e-03  3.123891e-03
+     vertex  4.713060e-03  2.394530e-03  2.702866e-03
+     vertex  4.367287e-03  2.517088e-03  2.841205e-03
+   endloop
+ endfacet
+ facet normal  4.707274e-01  5.441179e-01  6.945152e-01
+   outer loop
+     vertex  4.367287e-03  2.156266e-03  3.123891e-03
+     vertex  4.713060e-03  2.051277e-03  2.971787e-03
+     vertex  4.713060e-03  2.394530e-03  2.702866e-03
+   endloop
+ endfacet
+ facet normal  2.897996e-01  4.951375e-01  8.190574e-01
+   outer loop
+     vertex  4.713060e-03  1.678111e-03  3.197374e-03
+     vertex  5.088246e-03  1.986624e-03  2.878122e-03
+     vertex  4.713060e-03  2.051277e-03  2.971787e-03
+   endloop
+ endfacet
+ facet normal  2.897996e-01  4.951375e-01  8.190574e-01
+   outer loop
+     vertex  4.713060e-03  1.678111e-03  3.197374e-03
+     vertex  5.088246e-03  1.625220e-03  3.096599e-03
+     vertex  5.088246e-03  1.986624e-03  2.878122e-03
+   endloop
+ endfacet
+ facet normal  1.200670e-01  3.469361e-01  9.301716e-01
+   outer loop
+     vertex  5.088246e-03  1.240117e-03  3.269920e-03
+     vertex  5.478427e-03  9.744425e-04  3.318646e-03
+     vertex  5.478427e-03  1.436817e-03  3.146190e-03
+   endloop
+ endfacet
+ facet normal  9.796444e-02  3.833662e-01  9.183863e-01
+   outer loop
+     vertex  5.088246e-03  1.240117e-03  3.269920e-03
+     vertex  5.478427e-03  1.436817e-03  3.146190e-03
+     vertex  5.088246e-03  1.452781e-03  3.181146e-03
+   endloop
+ endfacet
+ facet normal  2.901844e-01  4.212921e-01  8.592473e-01
+   outer loop
+     vertex  4.713060e-03  1.500060e-03  3.284673e-03
+     vertex  5.088246e-03  1.452781e-03  3.181146e-03
+     vertex  5.088246e-03  1.625220e-03  3.096599e-03
+   endloop
+ endfacet
+ facet normal  2.901844e-01  4.212921e-01  8.592473e-01
+   outer loop
+     vertex  4.713060e-03  1.500060e-03  3.284673e-03
+     vertex  5.088246e-03  1.625220e-03  3.096599e-03
+     vertex  4.713060e-03  1.678111e-03  3.197374e-03
+   endloop
+ endfacet
+ facet normal  9.794540e-02  3.168731e-01  9.433971e-01
+   outer loop
+     vertex  5.088246e-03  9.852693e-04  3.355519e-03
+     vertex  5.478427e-03  9.744425e-04  3.318646e-03
+     vertex  5.088246e-03  1.240117e-03  3.269920e-03
+   endloop
+ endfacet
+ facet normal  6.337009e-01  4.002012e-01  6.620137e-01
+   outer loop
+     vertex  4.367287e-03  1.764001e-03  3.361024e-03
+     vertex  4.064214e-03  2.297559e-03  3.328588e-03
+     vertex  4.064214e-03  1.879590e-03  3.581259e-03
+   endloop
+ endfacet
+ facet normal  6.337009e-01  4.002012e-01  6.620137e-01
+   outer loop
+     vertex  4.367287e-03  1.764001e-03  3.361024e-03
+     vertex  4.367287e-03  2.156266e-03  3.123891e-03
+     vertex  4.064214e-03  2.297559e-03  3.328588e-03
+   endloop
+ endfacet
+ facet normal  4.707274e-01  4.564361e-01  7.550376e-01
+   outer loop
+     vertex  4.367287e-03  1.764001e-03  3.361024e-03
+     vertex  4.713060e-03  2.051277e-03  2.971787e-03
+     vertex  4.367287e-03  2.156266e-03  3.123891e-03
+   endloop
+ endfacet
+ facet normal  4.707274e-01  4.564361e-01  7.550376e-01
+   outer loop
+     vertex  4.367287e-03  1.764001e-03  3.361024e-03
+     vertex  4.713060e-03  1.678111e-03  3.197374e-03
+     vertex  4.713060e-03  2.051277e-03  2.971787e-03
+   endloop
+ endfacet
+ facet normal  2.901403e-01  3.686486e-01  8.831290e-01
+   outer loop
+     vertex  4.713060e-03  1.280475e-03  3.376335e-03
+     vertex  5.088246e-03  1.240117e-03  3.269920e-03
+     vertex  5.088246e-03  1.452781e-03  3.181146e-03
+   endloop
+ endfacet
+ facet normal  2.901403e-01  3.686486e-01  8.831290e-01
+   outer loop
+     vertex  4.713060e-03  1.280475e-03  3.376335e-03
+     vertex  5.088246e-03  1.452781e-03  3.181146e-03
+     vertex  4.713060e-03  1.500060e-03  3.284673e-03
+   endloop
+ endfacet
+ facet normal  1.168908e-01  2.111081e-01  9.704483e-01
+   outer loop
+     vertex  5.088246e-03  8.369298e-04  3.395558e-03
+     vertex  5.478427e-03  4.922314e-04  3.423545e-03
+     vertex  5.478427e-03  9.744425e-04  3.318646e-03
+   endloop
+ endfacet
+ facet normal  9.799371e-02  2.593328e-01  9.608037e-01
+   outer loop
+     vertex  5.088246e-03  8.369298e-04  3.395558e-03
+     vertex  5.478427e-03  9.744425e-04  3.318646e-03
+     vertex  5.088246e-03  9.852693e-04  3.355519e-03
+   endloop
+ endfacet
+ facet normal  6.230340e-01  3.210227e-01  7.132833e-01
+   outer loop
+     vertex  4.367287e-03  1.576837e-03  3.452791e-03
+     vertex  4.064214e-03  1.879590e-03  3.581259e-03
+     vertex  4.064214e-03  1.434212e-03  3.781707e-03
+   endloop
+ endfacet
+ facet normal  4.712585e-01  3.882852e-01  7.919281e-01
+   outer loop
+     vertex  4.367287e-03  1.576837e-03  3.452791e-03
+     vertex  4.713060e-03  1.500060e-03  3.284673e-03
+     vertex  4.713060e-03  1.678111e-03  3.197374e-03
+   endloop
+ endfacet
+ facet normal  4.712585e-01  3.882852e-01  7.919281e-01
+   outer loop
+     vertex  4.367287e-03  1.576837e-03  3.452791e-03
+     vertex  4.713060e-03  1.678111e-03  3.197374e-03
+     vertex  4.367287e-03  1.764001e-03  3.361024e-03
+   endloop
+ endfacet
+ facet normal  6.342503e-01  3.403580e-01  6.941779e-01
+   outer loop
+     vertex  4.367287e-03  1.576837e-03  3.452791e-03
+     vertex  4.367287e-03  1.764001e-03  3.361024e-03
+     vertex  4.064214e-03  1.879590e-03  3.581259e-03
+   endloop
+ endfacet
+ facet normal  2.900882e-01  3.047126e-01  9.071929e-01
+   outer loop
+     vertex  4.713060e-03  1.017334e-03  3.464720e-03
+     vertex  5.088246e-03  1.240117e-03  3.269920e-03
+     vertex  4.713060e-03  1.280475e-03  3.376335e-03
+   endloop
+ endfacet
+ facet normal  2.900882e-01  3.047126e-01  9.071929e-01
+   outer loop
+     vertex  4.713060e-03  1.017334e-03  3.464720e-03
+     vertex  5.088246e-03  9.852693e-04  3.355519e-03
+     vertex  5.088246e-03  1.240117e-03  3.269920e-03
+   endloop
+ endfacet
+ facet normal  6.341874e-01  2.978435e-01  7.135094e-01
+   outer loop
+     vertex  4.367287e-03  1.346013e-03  3.549145e-03
+     vertex  4.367287e-03  1.576837e-03  3.452791e-03
+     vertex  4.064214e-03  1.434212e-03  3.781707e-03
+   endloop
+ endfacet
+ facet normal  4.711976e-01  3.397739e-01  8.139573e-01
+   outer loop
+     vertex  4.367287e-03  1.346013e-03  3.549145e-03
+     vertex  4.713060e-03  1.280475e-03  3.376335e-03
+     vertex  4.713060e-03  1.500060e-03  3.284673e-03
+   endloop
+ endfacet
+ facet normal  4.711976e-01  3.397739e-01  8.139573e-01
+   outer loop
+     vertex  4.367287e-03  1.346013e-03  3.549145e-03
+     vertex  4.713060e-03  1.500060e-03  3.284673e-03
+     vertex  4.367287e-03  1.576837e-03  3.452791e-03
+   endloop
+ endfacet
+ facet normal  9.776979e-02  7.099740e-02  9.926734e-01
+   outer loop
+     vertex  5.088246e-03  4.977005e-04  3.461583e-03
+     vertex  5.478427e-03  3.839984e-19  3.458750e-03
+     vertex  5.478427e-03  4.922314e-04  3.423545e-03
+   endloop
+ endfacet
+ facet normal  9.776979e-02  7.099740e-02  9.926734e-01
+   outer loop
+     vertex  5.088246e-03  4.977005e-04  3.461583e-03
+     vertex  5.088246e-03  3.882649e-19  3.497179e-03
+     vertex  5.478427e-03  3.839984e-19  3.458750e-03
+   endloop
+ endfacet
+ facet normal  9.789857e-02  1.901309e-01  9.768655e-01
+   outer loop
+     vertex  5.088246e-03  4.977005e-04  3.461583e-03
+     vertex  5.478427e-03  4.922314e-04  3.423545e-03
+     vertex  5.088246e-03  8.369298e-04  3.395558e-03
+   endloop
+ endfacet
+ facet normal  2.902205e-01  2.493713e-01  9.238972e-01
+   outer loop
+     vertex  4.713060e-03  8.641667e-04  3.506062e-03
+     vertex  5.088246e-03  8.369298e-04  3.395558e-03
+     vertex  5.088246e-03  9.852693e-04  3.355519e-03
+   endloop
+ endfacet
+ facet normal  2.902205e-01  2.493713e-01  9.238972e-01
+   outer loop
+     vertex  4.713060e-03  8.641667e-04  3.506062e-03
+     vertex  5.088246e-03  9.852693e-04  3.355519e-03
+     vertex  4.713060e-03  1.017334e-03  3.464720e-03
+   endloop
+ endfacet
+ facet normal  6.237564e-01  2.325340e-01  7.462278e-01
+   outer loop
+     vertex  4.367287e-03  1.069403e-03  3.642054e-03
+     vertex  4.064214e-03  1.434212e-03  3.781707e-03
+     vertex  4.064214e-03  9.679209e-04  3.927010e-03
+   endloop
+ endfacet
+ facet normal  6.341130e-01  2.462028e-01  7.329972e-01
+   outer loop
+     vertex  4.367287e-03  1.069403e-03  3.642054e-03
+     vertex  4.367287e-03  1.346013e-03  3.549145e-03
+     vertex  4.064214e-03  1.434212e-03  3.781707e-03
+   endloop
+ endfacet
+ facet normal  4.711257e-01  2.808534e-01  8.361590e-01
+   outer loop
+     vertex  4.367287e-03  1.069403e-03  3.642054e-03
+     vertex  4.713060e-03  1.017334e-03  3.464720e-03
+     vertex  4.713060e-03  1.280475e-03  3.376335e-03
+   endloop
+ endfacet
+ facet normal  4.711257e-01  2.808534e-01  8.361590e-01
+   outer loop
+     vertex  4.367287e-03  1.069403e-03  3.642054e-03
+     vertex  4.713060e-03  1.280475e-03  3.376335e-03
+     vertex  4.367287e-03  1.346013e-03  3.549145e-03
+   endloop
+ endfacet
+ facet normal  2.896072e-01  6.828198e-02  9.547069e-01
+   outer loop
+     vertex  4.713060e-03  5.138976e-04  3.574236e-03
+     vertex  4.713060e-03  4.009005e-19  3.610991e-03
+     vertex  5.088246e-03  3.882649e-19  3.497179e-03
+   endloop
+ endfacet
+ facet normal  2.896072e-01  6.828198e-02  9.547069e-01
+   outer loop
+     vertex  4.713060e-03  5.138976e-04  3.574236e-03
+     vertex  5.088246e-03  3.882649e-19  3.497179e-03
+     vertex  5.088246e-03  4.977005e-04  3.461583e-03
+   endloop
+ endfacet
+ facet normal  2.899599e-01  1.828409e-01  9.394107e-01
+   outer loop
+     vertex  4.713060e-03  5.138976e-04  3.574236e-03
+     vertex  5.088246e-03  4.977005e-04  3.461583e-03
+     vertex  5.088246e-03  8.369298e-04  3.395558e-03
+   endloop
+ endfacet
+ facet normal  2.899599e-01  1.828409e-01  9.394107e-01
+   outer loop
+     vertex  4.713060e-03  5.138976e-04  3.574236e-03
+     vertex  5.088246e-03  8.369298e-04  3.395558e-03
+     vertex  4.713060e-03  8.641667e-04  3.506062e-03
+   endloop
+ endfacet
+ facet normal  6.343018e-01  2.014560e-01  7.463757e-01
+   outer loop
+     vertex  4.367287e-03  9.083970e-04  3.685511e-03
+     vertex  4.367287e-03  1.069403e-03  3.642054e-03
+     vertex  4.064214e-03  9.679209e-04  3.927010e-03
+   endloop
+ endfacet
+ facet normal  4.713083e-01  2.298295e-01  8.514969e-01
+   outer loop
+     vertex  4.367287e-03  9.083970e-04  3.685511e-03
+     vertex  4.713060e-03  8.641667e-04  3.506062e-03
+     vertex  4.713060e-03  1.017334e-03  3.464720e-03
+   endloop
+ endfacet
+ facet normal  4.713083e-01  2.298295e-01  8.514969e-01
+   outer loop
+     vertex  4.367287e-03  9.083970e-04  3.685511e-03
+     vertex  4.713060e-03  1.017334e-03  3.464720e-03
+     vertex  4.367287e-03  1.069403e-03  3.642054e-03
+   endloop
+ endfacet
+ facet normal  4.709487e-01  1.685356e-01  8.659117e-01
+   outer loop
+     vertex  4.367287e-03  5.402002e-04  3.757175e-03
+     vertex  4.713060e-03  8.641667e-04  3.506062e-03
+     vertex  4.367287e-03  9.083970e-04  3.685511e-03
+   endloop
+ endfacet
+ facet normal  4.704618e-01  6.295115e-02  8.801721e-01
+   outer loop
+     vertex  4.367287e-03  5.402002e-04  3.757175e-03
+     vertex  4.367287e-03  4.214197e-19  3.795811e-03
+     vertex  4.713060e-03  4.009005e-19  3.610991e-03
+   endloop
+ endfacet
+ facet normal  6.273441e-01  1.403722e-01  7.659863e-01
+   outer loop
+     vertex  4.367287e-03  5.402002e-04  3.757175e-03
+     vertex  4.064214e-03  9.679209e-04  3.927010e-03
+     vertex  4.064214e-03  4.875150e-04  4.015047e-03
+   endloop
+ endfacet
+ facet normal  4.704618e-01  6.295115e-02  8.801721e-01
+   outer loop
+     vertex  4.367287e-03  5.402002e-04  3.757175e-03
+     vertex  4.713060e-03  4.009005e-19  3.610991e-03
+     vertex  4.713060e-03  5.138976e-04  3.574236e-03
+   endloop
+ endfacet
+ facet normal  6.339299e-01  1.477552e-01  7.591451e-01
+   outer loop
+     vertex  4.367287e-03  5.402002e-04  3.757175e-03
+     vertex  4.367287e-03  9.083970e-04  3.685511e-03
+     vertex  4.064214e-03  9.679209e-04  3.927010e-03
+   endloop
+ endfacet
+ facet normal  6.415216e-01  5.472464e-02  7.651505e-01
+   outer loop
+     vertex  4.367287e-03  5.402002e-04  3.757175e-03
+     vertex  4.064214e-03  4.875150e-04  4.015047e-03
+     vertex  4.367287e-03  4.214197e-19  3.795811e-03
+   endloop
+ endfacet
+ facet normal  4.709487e-01  1.685356e-01  8.659117e-01
+   outer loop
+     vertex  4.367287e-03  5.402002e-04  3.757175e-03
+     vertex  4.713060e-03  5.138976e-04  3.574236e-03
+     vertex  4.713060e-03  8.641667e-04  3.506062e-03
+   endloop
+ endfacet
+ facet normal  0.000000e+00  7.133918e-02  9.974521e-01
+   outer loop
+     vertex  5.478427e-03  4.922314e-04  3.423545e-03
+     vertex  5.478427e-03  3.839984e-19  3.458750e-03
+     vertex  6.212528e-03  3.839984e-19  3.458750e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  7.133918e-02  9.974521e-01
+   outer loop
+     vertex  5.478427e-03  4.922314e-04  3.423545e-03
+     vertex  6.212528e-03  3.839984e-19  3.458750e-03
+     vertex  6.212528e-03  4.922314e-04  3.423545e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  2.125653e-01  9.771469e-01
+   outer loop
+     vertex  5.478427e-03  9.744425e-04  3.318646e-03
+     vertex  6.212528e-03  4.922314e-04  3.423545e-03
+     vertex  6.212528e-03  9.744425e-04  3.318646e-03
+   endloop
+ endfacet
+ facet normal  0.000000e+00  2.125653e-01  9.771469e-01
+   outer loop
+     vertex  5.478427e-03  9.744425e-04  3.318646e-03
+     vertex  5.478427e-03  4.922314e-04  3.423545e-03
+     vertex  6.212528e-03  4.922314e-04  3.423545e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  3.494642e-01  9.369497e-01
+   outer loop
+     vertex  5.478427e-03  1.436817e-03  3.146190e-03
+     vertex  6.212528e-03  9.744425e-04  3.318646e-03
+     vertex  6.212528e-03  1.436817e-03  3.146190e-03
+   endloop
+ endfacet
+ facet normal  0.000000e+00  3.494642e-01  9.369497e-01
+   outer loop
+     vertex  5.478427e-03  1.436817e-03  3.146190e-03
+     vertex  5.478427e-03  9.744425e-04  3.318646e-03
+     vertex  6.212528e-03  9.744425e-04  3.318646e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  4.792490e-01  8.776790e-01
+   outer loop
+     vertex  5.478427e-03  1.869941e-03  2.909686e-03
+     vertex  6.212528e-03  1.436817e-03  3.146190e-03
+     vertex  6.212528e-03  1.869941e-03  2.909686e-03
+   endloop
+ endfacet
+ facet normal  0.000000e+00  4.792490e-01  8.776790e-01
+   outer loop
+     vertex  5.478427e-03  1.869941e-03  2.909686e-03
+     vertex  5.478427e-03  1.436817e-03  3.146190e-03
+     vertex  6.212528e-03  1.436817e-03  3.146190e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  5.992777e-01  8.005412e-01
+   outer loop
+     vertex  5.478427e-03  2.265000e-03  2.613949e-03
+     vertex  6.212528e-03  1.869941e-03  2.909686e-03
+     vertex  6.212528e-03  2.265000e-03  2.613949e-03
+   endloop
+ endfacet
+ facet normal  0.000000e+00  5.992777e-01  8.005412e-01
+   outer loop
+     vertex  5.478427e-03  2.265000e-03  2.613949e-03
+     vertex  5.478427e-03  1.869941e-03  2.909686e-03
+     vertex  6.212528e-03  1.869941e-03  2.909686e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  7.071068e-01  7.071068e-01
+   outer loop
+     vertex  5.478427e-03  2.613949e-03  2.265000e-03
+     vertex  6.212528e-03  2.265000e-03  2.613949e-03
+     vertex  6.212528e-03  2.613949e-03  2.265000e-03
+   endloop
+ endfacet
+ facet normal  0.000000e+00  7.071068e-01  7.071068e-01
+   outer loop
+     vertex  5.478427e-03  2.613949e-03  2.265000e-03
+     vertex  5.478427e-03  2.265000e-03  2.613949e-03
+     vertex  6.212528e-03  2.265000e-03  2.613949e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  8.005412e-01  5.992777e-01
+   outer loop
+     vertex  5.478427e-03  2.909686e-03  1.869941e-03
+     vertex  6.212528e-03  2.613949e-03  2.265000e-03
+     vertex  6.212528e-03  2.909686e-03  1.869941e-03
+   endloop
+ endfacet
+ facet normal  0.000000e+00  8.005412e-01  5.992777e-01
+   outer loop
+     vertex  5.478427e-03  2.909686e-03  1.869941e-03
+     vertex  5.478427e-03  2.613949e-03  2.265000e-03
+     vertex  6.212528e-03  2.613949e-03  2.265000e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  8.776790e-01  4.792490e-01
+   outer loop
+     vertex  5.478427e-03  3.146190e-03  1.436817e-03
+     vertex  6.212528e-03  2.909686e-03  1.869941e-03
+     vertex  6.212528e-03  3.146190e-03  1.436817e-03
+   endloop
+ endfacet
+ facet normal  0.000000e+00  8.776790e-01  4.792490e-01
+   outer loop
+     vertex  5.478427e-03  3.146190e-03  1.436817e-03
+     vertex  5.478427e-03  2.909686e-03  1.869941e-03
+     vertex  6.212528e-03  2.909686e-03  1.869941e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  9.369497e-01  3.494642e-01
+   outer loop
+     vertex  5.478427e-03  3.318646e-03  9.744425e-04
+     vertex  6.212528e-03  3.146190e-03  1.436817e-03
+     vertex  6.212528e-03  3.318646e-03  9.744425e-04
+   endloop
+ endfacet
+ facet normal  0.000000e+00  9.369497e-01  3.494642e-01
+   outer loop
+     vertex  5.478427e-03  3.318646e-03  9.744425e-04
+     vertex  5.478427e-03  3.146190e-03  1.436817e-03
+     vertex  6.212528e-03  3.146190e-03  1.436817e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  9.771469e-01  2.125653e-01
+   outer loop
+     vertex  5.478427e-03  3.423545e-03  4.922314e-04
+     vertex  6.212528e-03  3.318646e-03  9.744425e-04
+     vertex  6.212528e-03  3.423545e-03  4.922314e-04
+   endloop
+ endfacet
+ facet normal  0.000000e+00  9.771469e-01  2.125653e-01
+   outer loop
+     vertex  5.478427e-03  3.423545e-03  4.922314e-04
+     vertex  5.478427e-03  3.318646e-03  9.744425e-04
+     vertex  6.212528e-03  3.318646e-03  9.744425e-04
+   endloop
+ endfacet
+ facet normal -0.000000e+00  9.974521e-01  7.133918e-02
+   outer loop
+     vertex  5.478427e-03  3.458750e-03  0.000000e+00
+     vertex  6.212528e-03  3.423545e-03  4.922314e-04
+     vertex  6.212528e-03  3.458750e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal  0.000000e+00  9.974521e-01  7.133918e-02
+   outer loop
+     vertex  5.478427e-03  3.458750e-03  0.000000e+00
+     vertex  5.478427e-03  3.423545e-03  4.922314e-04
+     vertex  6.212528e-03  3.423545e-03  4.922314e-04
+   endloop
+ endfacet
+ facet normal -5.089956e-01  8.585760e-01  6.140657e-02
+   outer loop
+     vertex  6.525018e-03  3.612633e-03  4.386531e-04
+     vertex  6.212528e-03  3.458750e-03  0.000000e+00
+     vertex  6.212528e-03  3.423545e-03  4.922314e-04
+   endloop
+ endfacet
+ facet normal -4.993154e-01  8.648396e-01  5.231316e-02
+   outer loop
+     vertex  6.837509e-03  3.791734e-03  4.603999e-04
+     vertex  7.150000e-03  4.000000e-03  0.000000e+00
+     vertex  6.212528e-03  3.458750e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal -4.993154e-01  8.648396e-01  5.231316e-02
+   outer loop
+     vertex  6.837509e-03  3.791734e-03  4.603999e-04
+     vertex  7.150000e-03  3.970835e-03  4.821467e-04
+     vertex  7.150000e-03  4.000000e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal -4.993154e-01  8.648396e-01  5.231316e-02
+   outer loop
+     vertex  6.837509e-03  3.791734e-03  4.603999e-04
+     vertex  6.212528e-03  3.458750e-03  0.000000e+00
+     vertex  6.525018e-03  3.612633e-03  4.386531e-04
+   endloop
+ endfacet
+ facet normal -5.152267e-01  8.374676e-01  1.821799e-01
+   outer loop
+     vertex  6.525018e-03  3.533419e-03  8.709096e-04
+     vertex  6.212528e-03  3.423545e-03  4.922314e-04
+     vertex  6.212528e-03  3.318646e-03  9.744425e-04
+   endloop
+ endfacet
+ facet normal -4.914400e-01  8.566458e-01  1.569862e-01
+   outer loop
+     vertex  6.525018e-03  3.533419e-03  8.709096e-04
+     vertex  6.525018e-03  3.612633e-03  4.386531e-04
+     vertex  6.212528e-03  3.423545e-03  4.922314e-04
+   endloop
+ endfacet
+ facet normal -4.993154e-01  8.522283e-01  1.561766e-01
+   outer loop
+     vertex  6.837509e-03  3.708593e-03  9.140861e-04
+     vertex  7.150000e-03  3.883767e-03  9.572627e-04
+     vertex  7.150000e-03  3.970835e-03  4.821467e-04
+   endloop
+ endfacet
+ facet normal -4.993154e-01  8.522283e-01  1.561766e-01
+   outer loop
+     vertex  6.837509e-03  3.708593e-03  9.140861e-04
+     vertex  6.525018e-03  3.612633e-03  4.386531e-04
+     vertex  6.525018e-03  3.533419e-03  8.709096e-04
+   endloop
+ endfacet
+ facet normal -4.993154e-01  8.522283e-01  1.561766e-01
+   outer loop
+     vertex  6.837509e-03  3.708593e-03  9.140861e-04
+     vertex  7.150000e-03  3.970835e-03  4.821467e-04
+     vertex  6.837509e-03  3.791734e-03  4.603999e-04
+   endloop
+ endfacet
+ facet normal -4.993154e-01  8.522283e-01  1.561766e-01
+   outer loop
+     vertex  6.837509e-03  3.708593e-03  9.140861e-04
+     vertex  6.837509e-03  3.791734e-03  4.603999e-04
+     vertex  6.525018e-03  3.612633e-03  4.386531e-04
+   endloop
+ endfacet
+ facet normal -5.178730e-01  8.015207e-01  2.989518e-01
+   outer loop
+     vertex  6.525018e-03  3.402680e-03  1.290466e-03
+     vertex  6.212528e-03  3.318646e-03  9.744425e-04
+     vertex  6.212528e-03  3.146190e-03  1.436817e-03
+   endloop
+ endfacet
+ facet normal -4.870107e-01  8.338494e-01  2.598380e-01
+   outer loop
+     vertex  6.525018e-03  3.402680e-03  1.290466e-03
+     vertex  6.525018e-03  3.533419e-03  8.709096e-04
+     vertex  6.212528e-03  3.318646e-03  9.744425e-04
+   endloop
+ endfacet
+ facet normal -4.993154e-01  8.271896e-01  2.577627e-01
+   outer loop
+     vertex  6.837509e-03  3.571372e-03  1.354443e-03
+     vertex  7.150000e-03  3.740065e-03  1.418420e-03
+     vertex  7.150000e-03  3.883767e-03  9.572627e-04
+   endloop
+ endfacet
+ facet normal -4.993154e-01  8.271896e-01  2.577627e-01
+   outer loop
+     vertex  6.837509e-03  3.571372e-03  1.354443e-03
+     vertex  6.525018e-03  3.533419e-03  8.709096e-04
+     vertex  6.525018e-03  3.402680e-03  1.290466e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  8.271896e-01  2.577627e-01
+   outer loop
+     vertex  6.837509e-03  3.571372e-03  1.354443e-03
+     vertex  7.150000e-03  3.883767e-03  9.572627e-04
+     vertex  6.837509e-03  3.708593e-03  9.140861e-04
+   endloop
+ endfacet
+ facet normal -4.993154e-01  8.271896e-01  2.577627e-01
+   outer loop
+     vertex  6.837509e-03  3.571372e-03  1.354443e-03
+     vertex  6.837509e-03  3.708593e-03  9.140861e-04
+     vertex  6.525018e-03  3.533419e-03  8.709096e-04
+   endloop
+ endfacet
+ facet normal -5.169925e-01  7.512844e-01  4.102323e-01
+   outer loop
+     vertex  6.525018e-03  3.222322e-03  1.691205e-03
+     vertex  6.212528e-03  3.146190e-03  1.436817e-03
+     vertex  6.212528e-03  2.909686e-03  1.869941e-03
+   endloop
+ endfacet
+ facet normal -4.861202e-01  7.969020e-01  3.586565e-01
+   outer loop
+     vertex  6.525018e-03  3.222322e-03  1.691205e-03
+     vertex  6.525018e-03  3.402680e-03  1.290466e-03
+     vertex  6.212528e-03  3.146190e-03  1.436817e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  7.900886e-01  3.555900e-01
+   outer loop
+     vertex  6.837509e-03  3.382073e-03  1.775049e-03
+     vertex  7.150000e-03  3.541824e-03  1.858893e-03
+     vertex  7.150000e-03  3.740065e-03  1.418420e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  7.900886e-01  3.555900e-01
+   outer loop
+     vertex  6.837509e-03  3.382073e-03  1.775049e-03
+     vertex  6.837509e-03  3.571372e-03  1.354443e-03
+     vertex  6.525018e-03  3.402680e-03  1.290466e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  7.900886e-01  3.555900e-01
+   outer loop
+     vertex  6.837509e-03  3.382073e-03  1.775049e-03
+     vertex  6.525018e-03  3.402680e-03  1.290466e-03
+     vertex  6.525018e-03  3.222322e-03  1.691205e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  7.900886e-01  3.555900e-01
+   outer loop
+     vertex  6.837509e-03  3.382073e-03  1.775049e-03
+     vertex  7.150000e-03  3.740065e-03  1.418420e-03
+     vertex  6.837509e-03  3.571372e-03  1.354443e-03
+   endloop
+ endfacet
+ facet normal -5.125659e-01  6.873830e-01  5.145685e-01
+   outer loop
+     vertex  6.525018e-03  2.994975e-03  2.067282e-03
+     vertex  6.212528e-03  2.909686e-03  1.869941e-03
+     vertex  6.212528e-03  2.613949e-03  2.265000e-03
+   endloop
+ endfacet
+ facet normal -4.887871e-01  7.465863e-01  4.513271e-01
+   outer loop
+     vertex  6.525018e-03  2.994975e-03  2.067282e-03
+     vertex  6.525018e-03  3.222322e-03  1.691205e-03
+     vertex  6.212528e-03  2.909686e-03  1.869941e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  7.414663e-01  4.482320e-01
+   outer loop
+     vertex  6.837509e-03  3.143455e-03  2.169771e-03
+     vertex  7.150000e-03  3.291935e-03  2.272259e-03
+     vertex  7.150000e-03  3.541824e-03  1.858893e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  7.414663e-01  4.482320e-01
+   outer loop
+     vertex  6.837509e-03  3.143455e-03  2.169771e-03
+     vertex  6.837509e-03  3.382073e-03  1.775049e-03
+     vertex  6.525018e-03  3.222322e-03  1.691205e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  7.414663e-01  4.482320e-01
+   outer loop
+     vertex  6.837509e-03  3.143455e-03  2.169771e-03
+     vertex  6.525018e-03  3.222322e-03  1.691205e-03
+     vertex  6.525018e-03  2.994975e-03  2.067282e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  7.414663e-01  4.482320e-01
+   outer loop
+     vertex  6.837509e-03  3.143455e-03  2.169771e-03
+     vertex  7.150000e-03  3.541824e-03  1.858893e-03
+     vertex  6.837509e-03  3.382073e-03  1.775049e-03
+   endloop
+ endfacet
+ facet normal -4.949556e-01  6.839981e-01  5.358783e-01
+   outer loop
+     vertex  6.525018e-03  2.723955e-03  2.413214e-03
+     vertex  6.525018e-03  2.994975e-03  2.067282e-03
+     vertex  6.212528e-03  2.613949e-03  2.265000e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  6.820318e-01  5.343378e-01
+   outer loop
+     vertex  6.837509e-03  2.858999e-03  2.532852e-03
+     vertex  7.150000e-03  2.994043e-03  2.652491e-03
+     vertex  7.150000e-03  3.291935e-03  2.272259e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  6.820318e-01  5.343378e-01
+   outer loop
+     vertex  6.837509e-03  2.858999e-03  2.532852e-03
+     vertex  6.837509e-03  3.143455e-03  2.169771e-03
+     vertex  6.525018e-03  2.994975e-03  2.067282e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  6.820318e-01  5.343378e-01
+   outer loop
+     vertex  6.837509e-03  2.858999e-03  2.532852e-03
+     vertex  7.150000e-03  3.291935e-03  2.272259e-03
+     vertex  6.837509e-03  3.143455e-03  2.169771e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  6.820318e-01  5.343378e-01
+   outer loop
+     vertex  6.837509e-03  2.858999e-03  2.532852e-03
+     vertex  6.525018e-03  2.994975e-03  2.067282e-03
+     vertex  6.525018e-03  2.723955e-03  2.413214e-03
+   endloop
+ endfacet
+ facet normal -5.044963e-01  6.105258e-01  6.105258e-01
+   outer loop
+     vertex  6.525018e-03  2.413214e-03  2.723955e-03
+     vertex  6.212528e-03  2.613949e-03  2.265000e-03
+     vertex  6.212528e-03  2.265000e-03  2.613949e-03
+   endloop
+ endfacet
+ facet normal -5.044963e-01  6.105258e-01  6.105258e-01
+   outer loop
+     vertex  6.525018e-03  2.413214e-03  2.723955e-03
+     vertex  6.525018e-03  2.723955e-03  2.413214e-03
+     vertex  6.212528e-03  2.613949e-03  2.265000e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  6.126517e-01  6.126517e-01
+   outer loop
+     vertex  6.837509e-03  2.532852e-03  2.858999e-03
+     vertex  7.150000e-03  2.652491e-03  2.994043e-03
+     vertex  7.150000e-03  2.994043e-03  2.652491e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  6.126517e-01  6.126517e-01
+   outer loop
+     vertex  6.837509e-03  2.532852e-03  2.858999e-03
+     vertex  7.150000e-03  2.994043e-03  2.652491e-03
+     vertex  6.837509e-03  2.858999e-03  2.532852e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  6.126517e-01  6.126517e-01
+   outer loop
+     vertex  6.837509e-03  2.532852e-03  2.858999e-03
+     vertex  6.837509e-03  2.858999e-03  2.532852e-03
+     vertex  6.525018e-03  2.723955e-03  2.413214e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  6.126517e-01  6.126517e-01
+   outer loop
+     vertex  6.837509e-03  2.532852e-03  2.858999e-03
+     vertex  6.525018e-03  2.723955e-03  2.413214e-03
+     vertex  6.525018e-03  2.413214e-03  2.723955e-03
+   endloop
+ endfacet
+ facet normal -5.125659e-01  5.145685e-01  6.873830e-01
+   outer loop
+     vertex  6.525018e-03  2.067282e-03  2.994975e-03
+     vertex  6.212528e-03  2.265000e-03  2.613949e-03
+     vertex  6.212528e-03  1.869941e-03  2.909686e-03
+   endloop
+ endfacet
+ facet normal -4.949556e-01  5.358783e-01  6.839981e-01
+   outer loop
+     vertex  6.525018e-03  2.067282e-03  2.994975e-03
+     vertex  6.525018e-03  2.413214e-03  2.723955e-03
+     vertex  6.212528e-03  2.265000e-03  2.613949e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  5.343378e-01  6.820318e-01
+   outer loop
+     vertex  6.837509e-03  2.169771e-03  3.143455e-03
+     vertex  7.150000e-03  2.272259e-03  3.291935e-03
+     vertex  7.150000e-03  2.652491e-03  2.994043e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  5.343378e-01  6.820318e-01
+   outer loop
+     vertex  6.837509e-03  2.169771e-03  3.143455e-03
+     vertex  6.837509e-03  2.532852e-03  2.858999e-03
+     vertex  6.525018e-03  2.413214e-03  2.723955e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  5.343378e-01  6.820318e-01
+   outer loop
+     vertex  6.837509e-03  2.169771e-03  3.143455e-03
+     vertex  7.150000e-03  2.652491e-03  2.994043e-03
+     vertex  6.837509e-03  2.532852e-03  2.858999e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  5.343378e-01  6.820318e-01
+   outer loop
+     vertex  6.837509e-03  2.169771e-03  3.143455e-03
+     vertex  6.525018e-03  2.413214e-03  2.723955e-03
+     vertex  6.525018e-03  2.067282e-03  2.994975e-03
+   endloop
+ endfacet
+ facet normal -5.169925e-01  4.102323e-01  7.512844e-01
+   outer loop
+     vertex  6.525018e-03  1.691205e-03  3.222322e-03
+     vertex  6.212528e-03  1.869941e-03  2.909686e-03
+     vertex  6.212528e-03  1.436817e-03  3.146190e-03
+   endloop
+ endfacet
+ facet normal -4.887871e-01  4.513271e-01  7.465863e-01
+   outer loop
+     vertex  6.525018e-03  1.691205e-03  3.222322e-03
+     vertex  6.525018e-03  2.067282e-03  2.994975e-03
+     vertex  6.212528e-03  1.869941e-03  2.909686e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  4.482320e-01  7.414663e-01
+   outer loop
+     vertex  6.837509e-03  1.775049e-03  3.382073e-03
+     vertex  7.150000e-03  1.858893e-03  3.541824e-03
+     vertex  7.150000e-03  2.272259e-03  3.291935e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  4.482320e-01  7.414663e-01
+   outer loop
+     vertex  6.837509e-03  1.775049e-03  3.382073e-03
+     vertex  7.150000e-03  2.272259e-03  3.291935e-03
+     vertex  6.837509e-03  2.169771e-03  3.143455e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  4.482320e-01  7.414663e-01
+   outer loop
+     vertex  6.837509e-03  1.775049e-03  3.382073e-03
+     vertex  6.837509e-03  2.169771e-03  3.143455e-03
+     vertex  6.525018e-03  2.067282e-03  2.994975e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  4.482320e-01  7.414663e-01
+   outer loop
+     vertex  6.837509e-03  1.775049e-03  3.382073e-03
+     vertex  6.525018e-03  2.067282e-03  2.994975e-03
+     vertex  6.525018e-03  1.691205e-03  3.222322e-03
+   endloop
+ endfacet
+ facet normal -5.178730e-01  2.989518e-01  8.015207e-01
+   outer loop
+     vertex  6.525018e-03  1.290466e-03  3.402680e-03
+     vertex  6.212528e-03  1.436817e-03  3.146190e-03
+     vertex  6.212528e-03  9.744425e-04  3.318646e-03
+   endloop
+ endfacet
+ facet normal -4.861202e-01  3.586565e-01  7.969020e-01
+   outer loop
+     vertex  6.525018e-03  1.290466e-03  3.402680e-03
+     vertex  6.525018e-03  1.691205e-03  3.222322e-03
+     vertex  6.212528e-03  1.436817e-03  3.146190e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  3.555900e-01  7.900886e-01
+   outer loop
+     vertex  6.837509e-03  1.354443e-03  3.571372e-03
+     vertex  6.837509e-03  1.775049e-03  3.382073e-03
+     vertex  6.525018e-03  1.691205e-03  3.222322e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  3.555900e-01  7.900886e-01
+   outer loop
+     vertex  6.837509e-03  1.354443e-03  3.571372e-03
+     vertex  7.150000e-03  1.418420e-03  3.740065e-03
+     vertex  7.150000e-03  1.858893e-03  3.541824e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  3.555900e-01  7.900886e-01
+   outer loop
+     vertex  6.837509e-03  1.354443e-03  3.571372e-03
+     vertex  6.525018e-03  1.691205e-03  3.222322e-03
+     vertex  6.525018e-03  1.290466e-03  3.402680e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  3.555900e-01  7.900886e-01
+   outer loop
+     vertex  6.837509e-03  1.354443e-03  3.571372e-03
+     vertex  7.150000e-03  1.858893e-03  3.541824e-03
+     vertex  6.837509e-03  1.775049e-03  3.382073e-03
+   endloop
+ endfacet
+ facet normal -5.152267e-01  1.821799e-01  8.374676e-01
+   outer loop
+     vertex  6.525018e-03  8.709096e-04  3.533419e-03
+     vertex  6.212528e-03  9.744425e-04  3.318646e-03
+     vertex  6.212528e-03  4.922314e-04  3.423545e-03
+   endloop
+ endfacet
+ facet normal -4.870107e-01  2.598380e-01  8.338494e-01
+   outer loop
+     vertex  6.525018e-03  8.709096e-04  3.533419e-03
+     vertex  6.525018e-03  1.290466e-03  3.402680e-03
+     vertex  6.212528e-03  9.744425e-04  3.318646e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  2.577627e-01  8.271896e-01
+   outer loop
+     vertex  6.837509e-03  9.140861e-04  3.708593e-03
+     vertex  7.150000e-03  1.418420e-03  3.740065e-03
+     vertex  6.837509e-03  1.354443e-03  3.571372e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  2.577627e-01  8.271896e-01
+   outer loop
+     vertex  6.837509e-03  9.140861e-04  3.708593e-03
+     vertex  6.525018e-03  1.290466e-03  3.402680e-03
+     vertex  6.525018e-03  8.709096e-04  3.533419e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  2.577627e-01  8.271896e-01
+   outer loop
+     vertex  6.837509e-03  9.140861e-04  3.708593e-03
+     vertex  7.150000e-03  9.572627e-04  3.883767e-03
+     vertex  7.150000e-03  1.418420e-03  3.740065e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  2.577627e-01  8.271896e-01
+   outer loop
+     vertex  6.837509e-03  9.140861e-04  3.708593e-03
+     vertex  6.837509e-03  1.354443e-03  3.571372e-03
+     vertex  6.525018e-03  1.290466e-03  3.402680e-03
+   endloop
+ endfacet
+ facet normal -4.914400e-01  1.569862e-01  8.566458e-01
+   outer loop
+     vertex  6.525018e-03  4.386531e-04  3.612633e-03
+     vertex  6.525018e-03  8.709096e-04  3.533419e-03
+     vertex  6.212528e-03  4.922314e-04  3.423545e-03
+   endloop
+ endfacet
+ facet normal -5.089956e-01  6.140657e-02  8.585760e-01
+   outer loop
+     vertex  6.525018e-03  4.386531e-04  3.612633e-03
+     vertex  6.212528e-03  4.922314e-04  3.423545e-03
+     vertex  6.212528e-03  3.839984e-19  3.458750e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  1.561766e-01  8.522283e-01
+   outer loop
+     vertex  6.837509e-03  4.603999e-04  3.791734e-03
+     vertex  6.837509e-03  9.140861e-04  3.708593e-03
+     vertex  6.525018e-03  8.709096e-04  3.533419e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  1.561766e-01  8.522283e-01
+   outer loop
+     vertex  6.837509e-03  4.603999e-04  3.791734e-03
+     vertex  6.525018e-03  8.709096e-04  3.533419e-03
+     vertex  6.525018e-03  4.386531e-04  3.612633e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  5.231316e-02  8.648396e-01
+   outer loop
+     vertex  6.837509e-03  4.603999e-04  3.791734e-03
+     vertex  6.212528e-03  3.839984e-19  3.458750e-03
+     vertex  7.150000e-03  4.440892e-19  4.000000e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  1.561766e-01  8.522283e-01
+   outer loop
+     vertex  6.837509e-03  4.603999e-04  3.791734e-03
+     vertex  7.150000e-03  9.572627e-04  3.883767e-03
+     vertex  6.837509e-03  9.140861e-04  3.708593e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  5.231316e-02  8.648396e-01
+   outer loop
+     vertex  6.837509e-03  4.603999e-04  3.791734e-03
+     vertex  6.525018e-03  4.386531e-04  3.612633e-03
+     vertex  6.212528e-03  3.839984e-19  3.458750e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  1.561766e-01  8.522283e-01
+   outer loop
+     vertex  6.837509e-03  4.603999e-04  3.791734e-03
+     vertex  7.150000e-03  4.821467e-04  3.970835e-03
+     vertex  7.150000e-03  9.572627e-04  3.883767e-03
+   endloop
+ endfacet
+ facet normal -4.993154e-01  5.231316e-02  8.648396e-01
+   outer loop
+     vertex  6.837509e-03  4.603999e-04  3.791734e-03
+     vertex  7.150000e-03  4.440892e-19  4.000000e-03
+     vertex  7.150000e-03  4.821467e-04  3.970835e-03
+   endloop
+ endfacet
+ facet normal  2.434820e-18  6.037850e-02  9.981756e-01
+   outer loop
+     vertex  7.150000e-03  4.821467e-04  3.970835e-03
+     vertex  7.150000e-03  4.440892e-19  4.000000e-03
+     vertex  1.137000e-02  2.449294e-19  4.000000e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  6.037850e-02  9.981756e-01
+   outer loop
+     vertex  7.150000e-03  4.821467e-04  3.970835e-03
+     vertex  1.137000e-02  2.449294e-19  4.000000e-03
+     vertex  1.137000e-02  4.821467e-04  3.970835e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  1.802550e-01  9.836199e-01
+   outer loop
+     vertex  7.150000e-03  9.572627e-04  3.883767e-03
+     vertex  1.137000e-02  4.821467e-04  3.970835e-03
+     vertex  1.137000e-02  9.572627e-04  3.883767e-03
+   endloop
+ endfacet
+ facet normal  0.000000e+00  1.802550e-01  9.836199e-01
+   outer loop
+     vertex  7.150000e-03  9.572627e-04  3.883767e-03
+     vertex  7.150000e-03  4.821467e-04  3.970835e-03
+     vertex  1.137000e-02  4.821467e-04  3.970835e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  2.975031e-01  9.547209e-01
+   outer loop
+     vertex  7.150000e-03  1.418420e-03  3.740065e-03
+     vertex  1.137000e-02  9.572627e-04  3.883767e-03
+     vertex  1.137000e-02  1.418420e-03  3.740065e-03
+   endloop
+ endfacet
+ facet normal  0.000000e+00  2.975031e-01  9.547209e-01
+   outer loop
+     vertex  7.150000e-03  1.418420e-03  3.740065e-03
+     vertex  7.150000e-03  9.572627e-04  3.883767e-03
+     vertex  1.137000e-02  9.572627e-04  3.883767e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  4.104128e-01  9.118998e-01
+   outer loop
+     vertex  7.150000e-03  1.858893e-03  3.541824e-03
+     vertex  1.137000e-02  1.418420e-03  3.740065e-03
+     vertex  1.137000e-02  1.858893e-03  3.541824e-03
+   endloop
+ endfacet
+ facet normal  0.000000e+00  4.104128e-01  9.118998e-01
+   outer loop
+     vertex  7.150000e-03  1.858893e-03  3.541824e-03
+     vertex  7.150000e-03  1.418420e-03  3.740065e-03
+     vertex  1.137000e-02  1.418420e-03  3.740065e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  5.173378e-01  8.557813e-01
+   outer loop
+     vertex  7.150000e-03  2.272259e-03  3.291935e-03
+     vertex  1.137000e-02  1.858893e-03  3.541824e-03
+     vertex  1.137000e-02  2.272259e-03  3.291935e-03
+   endloop
+ endfacet
+ facet normal  0.000000e+00  5.173378e-01  8.557813e-01
+   outer loop
+     vertex  7.150000e-03  2.272259e-03  3.291935e-03
+     vertex  7.150000e-03  1.858893e-03  3.541824e-03
+     vertex  1.137000e-02  1.858893e-03  3.541824e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  6.167189e-01  7.871835e-01
+   outer loop
+     vertex  7.150000e-03  2.652491e-03  2.994043e-03
+     vertex  1.137000e-02  2.272259e-03  3.291935e-03
+     vertex  1.137000e-02  2.652491e-03  2.994043e-03
+   endloop
+ endfacet
+ facet normal  0.000000e+00  6.167189e-01  7.871835e-01
+   outer loop
+     vertex  7.150000e-03  2.652491e-03  2.994043e-03
+     vertex  7.150000e-03  2.272259e-03  3.291935e-03
+     vertex  1.137000e-02  2.272259e-03  3.291935e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  7.071068e-01  7.071068e-01
+   outer loop
+     vertex  7.150000e-03  2.994043e-03  2.652491e-03
+     vertex  1.137000e-02  2.652491e-03  2.994043e-03
+     vertex  1.137000e-02  2.994043e-03  2.652491e-03
+   endloop
+ endfacet
+ facet normal  0.000000e+00  7.071068e-01  7.071068e-01
+   outer loop
+     vertex  7.150000e-03  2.994043e-03  2.652491e-03
+     vertex  7.150000e-03  2.652491e-03  2.994043e-03
+     vertex  1.137000e-02  2.652491e-03  2.994043e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  7.871835e-01  6.167189e-01
+   outer loop
+     vertex  7.150000e-03  3.291935e-03  2.272259e-03
+     vertex  1.137000e-02  2.994043e-03  2.652491e-03
+     vertex  1.137000e-02  3.291935e-03  2.272259e-03
+   endloop
+ endfacet
+ facet normal  0.000000e+00  7.871835e-01  6.167189e-01
+   outer loop
+     vertex  7.150000e-03  3.291935e-03  2.272259e-03
+     vertex  7.150000e-03  2.994043e-03  2.652491e-03
+     vertex  1.137000e-02  2.994043e-03  2.652491e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  8.557813e-01  5.173378e-01
+   outer loop
+     vertex  7.150000e-03  3.541824e-03  1.858893e-03
+     vertex  1.137000e-02  3.291935e-03  2.272259e-03
+     vertex  1.137000e-02  3.541824e-03  1.858893e-03
+   endloop
+ endfacet
+ facet normal  0.000000e+00  8.557813e-01  5.173378e-01
+   outer loop
+     vertex  7.150000e-03  3.541824e-03  1.858893e-03
+     vertex  7.150000e-03  3.291935e-03  2.272259e-03
+     vertex  1.137000e-02  3.291935e-03  2.272259e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  9.118998e-01  4.104128e-01
+   outer loop
+     vertex  7.150000e-03  3.740065e-03  1.418420e-03
+     vertex  1.137000e-02  3.541824e-03  1.858893e-03
+     vertex  1.137000e-02  3.740065e-03  1.418420e-03
+   endloop
+ endfacet
+ facet normal  0.000000e+00  9.118998e-01  4.104128e-01
+   outer loop
+     vertex  7.150000e-03  3.740065e-03  1.418420e-03
+     vertex  7.150000e-03  3.541824e-03  1.858893e-03
+     vertex  1.137000e-02  3.541824e-03  1.858893e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  9.547209e-01  2.975031e-01
+   outer loop
+     vertex  7.150000e-03  3.883767e-03  9.572627e-04
+     vertex  1.137000e-02  3.740065e-03  1.418420e-03
+     vertex  1.137000e-02  3.883767e-03  9.572627e-04
+   endloop
+ endfacet
+ facet normal  0.000000e+00  9.547209e-01  2.975031e-01
+   outer loop
+     vertex  7.150000e-03  3.883767e-03  9.572627e-04
+     vertex  7.150000e-03  3.740065e-03  1.418420e-03
+     vertex  1.137000e-02  3.740065e-03  1.418420e-03
+   endloop
+ endfacet
+ facet normal -0.000000e+00  9.836199e-01  1.802550e-01
+   outer loop
+     vertex  7.150000e-03  3.970835e-03  4.821467e-04
+     vertex  1.137000e-02  3.883767e-03  9.572627e-04
+     vertex  1.137000e-02  3.970835e-03  4.821467e-04
+   endloop
+ endfacet
+ facet normal  0.000000e+00  9.836199e-01  1.802550e-01
+   outer loop
+     vertex  7.150000e-03  3.970835e-03  4.821467e-04
+     vertex  7.150000e-03  3.883767e-03  9.572627e-04
+     vertex  1.137000e-02  3.883767e-03  9.572627e-04
+   endloop
+ endfacet
+ facet normal -0.000000e+00  9.981756e-01  6.037850e-02
+   outer loop
+     vertex  7.150000e-03  4.000000e-03  0.000000e+00
+     vertex  1.137000e-02  3.970835e-03  4.821467e-04
+     vertex  1.137000e-02  4.000000e-03  0.000000e+00
+   endloop
+ endfacet
+ facet normal  0.000000e+00  9.981756e-01  6.037850e-02
+   outer loop
+     vertex  7.150000e-03  4.000000e-03  0.000000e+00
+     vertex  7.150000e-03  3.970835e-03  4.821467e-04
+     vertex  1.137000e-02  3.970835e-03  4.821467e-04
+   endloop
+ endfacet
+endsolid

@@ -1,0 +1,103 @@
+[
+  {
+    "Sketch-Extrude pair 0": {
+      "origin": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "operation": 1,
+      "type": 0,
+      "extent_one": 0.006,
+      "extent_two": -0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              0.0,
+              0.0
+            ],
+            "radius": 0.011
+          }
+        ],
+        "loop1": [
+          {
+            "type": "Circle",
+            "center": [
+              0.0,
+              0.0
+            ],
+            "radius": 0.005
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Chamfer 1": {
+      "edge": [
+        [
+          0.0,
+          0.011,
+          0.006
+        ]
+      ],
+      "distance_one": 0.0005,
+      "distance_two": 0.0005,
+      "chamfer_type": 0
+    }
+  },
+  {
+    "Chamfer 2": {
+      "edge": [
+        [
+          0.0,
+          0.005,
+          0.006
+        ],
+        [
+          0.0,
+          -0.005,
+          0.0
+        ]
+      ],
+      "distance_one": 0.00087,
+      "distance_two": 0.0005,
+      "chamfer_type": 1
+    }
+  },
+  {
+    "properties": {
+      "bounding_box": {
+        "max_point": {
+          "z": 0.006,
+          "x": 0.011,
+          "y": 0.011
+        },
+        "min_point": {
+          "z": 0.0,
+          "x": -0.011,
+          "y": -0.011
+        }
+      }
+    }
+  }
+]

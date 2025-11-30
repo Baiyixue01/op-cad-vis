@@ -1,0 +1,6 @@
+step0: [{0: 'Sketch-Revolve pair 0'}]
+step1: [{1: 'Sketch-Revolve pair 1'}]
+step2: [{2: 'Sketch-Revolve pair 2'}, {3: 'Sketch-Revolve pair 3'}]
+step3: [{4: 'Sketch-Revolve pair 4'}]
+step4: [{5: 'Sketch-Revolve pair 5'}]
+step5: [{6: 'Sketch-Revolve pair 6'}]

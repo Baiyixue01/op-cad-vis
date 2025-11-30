@@ -1,0 +1,1115 @@
+group_index,number,shape_description,shape_label,update_tag,angle
+00009_index_3/step0,1,"A quarter tapered conical solid with a wide flanged midsection featuring multiple narrow grooves and a stepped concentric through hole, formed by revolving an asymmetric rifle-shaped profile, 90.0 degrees around an axis parallel to the top edge and offset to the side.",flanged_taper_with_grooved_midsection,auto_23935,90.0
+00009_index_3/step1,1,A square prism extruded from a square,square,auto_54652,
+00009_index_3/step2,1,A square prism extruded from a square,square,auto_54652,
+00009_index_3/step3,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+00009_index_3/step4,1,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0
+00080_index_4/step0,1,"A tapered vertical block with a stepped base formed by extruding a sketch with a vertical side, a horizontal top, and an angled lower edge.",,model_4583,
+00080_index_4/step2,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+00080_index_4/step3,1,A zigzag-shaped solid formed by extruding a sketch composed of interconnected angled lines.,,model_4583,
+00176_index_1/step0,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+00176_index_1/step1,1,"A solid composed of two joined frustums with a concentric through hole of the same two-frustum shape, formed by revolving a rectangle 360.0 degrees around an axis positioned at an acute angle to the long edge and offset from the sketch.",double_frustum_with_concentric_two_frustum_hole,auto_23935,360.0
+00184_index_1/step0,1,A solid cylindrical protrusion with a flange at the base formed by revolving a stepped rectangle 360.0 degrees around one of its long edges.,,model_1494,360.0
+00184_index_1/step2,1,"A solid composed of a cylinder and a cone, formed by revolving a right trapezoid 360.0 degrees around its bottom base",right_trapezoid_bot_aligned,auto_23935,360.0
+00184_index_1/step3,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+00193_index_5/step0,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+00193_index_5/step1,1,"A ring with a hollow interior shaped like a conical frustum, formed by revolving a right trapezoid 360.0 degrees around an axis parallel to its right-angle leg and offset toward the side opposite the leg",right_trapezoid_toward_opposite_leg,auto_23935,360.0
+00193_index_5/step2,1,"A ring-shaped body with a vertical outer wall and an inward-slanted inner wall, formed by revolving a right triangle 360.0 degrees around an axis that is parallel to the shorter right-angle leg and is offset from the sketch toward the side opposite the leg",right_triangle_paralle_ring_opposite,auto_23935,360.0
+00193_index_5/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+00209_index_3/step0,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+00209_index_3/step1,1,"A ring with a hollow interior shaped like a conical frustum, formed by revolving a right trapezoid 360.0 degrees around an axis parallel to its right-angle leg and offset toward the side opposite the leg",right_trapezoid_toward_opposite_leg,auto_23935,360.0
+00209_index_3/step2,1,"A ring-shaped body with a vertical outer wall and an inward-slanted inner wall, formed by revolving a right triangle 360.0 degrees around an axis that is parallel to the shorter right-angle leg and is offset from the sketch toward the side opposite the leg",right_triangle_paralle_ring_opposite,auto_23935,360.0
+00229_index_2/step0,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+00229_index_2/step1,1,"A ring with a hollow interior shaped like a conical frustum, formed by revolving a right trapezoid 360.0 degrees around an axis parallel to its right-angle leg and offset toward the side opposite the leg",right_trapezoid_toward_opposite_leg,auto_23935,360.0
+00229_index_2/step2,1,A cylinder extruded from a circle,cylinder,auto_54652,
+00391_index_2/step0,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+00391_index_2/step1,1,A cylinder formed by revolving a rectangle 360.0 degrees around one of its long edges.,,model_1494,360.0
+00469_index_1/step0,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+00469_index_1/step1,1,"A cylindrical ring with a concentric through hole and a large chamfered inner edge at one end, formed by revolving a rectangle with one beveled corner, 360.0 degrees around an axis parallel to the long edge and positioned on the side of the beveled corner.",ring_with_one_chamfered_edge,auto_23935,360.0
+00666_index_1/step0,1,"A stepped cylindrical pin-like solid with a long slender body and a short wider base, formed by revolving a sketch composed of a tall thin rectangle merged with a small rectangular base, 360.0 degrees around the longest flat edge.",stepped_thin_long_pin,auto_23935,360.0
+00797_index_2/step0,1,"A short cylindrical solid with a central through-hole, formed by extruding a sketch composed of two concentric circles.",short_cylinder_with_center_hole,auto_1698,
+00802_index_2/step0,1,"A short cylindrical solid with a central through-hole, formed by extruding a sketch composed of two concentric circles.",short_cylinder_with_center_hole,auto_1698,
+00835_index_6/step0,1,"A flanged frustum tube with a concentric through hole, featuring a small flange at the narrow end and a larger flange at the wider end, formed by revolving a stepped profile composed of a rectangle with a slanted cut-out at one long edge, 360.0 degrees around an axis parallel to the long edge and positioned at its side.",double_flange_frustum_tube,auto_23935,360.0
+00835_index_6/step1,1,A half conical frustum formed by revolving a right trapezoid 180.0 degrees around an axis coinciding with its right-angle leg,right_trapezoid_aligned_right_leg,auto_23935,180.0
+00835_index_6/step2,1,"A ring with a hollow interior shaped like a conical frustum, formed by revolving a right trapezoid 360.0 degrees around an axis parallel to its right-angle leg and offset toward the side opposite the leg",right_trapezoid_toward_opposite_leg,auto_23935,360.0
+00914_index_1/step0,1,"A short cylindrical solid with a central through-hole, formed by extruding a sketch composed of two concentric circles.",short_cylinder_with_center_hole,auto_1698,
+00957_index_3/step0,1,"A three-quarter cylindrical solid with a conical countersunk base, smoothly connected using a rounded corner, formed by revolving a sketch composed of a long vertical rectangle joined to a concave stepped base and a slanted triangular foot, 270.0 degrees around the longest straight edge.",cylinder_with_conical_countersunk_base,auto_23935,270.0
+00957_index_3/step2,1,A quarter-cut cylindrical block formed by extruding a sketch consisting of a 270-degree arc and two straight edges radiating from the center.,,model_4583,
+00965_index_3/step0,1,"A quarter cylindrical solid with a conical countersunk base, smoothly connected using a rounded corner, formed by revolving a sketch composed of a long vertical rectangle joined to a concave stepped base and a slanted triangular foot, 90.0 degrees around the longest straight edge.",cylinder_with_conical_countersunk_base,auto_23935,90.0
+00965_index_3/step2,1,A prism extruded from a sector-shaped profile,sector_profile,auto_54652,
+01073_index_3/step0,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+01073_index_3/step1,1,"""A long cylindrical rod formed by revolving a narrow vertical rectangle 360.0 degrees around the longest vertical edge.""",,model_1494,360.0
+01073_index_3/step2,1,"A cylindrical ring with a concentric through hole and a large chamfered inner edge at one end, formed by revolving a rectangle with one beveled corner, 360.0 degrees around an axis parallel to the long edge and positioned on the side of the beveled corner.",ring_with_one_chamfered_edge,auto_23935,360.0
+01076_index_4/step0,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+01076_index_4/step1,1,"A cylindrical solid with a base shoulder formed by revolving a sketch composed of a tall vertical rectangle connected to a shorter rectangle at the bottom, 360.0 degrees around the long vertical edge.",,model_1494,360.0
+01076_index_4/step2,1,"A cylindrical ring with a concentric through hole and a large chamfered inner edge at one end, formed by revolving a rectangle with one beveled corner, 360.0 degrees around an axis parallel to the long edge and positioned on the side of the beveled corner.",ring_with_one_chamfered_edge,auto_23935,360.0
+01088_index_4/step0,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+01088_index_4/step1,1,"A slender, cylindrical pipe-like model with uniform thickness and open ends formed by revolving a narrow rectangular profile, 360.0 degrees around its longest vertical edge.",,model_1494,360.0
+01088_index_4/step2,1,"A cylindrical ring with a concentric through hole and a large chamfered inner edge at one end, formed by revolving a rectangle with one beveled corner, 360.0 degrees around an axis parallel to the long edge and positioned on the side of the beveled corner.",ring_with_one_chamfered_edge,auto_23935,360.0
+01089_index_4/step0,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+01089_index_4/step1,1,A cylindrical solid formed by revolving a long rectangle 360.0 degrees around its longest edge.,,model_1494,360.0
+01089_index_4/step2,1,"A cylindrical ring with a concentric through hole and a large chamfered inner edge at one end, formed by revolving a rectangle with one beveled corner, 360.0 degrees around an axis parallel to the long edge and positioned on the side of the beveled corner.",ring_with_one_chamfered_edge,auto_23935,360.0
+01103_index_3/step0,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+01103_index_3/step1,1,"""A solid cylindrical model formed by revolving a profile consisting of a long vertical rectangle with a short base rectangle, 360.0 degrees around the longest straight edge.""",,model_1494,360.0
+01103_index_3/step2,1,"A cylindrical ring with a concentric through hole and a large chamfered inner edge at one end, formed by revolving a rectangle with one beveled corner, 360.0 degrees around an axis parallel to the long edge and positioned on the side of the beveled corner.",ring_with_one_chamfered_edge,auto_23935,360.0
+01261_index_7/step0,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+01261_index_7/step1,1,A quarter slender cylindrical shaft formed by revolving a tall vertical rectangle 90 degrees around its longest edge.,unknown,model_index_1494,90.0
+01261_index_7/step2,1,"A cylindrical ring with a concentric through hole and a large chamfered inner edge at one end, formed by revolving a rectangle with one beveled corner, 360.0 degrees around an axis parallel to the long edge and positioned on the side of the beveled corner.",ring_with_one_chamfered_edge,auto_23935,360.0
+01261_index_7/step3,1,"A short cylinder with a chamfered central through hole, formed by revolving a square with one chamfered edge, 360.0 degrees around an axis parallel to the edge connected to the chamfered corner and offset to that side.",short_cylinder_with_chamfered_through_hole,auto_23935,360.0
+01261_index_7/step4,1,A cylindrical ring formed by revolving a slender rectangle 360.0 degrees around an axis parallel to its short edge.,ring_from_rectangle_short,auto_23935,360.0
+01262_index_3/step0,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+01262_index_3/step1,1,A cylindrical solid formed by revolving a vertical rectangle 360.0 degrees around its longest edge.,,model_1494,360.0
+01262_index_3/step2,1,"A cylindrical ring with a concentric through hole and a large chamfered inner edge at one end, formed by revolving a rectangle with one beveled corner, 360.0 degrees around an axis parallel to the long edge and positioned on the side of the beveled corner.",ring_with_one_chamfered_edge,auto_23935,360.0
+01284_index_6/step0,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+01284_index_6/step1,1,"A simple cylindrical solid formed by revolving a sketch composed of a tall vertical rectangle, 360.0 degrees around the longest straight edge.",,model_1494,360.0
+01284_index_6/step2,1,"A cylindrical ring with a concentric through hole and a large chamfered inner edge at one end, formed by revolving a rectangle with one beveled corner, 360.0 degrees around an axis parallel to the long edge and positioned on the side of the beveled corner.",ring_with_one_chamfered_edge,auto_23935,360.0
+01284_index_6/step3,1,"A cylindrical ring with a chamfered inner edge, formed by revolving a rectangular profile with a large beveled corner, 360.0 degrees around an axis parallel to the short edge and positioned on the side near the beveled corner.",ring_with_inner_chamfer,auto_23935,360.0
+01284_index_6/step4,1,A cylindrical ring formed by revolving a slender rectangle 360.0 degrees around an axis parallel to its short edge.,ring_from_rectangle_short,auto_23935,360.0
+01370_index_8/step0,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+01370_index_8/step1,1,A quarter cylinder with a base formed by revolving a rectangle 90 degrees around its longest edge.,unknown,model_index_1494,90.0
+01370_index_8/step2,1,"A cylindrical ring with a concentric through hole and a large chamfered inner edge at one end, formed by revolving a rectangle with one beveled corner, 360.0 degrees around an axis parallel to the long edge and positioned on the side of the beveled corner.",ring_with_one_chamfered_edge,auto_23935,360.0
+01370_index_8/step3,1,"A short cylinder with a chamfered central through hole, formed by revolving a square with one chamfered edge, 360.0 degrees around an axis parallel to the edge connected to the chamfered corner and offset to that side.",short_cylinder_with_chamfered_through_hole,auto_23935,360.0
+01370_index_8/step4,1,A cylindrical ring formed by revolving a slender rectangle 360.0 degrees around an axis parallel to its short edge.,ring_from_rectangle_short,auto_23935,360.0
+01381_index_2/step0,1,"A shaft-like solid with a conical-cylinder-combined middle section connecting two coaxial cylindrical segments, with a small recessed step at the larger end, formed by revolving a profile composed of a long narrow rectangle with a trapezoidal protrusion in the middle and a small notch at the end, 360.0 degrees around the longest edge.",shaft_conical_middle_cylinder,auto_23935,360.0
+01381_index_2/step1,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+01381_index_2/step2,1,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0
+01426_index_13/step0,1,"A half headed cylindrical rod with a long slender main rod connected to a three-stepped wider cylindrical base at the shortest end, formed by revolving a sketch composed of a long narrow rectangle connected to three vertically stacked rectangles of increasing widths at one end, 180.0 degrees around the longest vertical edge.",long_shaft_with_three_step_base,auto_23935,180.0
+01426_index_13/step1,1,"A stepped cylinder-frustum-combined solid with a wide cylindrical base and a narrower top tapered frustum, formed by revolving a sketch composed of a vertical rectangle and a right-angled trapezoid stacked along their short edges, 360.0 degrees around the common short edge.",cylinder_frustum_stacked_solid,auto_23935,360.0
+01426_index_13/step10,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+01426_index_13/step11,1,A cylinder extruded from a circle,cylinder,auto_54652,
+01426_index_13/step2,1,A cylinder extruded from a circle,cylinder,auto_54652,
+01426_index_13/step3,2,"2 symmetric arc-shaped solids formed by extruding sketches with a concave arc bounded by two straight lines, arranged symmetrically across a vertical plane.",,model_4583,
+01426_index_13/step4,1,A wedge-shaped block formed by extruding a sketch consisting of one straight edge and one angled edge connected by two non-parallel edges.,,model_4583,
+01426_index_13/step5,2,"2 symmetric wedge-shaped solids with curved edges formed by extruding a sketch consisting of two large arcs connected by a straight line, arranged symmetrically across a vertical plane.",,model_4583,
+01426_index_13/step6,1,A wedge-shaped block formed by extruding a sketch consisting of two straight edges and a long diagonal connecting them.,unknown,model_4583,
+01426_index_13/step7,2,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+01426_index_13/step9,1,A cylinder extruded from a circle,cylinder,auto_54652,
+01471_index_7/step0,1,A cylindrical ring formed by revolving a rectangle 360.0 degrees around an axis parallel to its short edge.,ring_from_rectangle_short,auto_23935,360.0
+01471_index_7/step1,1,A closed solid sphere formed by revolving a semicircular sketch 360 degrees around an axis that is aligned with the diameter,semicircle_sphere,auto_23935,360.0
+01471_index_7/step2,2,"A pair of concentric thin-walled cylindrical rings with a shared central through hole, formed by revolving two rectangular profiles 360.0 degrees around axes parallel to their long edges, respectively.",double_concentric_thin_walled_rings,auto_23935,360.0|360.0
+01471_index_7/step3,1,A hemispherical solid formed by revolving a semicircular sketch 180 degrees around an axis that is aligned with the diameter,semicircle_sphere,auto_23935,180.0
+01471_index_7/step4,1,"A ring-shaped solid with an arc-shaped groove and two symmetric rectangular grooves along its inner wall, formed by revolving a rectangular sketch that features a concave arc flanked by two symmetric rectangular cut-ins along one long edge, 360.0 degrees around an axis that is parallel to this edge and located on the same side as the grooves.",a3l13_inward_ring,auto_23935,360.0
+01471_index_7/step5,1,"A ring-shaped solid with a concave groove along its outer wall, formed by revolving a rectangular sketch with a concave arc on one long edge 360.0 degrees around an axis parallel to the long edge and located on the opposite side to the arc.",right_a3l5_ring_not_opposite,auto_23935,360.0
+01500_index_10/step0,1,A cylindrical ring formed by revolving a rectangle 360.0 degrees around an axis parallel to its short edge.,ring_from_rectangle_short,auto_23935,360.0
+01500_index_10/step1,1,A closed solid sphere formed by revolving a semicircular sketch 360 degrees around an axis that is aligned with the diameter,semicircle_sphere,auto_23935,360.0
+01500_index_10/step2,2,"A pair of concentric thin-walled cylindrical rings with a shared central through hole, formed by revolving two rectangular profiles 360.0 degrees around axes parallel to their long edges, respectively.",double_concentric_thin_walled_rings,auto_23935,360.0|360.0
+01500_index_10/step3,1,A hemispherical solid formed by revolving a semicircular sketch 180 degrees around an axis that is aligned with the diameter,semicircle_sphere,auto_23935,180.0
+01500_index_10/step4,1,"A ring-shaped solid with an arc-shaped groove and two symmetric rectangular protrusions along its inner wall, formed by revolving a rectangular sketch that features a concave arc flanked by two symmetric rectangular bumps along one long edge, 360.0 degrees around an axis that is parallel to this edge and located on the same side as the features.",a3l13_outward,auto_23935,360.0
+01500_index_10/step5,1,"A ring-shaped solid with a concave groove along its outer wall, formed by revolving a rectangular sketch with a concave arc on one long edge 360.0 degrees around an axis parallel to the long edge and located on the opposite side to the arc.",right_a3l5_ring_not_opposite,auto_23935,360.0
+01500_index_10/step6,1,A cylindrical ring formed by revolving a slender rectangle 360.0 degrees around an axis parallel to its short edge.,ring_from_rectangle_short,auto_23935,360.0
+01939_index_2/step0,1,"A cylindrical shaft with a circular flange at one end, formed by revolving a sketch composed of a long rectangle joined to a small rectangle at one end, 360.0 degrees around the opposite long edge.",,model_1494,360.0
+02656_index_7/step0,1,A solid with a slanted top edge and an extended base formed by extruding an irregular polygonal sketch composed of straight lines.,,model_4583,
+02656_index_7/step1,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02656_index_7/step2,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02656_index_7/step3,1,A triangular prism extruded from a right triangle,right_triangle,auto_54652,
+02656_index_7/step4,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02665_index_23/step0,1,"A symmetric dumbbell-shaped solid with two flat cylindrical ends — the top featuring a chamfered edge and the bottom a filleted edge — connected by a slender cylindrical shaft, formed by revolving a profile composed of two wide rectangles joined by a tall narrow rectangle, 360.0 degrees around the long straight edge.",dumbbell_chamfer_fillet,auto_23935,360.0
+02665_index_23/step1,2,"2 identical I-beams with chamfered flanges, formed by extruding a symmetric I-shaped sketch, arranged symmetrically.",unknown,model_4583,
+02665_index_23/step10,4,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02665_index_23/step11,4,"A solid cylindrical form with a slight taper on one end, formed by revolving a trapezoidal profile 360 degrees around its left edge.",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02665_index_23/step12,4,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02665_index_23/step13,4,"A short, thick cylinder with a domed top, formed by revolving a sketch in which one long edge of a rectangle is replaced by an asymmetric arc 360.0 degrees around an axis that coincides with the longer edge connected to the arc.",domed_cylinder,auto_23935,360.0|360.0|360.0|360.0
+02665_index_23/step14,4,"A short, thick cylinder with a domed top, formed by revolving a sketch in which one long edge of a rectangle is replaced by an asymmetric arc 360.0 degrees around an axis that coincides with the longer edge connected to the arc.",domed_cylinder,auto_23935,360.0|360.0|360.0|360.0
+02665_index_23/step15,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02665_index_23/step16,1,"A short, thick cylinder with a domed top, formed by revolving a sketch in which one long edge of a rectangle is replaced by an asymmetric arc 360.0 degrees around an axis that coincides with the longer edge connected to the arc.",domed_cylinder,auto_23935,360.0
+02665_index_23/step17,2,"2 identical small rectangular blocks with one rounded corner, formed by extruding a rectangle with one filleted corner, arranged symmetrically side by side.",unknown,model_4583,
+02665_index_23/step18,2,"A short, thick cylinder with a domed top, formed by revolving a sketch in which one long edge of a rectangle is replaced by an asymmetric arc 360.0 degrees around an axis that coincides with the longer edge connected to the arc.",domed_cylinder,auto_23935,360.0|360.0
+02665_index_23/step19,1,"""A cylindrical solid with a sloped top and a rounded edge, formed by revolving a sketch composed of a rectangle with one slanted side and a rounded corner, 360 degrees around the longest horizontal edge.""",unknown,line_arc_mixed,360.0
+02665_index_23/step2,1,"A symmetric dumbbell-shaped solid with two flat cylindrical ends — the top featuring a chamfered edge and the bottom a filleted edge — connected by a slender cylindrical shaft, formed by revolving a profile composed of two wide rectangles joined by a tall narrow rectangle, 360.0 degrees around the long straight edge.",dumbbell_chamfer_fillet,auto_23935,360.0
+02665_index_23/step20,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02665_index_23/step21,4,"A cylindrical solid with a flared top and pointed bottom formed by revolving a sketch consisting of a rectangle with a triangular base and an extended top edge, 360 degrees around the longest vertical edge.",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02665_index_23/step22,1,"A thin cylindrical solid with a small flare at one end, formed by revolving a tall vertical rectangle with a tiny sharp protrusion at one short edge, 360.0 degrees around the opposite short edge.",thin_cylinder_with_end_flare,auto_23935,360.0
+02665_index_23/step23,1,A thin cylindrical disc formed by revolving a slender rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0
+02665_index_23/step24,1,A thin cylindrical disc formed by revolving a slender rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0
+02665_index_23/step25,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02665_index_23/step26,1,A half-cylinder solid formed by extruding a sketch of a semicircle bounded by a straight line.,unknown,model_4583,
+02665_index_23/step27,1,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0
+02665_index_23/step28,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02665_index_23/step3,2,"2 identical half-I-shaped brackets formed by extruding a sketch with horizontal lines capped by angled ends, arranged in a mirrored configuration.",,model_4583,
+02665_index_23/step4,1,A U-shaped channel with beveled corners formed by extruding a sketch consisting of a long horizontal base with raised sides at each end.,,model_4583,
+02665_index_23/step5,2,"A partial cylindrical solid with an internal step, formed by revolving a sketch composed of a tall rectangle with a notch at one end, 38 degrees around an axis that is parallel to the rectangle's longest edge and located opposite from it.",unknown,line_arc_mixed,38.0|38.0
+02665_index_23/step6,1,A blocky U-shaped structure with beveled outer corners formed by extruding a straight-edged sketch with two rounded and two chamfered corners.,,model_4583,
+02665_index_23/step7,1,A eight-sided block with rounded edge formed by extruding a sketch with a combination of straight and curved lines.,,model_4583,
+02665_index_23/step8,1,A solid block with a slanted top edge formed by extruding a closed sketch with a combination of straight lines and a curved segment.,,model_4583,
+02665_index_23/step9,1,"A thin, elongated block with two slanted and filleted edges, formed by extruding a closed sketch with two symmetrical sloped sections connected by straight lines.",,model_4583,
+02677_index_157/step0,1,"A long, thin rectangular bar formed by extruding a straight-line sketch.",,model_4583,
+02677_index_157/step1,1,"A long, thin rectangular tube formed by extruding a rectangular profile with an internal smaller rectangular contour.",unknown,auto_1698,
+02677_index_157/step10,1,A rectangular prism with beveled corners formed by extruding a sketch composed of a rectangle with two beveled edges.,unknown,model_4583,
+02677_index_157/step11,2,"A frustum-like solid with a side surface composed of a cylindrical section and a curved arc, formed by revolving a sketch in which one corner of a rectangle is replaced by a slanted circular arc, 360.0 degrees around the short edge opposite the arc.",frustum_like_solid_with_arc_cylinder_side,auto_23935,360.0|360.0
+02677_index_157/step12,2,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02677_index_157/step13,1,A slender rectangular prism with one concave edge formed by extruding a closed sketch with one straight side and a single concave arc.,unknown,model_4583,
+02677_index_157/step14,1,"A button-shaped solid featuring a slightly tapered conical body, a thin and slightly wider flange at the base, and two stepped cylindrical sections connected via fillets on the opposite end. The shape is formed by revolving a profile in which a slightly slanted edge replaces one long edge of a rectangle, featuring a small protrusion on one end and a two-step segment connected with an arc, rotated 360.0 degrees around the opposite long edge of the rectangle.",button_shaped_solid,auto_23935,360.0
+02677_index_157/step15,2,A cylinder with a flat circular flange formed by revolving a stepped profile with flat sections and a slender outward rectangular extension 360 degrees around the bottom edge.,unknown,model_index_1494,360.0|360.0
+02677_index_157/step16,1,"A solid with rounded edges, formed by extruding a rectangle with filleted corners.",unknown,model_4583,
+02677_index_157/step17,2,"A truncated curved wedge-shaped solid formed by revolving a rectangular sketch with a rounded corner on one of its shorter edges, 30.0 degrees around an axis parallel to the longest edge and located on the side opposite the rounded corner.",unknown,amend,30.0|30.0
+02677_index_157/step18,2,"A cylindrical solid with a wide main cylinder, a slightly smaller short cylinder at one end, and a wider flat cylinder at the other end, formed by revolving a sketch composed of a large rectangle with a stepped pattern along the top edge, 360 degrees around its bottom base.",unknown,model_index_1494,360.0|360.0
+02677_index_157/step19,2,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0|360.0
+02677_index_157/step2,2,"2 thin rectangular prisms with a central, angled protrusion formed by extruding a slender sketch with a central diagonal cut, arranged symmetrically.",unknown,model_4583,
+02677_index_157/step20,1,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0
+02677_index_157/step21,1,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0
+02677_index_157/step22,1,A prism extruded from a capsule-like profile,perpendicular_capsule,auto_54652,
+02677_index_157/step23,1,"A flat cylindrical solid with a chamfer at one end, formed by revolving a sketch composed of a long horizontal rectangle with a beveled corner at one short edge, 360.0 degrees around the opposite short edge.",flat_cylinder_with_one_end_chamfer,auto_23935,360.0
+02677_index_157/step24,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02677_index_157/step25,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02677_index_157/step26,1,A tall rectangular block with a semicircular end formed by extruding a straight line connected to a semicircle.,unknown,model_4583,
+02677_index_157/step27,1,An isosceles trapezoidal prism extruded from an isosceles trapezoid,isosceles_trapezoid,auto_54652,
+02677_index_157/step28,1,A prism extruded from a capsule-like profile,perpendicular_capsule,auto_54652,
+02677_index_157/step29,2,"A rounded rectangle plate with three circular through-holes, formed by extruding a sketch with a rounded rectangle outer profile and three evenly spaced circular inner profiles.",unknown,auto_1698,
+02677_index_157/step3,1,A thin cylindrical disc formed by revolving a slender rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0
+02677_index_157/step30,1,"A thick cylindrical solid with a concentric blind hole at one end and two slanted chamfers of different lengths on that end, formed by revolving an asymmetric sketch composed of a large rectangle with two differently beveled upper corners at one short edge, and a long thin rectangular protrusion extending along the opposite short edge, 360.0 degrees around the short vertical edge of the smaller rectangle.",cylinder_with_dual_chamfers_and_blind_hole,auto_23935,360.0
+02677_index_157/step31,1,A square block with a hexagonal cutout formed by extruding a sketch consisting of a square with a concentric regular hexagon.,unknown,auto_1698,
+02677_index_157/step32,2,"A stepped cylindrical mounting boss with a slanted base and multiple vertical diameter transitions, including a top flange, formed by revolving a multi-level stepped sketch 360.0 degrees around an axis that is parallel to the left edge of the profile and located on its side.",stepped_cylindrical_mounting_boss,auto_23935,360.0|360.0
+02677_index_157/step33,1,"A rectangular plate with two hexagonal through-holes vertically aligned along the center, formed by extruding a sketch composed of a large rectangle with two internal regular hexagonal profiles.",unknown,auto_1698,
+02677_index_157/step34,1,A rectangular solid with rounded corners formed by extruding a sketch of a rectangle with rounded edges.,unknown,model_4583,
+02677_index_157/step35,1,A solid with a rounded rectangular cross-section formed by extruding a rounded rectangle.,unknown,model_4583,
+02677_index_157/step36,2,A cylinder extruded from a circle,cylinder,auto_54652,
+02677_index_157/step37,10,"A frustum-like solid with a side surface composed of a cylindrical section and a curved arc, formed by revolving a sketch in which one corner of a rectangle is replaced by a slanted circular arc, 360.0 degrees around the short edge opposite the arc.",frustum_like_solid_with_arc_cylinder_side,auto_23935,360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0
+02677_index_157/step38,10,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02677_index_157/step39,1,A rectangular plate with chamfered corners formed by extruding a rectangle bounded by eight straight segments.,unknown,model_4583,
+02677_index_157/step4,1,A square ring formed by extruding a sketch composed of a square outer profile with a concentric rounded-square inner profile.,unknown,auto_1698,
+02677_index_157/step40,1,"A rectangular prismatic block with clipped corners, formed by extruding a sketch composed of a rectangle with chamfered edges.",unknown,model_4583,
+02677_index_157/step41,1,A thin cylindrical disc formed by revolving a slender rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0
+02677_index_157/step42,2,"A stepped cylindrical dome end cap featuring a rounded dome top, multiple flanges, and a central axial through-hole, formed by revolving a profile composed of a quarter-circle arc and a series of vertically aligned rectangular steps 360.0 degrees around a vertical axis along the straight side.",a1l12_dome_end_cap,auto_23935,360.0|360.0
+02677_index_157/step43,1,"A rectangular plate with two symmetrically placed octagonal through holes, formed by extruding a sketch composed of a rectangular profile with two internal octagonal contours.",unknown,auto_1698,
+02677_index_157/step44,1,"A rectangular plate with two symmetrically placed octagonal through holes, formed by extruding a sketch composed of a rectangular profile with two internal octagonal contours.",unknown,auto_1698,
+02677_index_157/step45,4,"A cylindrical solid with a chamfered edge on one end, formed by revolving a tall rectangle with a slanted top edge 360 degrees around the left vertical edge.",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02677_index_157/step46,1,"A quarter cylindrical solid with a slightly angled side formed by revolving a sketch composed of a rectangle with a beveled corner at one end, 90 degrees around the opposite long edge.",unknown,model_index_1494,90.0
+02677_index_157/step47,1,"""A cylindrical solid with a beveled end formed by revolving a rectangular profile with an angled top edge 360.0 degrees around the vertical longest edge.""",,model_1494,360.0
+02677_index_157/step48,5,A cylinder extruded from a circle,cylinder,auto_54652,
+02677_index_157/step49,4,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02677_index_157/step5,1,A thin three-quarter cylindrical disc formed by revolving a slender rectangle 270.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,270.0
+02677_index_157/step50,4,"A flat-head-mushroom-like solid composed of a small flat cylinder and a large domed head with a sliced-off appearance, formed by revolving a stacked sketch of two rectangles—where the outer short edge of the larger rectangle is replaced by an asymmetric arc—360.0 degrees around their shared short edge.",domed_mushroom_like_revolved_solid,auto_23935,360.0|360.0|360.0|360.0
+02677_index_157/step51,2,"A frustum-like solid with a side surface composed of a cylindrical section and a curved arc, formed by revolving a sketch in which one corner of a rectangle is replaced by a slanted circular arc, 360.0 degrees around the short edge opposite the arc.",frustum_like_solid_with_arc_cylinder_side,auto_23935,360.0|360.0
+02677_index_157/step52,5,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02677_index_157/step53,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02677_index_157/step54,1,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0
+02677_index_157/step55,1,"""A solid cylindrical shape with a chamfered edge, formed by revolving a rectangle with one chamfered corner 360 degrees around its longer side.""",unknown,model_index_1494,360.0
+02677_index_157/step56,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02677_index_157/step57,1,"A complex-shaped plate with two circular holes and one large rectangular cutout, formed by extruding a sketch composed of an intricate outer profile with two circular inner profiles and a large rectangular inner profile.",unknown,auto_1698,
+02677_index_157/step6,1,"A three-quarter frustum-like solid with a side surface composed of a cylindrical section and a curved arc, formed by revolving a sketch in which one corner of a rectangle is replaced by a slanted circular arc, 270.0 degrees around the short edge opposite the arc.",frustum_like_solid_with_arc_cylinder_side,auto_23935,270.0
+02677_index_157/step7,6,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02677_index_157/step8,1,"A long, thin rectangular bar with curved ends, formed by extruding a straight line with semi-circular arcs on each end.",,model_4583,
+02677_index_157/step9,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02677_index_67/step0,1,"A long, thin rectangular bar formed by extruding a straight-line sketch.",,model_4583,
+02677_index_67/step1,1,"A long, thin rectangular tube formed by extruding a rectangular profile with an internal smaller rectangular contour.",unknown,auto_1698,
+02677_index_67/step10,1,A rectangular prism with beveled corners formed by extruding a sketch composed of a rectangle with two beveled edges.,unknown,model_4583,
+02677_index_67/step11,2,"A frustum-like solid with a side surface composed of a cylindrical section and a curved arc, formed by revolving a sketch in which one corner of a rectangle is replaced by a slanted circular arc, 360.0 degrees around the short edge opposite the arc.",frustum_like_solid_with_arc_cylinder_side,auto_23935,360.0|360.0
+02677_index_67/step12,2,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02677_index_67/step13,1,A slender rectangular prism with one concave edge formed by extruding a closed sketch with one straight side and a single concave arc.,unknown,model_4583,
+02677_index_67/step14,1,"A button-shaped solid featuring a slightly tapered conical body, a thin and slightly wider flange at the base, and two stepped cylindrical sections connected via fillets on the opposite end. The shape is formed by revolving a profile in which a slightly slanted edge replaces one long edge of a rectangle, featuring a small protrusion on one end and a two-step segment connected with an arc, rotated 360.0 degrees around the opposite long edge of the rectangle.",button_shaped_solid,auto_23935,360.0
+02677_index_67/step15,2,A cylinder with a flat circular flange formed by revolving a stepped profile with flat sections and a slender outward rectangular extension 360 degrees around the bottom edge.,unknown,model_index_1494,360.0|360.0
+02677_index_67/step16,1,"A solid with rounded edges, formed by extruding a rectangle with filleted corners.",unknown,model_4583,
+02677_index_67/step17,2,"A truncated curved wedge-shaped solid formed by revolving a rectangular sketch with a rounded corner on one of its shorter edges, 30.0 degrees around an axis parallel to the longest edge and located on the side opposite the rounded corner.",unknown,amend,30.0|30.0
+02677_index_67/step18,2,"A cylindrical solid with a wide main cylinder, a slightly smaller short cylinder at one end, and a wider flat cylinder at the other end, formed by revolving a sketch composed of a large rectangle with a stepped pattern along the top edge, 360 degrees around its bottom base.",unknown,model_index_1494,360.0|360.0
+02677_index_67/step19,2,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0|360.0
+02677_index_67/step2,2,"2 thin rectangular prisms with a central, angled protrusion formed by extruding a slender sketch with a central diagonal cut, arranged symmetrically.",unknown,model_4583,
+02677_index_67/step20,1,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0
+02677_index_67/step21,1,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0
+02677_index_67/step22,1,A prism extruded from a capsule-like profile,perpendicular_capsule,auto_54652,
+02677_index_67/step23,1,"A flat cylindrical solid with a chamfer at one end, formed by revolving a sketch composed of a long horizontal rectangle with a beveled corner at one short edge, 360.0 degrees around the opposite short edge.",flat_cylinder_with_one_end_chamfer,auto_23935,360.0
+02677_index_67/step24,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02677_index_67/step25,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02677_index_67/step26,1,A tall rectangular block with a semicircular end formed by extruding a straight line connected to a semicircle.,unknown,model_4583,
+02677_index_67/step27,1,An isosceles trapezoidal prism extruded from an isosceles trapezoid,isosceles_trapezoid,auto_54652,
+02677_index_67/step28,1,A prism extruded from a capsule-like profile,perpendicular_capsule,auto_54652,
+02677_index_67/step29,2,"A rounded rectangle plate with three circular through-holes, formed by extruding a sketch with a rounded rectangle outer profile and three evenly spaced circular inner profiles.",unknown,auto_1698,
+02677_index_67/step3,1,A thin cylindrical disc formed by revolving a slender rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0
+02677_index_67/step30,1,"A thick cylindrical solid with a concentric blind hole at one end and two slanted chamfers of different lengths on that end, formed by revolving an asymmetric sketch composed of a large rectangle with two differently beveled upper corners at one short edge, and a long thin rectangular protrusion extending along the opposite short edge, 360.0 degrees around the short vertical edge of the smaller rectangle.",cylinder_with_dual_chamfers_and_blind_hole,auto_23935,360.0
+02677_index_67/step31,1,A square block with a hexagonal cutout formed by extruding a sketch consisting of a square with a concentric regular hexagon.,unknown,auto_1698,
+02677_index_67/step32,2,"A stepped cylindrical mounting boss with a slanted base and multiple vertical diameter transitions, including a top flange, formed by revolving a multi-level stepped sketch 360.0 degrees around an axis that is parallel to the left edge of the profile and located on its side.",stepped_cylindrical_mounting_boss,auto_23935,360.0|360.0
+02677_index_67/step33,1,"A rectangular plate with two hexagonal through-holes vertically aligned along the center, formed by extruding a sketch composed of a large rectangle with two internal regular hexagonal profiles.",unknown,auto_1698,
+02677_index_67/step34,1,A rectangular solid with rounded corners formed by extruding a sketch of a rectangle with rounded edges.,unknown,model_4583,
+02677_index_67/step35,1,A solid with a rounded rectangular cross-section formed by extruding a rounded rectangle.,unknown,model_4583,
+02677_index_67/step36,2,A cylinder extruded from a circle,cylinder,auto_54652,
+02677_index_67/step37,10,"A frustum-like solid with a side surface composed of a cylindrical section and a curved arc, formed by revolving a sketch in which one corner of a rectangle is replaced by a slanted circular arc, 360.0 degrees around the short edge opposite the arc.",frustum_like_solid_with_arc_cylinder_side,auto_23935,360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0
+02677_index_67/step38,10,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02677_index_67/step39,1,A rectangular plate with chamfered corners formed by extruding a rectangle bounded by eight straight segments.,unknown,model_4583,
+02677_index_67/step4,1,A square ring formed by extruding a sketch composed of a square outer profile with a concentric rounded-square inner profile.,unknown,auto_1698,
+02677_index_67/step40,1,"A rectangular prismatic block with clipped corners, formed by extruding a sketch composed of a rectangle with chamfered edges.",unknown,model_4583,
+02677_index_67/step41,1,A thin cylindrical disc formed by revolving a slender rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0
+02677_index_67/step42,2,"A stepped cylindrical dome end cap featuring a rounded dome top, multiple flanges, and a central axial through-hole, formed by revolving a profile composed of a quarter-circle arc and a series of vertically aligned rectangular steps 360.0 degrees around a vertical axis along the straight side.",a1l12_dome_end_cap,auto_23935,360.0|360.0
+02677_index_67/step43,1,"A rectangular plate with two symmetrically placed octagonal through holes, formed by extruding a sketch composed of a rectangular profile with two internal octagonal contours.",unknown,auto_1698,
+02677_index_67/step44,1,"A rectangular plate with two symmetrically placed octagonal through holes, formed by extruding a sketch composed of a rectangular profile with two internal octagonal contours.",unknown,auto_1698,
+02677_index_67/step45,4,"A cylindrical solid with a chamfered edge on one end, formed by revolving a tall rectangle with a slanted top edge 360 degrees around the left vertical edge.",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02677_index_67/step46,5,A cylinder extruded from a circle,cylinder,auto_54652,
+02677_index_67/step47,4,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02677_index_67/step48,4,"A flat-head-mushroom-like solid composed of a small flat cylinder and a large domed head with a sliced-off appearance, formed by revolving a stacked sketch of two rectangles—where the outer short edge of the larger rectangle is replaced by an asymmetric arc—360.0 degrees around their shared short edge.",domed_mushroom_like_revolved_solid,auto_23935,360.0|360.0|360.0|360.0
+02677_index_67/step49,2,"A frustum-like solid with a side surface composed of a cylindrical section and a curved arc, formed by revolving a sketch in which one corner of a rectangle is replaced by a slanted circular arc, 360.0 degrees around the short edge opposite the arc.",frustum_like_solid_with_arc_cylinder_side,auto_23935,360.0|360.0
+02677_index_67/step5,1,A thin three-quarter cylindrical disc formed by revolving a slender rectangle 270.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,270.0
+02677_index_67/step50,5,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02677_index_67/step51,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02677_index_67/step52,1,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0
+02677_index_67/step53,1,"""A solid cylindrical shape with a chamfered edge, formed by revolving a rectangle with one chamfered corner 360 degrees around its longer side.""",unknown,model_index_1494,360.0
+02677_index_67/step54,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02677_index_67/step55,1,"A complex-shaped plate with two circular holes and one large rectangular cutout, formed by extruding a sketch composed of an intricate outer profile with two circular inner profiles and a large rectangular inner profile.",unknown,auto_1698,
+02677_index_67/step6,1,"A three-quarter frustum-like solid with a side surface composed of a cylindrical section and a curved arc, formed by revolving a sketch in which one corner of a rectangle is replaced by a slanted circular arc, 270.0 degrees around the short edge opposite the arc.",frustum_like_solid_with_arc_cylinder_side,auto_23935,270.0
+02677_index_67/step7,6,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02677_index_67/step8,1,"A long, thin rectangular bar with curved ends, formed by extruding a straight line with semi-circular arcs on each end.",,model_4583,
+02677_index_67/step9,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02679_index_31/step0,1,"A symmetric dumbbell-shaped solid with two flat cylindrical ends — the top featuring a chamfered edge and the bottom a filleted edge — connected by a slender cylindrical shaft, formed by revolving a profile composed of two wide rectangles joined by a tall narrow rectangle, 360.0 degrees around the long straight edge.",dumbbell_chamfer_fillet,auto_23935,360.0
+02679_index_31/step1,2,"2 identical I-beams with chamfered flanges, formed by extruding a symmetric I-shaped sketch, arranged symmetrically.",unknown,model_4583,
+02679_index_31/step10,4,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02679_index_31/step11,4,"A solid cylindrical form with a slight taper on one end, formed by revolving a trapezoidal profile 360 degrees around its left edge.",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02679_index_31/step12,4,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02679_index_31/step13,4,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02679_index_31/step14,4,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02679_index_31/step15,4,"""A cylinder with a chamfered base formed by revolving a trapezoid, 360 degrees around its longest edge.""",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02679_index_31/step16,4,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02679_index_31/step17,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02679_index_31/step18,1,"A cylindrical solid with a slanted top surface, formed by revolving a trapezoidal profile with a slanted top edge and a flat base 360 degrees around its longest base edge.",unknown,model_index_1494,360.0
+02679_index_31/step19,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02679_index_31/step2,1,"A symmetric dumbbell-shaped solid with two flat cylindrical ends — the top featuring a chamfered edge and the bottom a filleted edge — connected by a slender cylindrical shaft, formed by revolving a profile composed of two wide rectangles joined by a tall narrow rectangle, 360.0 degrees around the long straight edge.",dumbbell_chamfer_fillet,auto_23935,360.0
+02679_index_31/step20,2,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02679_index_31/step21,2,"""A cylindrical solid formed by revolving a trapezoidal profile 360 degrees around an axis aligned with its longest edge""",unknown,model_index_1494,360.0|360.0
+02679_index_31/step22,2,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02679_index_31/step23,1,"A slanted cylindrical solid with a conical top formed by revolving a trapezoidal sketch with a slightly inclined top side and a long straight bottom, 360 degrees around the longest edge.",unknown,model_index_1494,360.0
+02679_index_31/step24,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02679_index_31/step25,4,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0|360.0|360.0|360.0
+02679_index_31/step26,1,"A cylindrical solid with a sloped top edge, formed by revolving a rectangle with a slanted top edge, 360 degrees around the longest horizontal edge.",unknown,model_index_1494,360.0
+02679_index_31/step27,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02679_index_31/step28,1,"A thin cylindrical solid with a small flare at one end, formed by revolving a tall vertical rectangle with a tiny sharp protrusion at one short edge, 360.0 degrees around the opposite short edge.",thin_cylinder_with_end_flare,auto_23935,360.0
+02679_index_31/step29,1,A thin cylindrical disc formed by revolving a slender rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0
+02679_index_31/step3,2,"2 identical half-I-shaped brackets formed by extruding a sketch with horizontal lines capped by angled ends, arranged in a mirrored configuration.",,model_4583,
+02679_index_31/step30,1,A thin cylindrical disc formed by revolving a slender rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0
+02679_index_31/step31,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02679_index_31/step4,1,A U-shaped channel with beveled corners formed by extruding a sketch consisting of a long horizontal base with raised sides at each end.,,model_4583,
+02679_index_31/step5,2,"A partial cylindrical solid with an internal step, formed by revolving a sketch composed of a tall rectangle with a notch at one end, 38 degrees around an axis that is parallel to the rectangle's longest edge and located opposite from it.",unknown,line_arc_mixed,38.0|38.0
+02679_index_31/step6,1,A blocky U-shaped structure with beveled outer corners formed by extruding a straight-edged sketch with two rounded and two chamfered corners.,,model_4583,
+02679_index_31/step7,1,A eight-sided block with rounded edge formed by extruding a sketch with a combination of straight and curved lines.,,model_4583,
+02679_index_31/step8,1,A solid block with a slanted top edge formed by extruding a closed sketch with a combination of straight lines and a curved segment.,,model_4583,
+02679_index_31/step9,1,"A thin, elongated block with two slanted and filleted edges, formed by extruding a closed sketch with two symmetrical sloped sections connected by straight lines.",,model_4583,
+02680_index_96/step0,1,"A partial thick cylindrical solid with a rounded edge and a coaxial part-spherical cap near the top, formed by revolving a profile composed of a large arc blended with a vertical rectangle with a large rounded corner, 198.0 degrees around the longest flat edge.",part_sphere_top_rounded_thick_cylinder,auto_23935,198.0
+02680_index_96/step1,2,"2 identical rectangular blocks with a recessed section on one side, formed by extruding a rectangle with an offset rectangular cutout, arranged symmetrically.",unknown,model_4583,
+02680_index_96/step10,2,"A slightly curved segment with beveled ends on the outer side, formed by revolving a symmetric sketch composed of a central rectangle and two chamfered corners, 5.0 degrees around an axis that is parallel to the edge between the chamfered corners and offset from the sketch on the side of that edge.",not_right_a2l6_segment_not_opposite,auto_23935,5.0|5.0
+02680_index_96/step11,2,"A a slightly curved segment with beveled ends on the inner side, formed by revolving a symmetric sketch composed of a central rectangle and two chamfered corners, 10.0 degrees around an axis that is parallel to the edge between the chamfered corners and offset from the sketch on the side of that edge.",not_right_a2l6_segment,auto_23935,10.0|10.0
+02680_index_96/step12,1,A long rectangular bar with chamfered ends formed by extruding a polyline sketch with beveled corners on two opposite edges.,,model_4583,
+02680_index_96/step13,1,A long prism with tapered ends formed by extruding a closed sketch composed of parallel line segments and angled corners.,,model_4583,
+02680_index_96/step14,1,"""A cylindrical solid with flat ends formed by revolving a rectangular profile with slightly chamfered corners 360.0 degrees around the longest edge.""",,line_arc_mixed,360.0
+02680_index_96/step15,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02680_index_96/step16,1,A block with a rounded top edge formed by extruding an arc-shaped sketch connected to a straight line.,,model_4583,
+02680_index_96/step17,2,"A ring-shaped body with a vertical outer wall, inward-slanted inner wall forming a sharp interior edge, and asymmetrically inclined end faces, formed by revolving a right triangle 360.0 degrees around an axis that is parallel to the hypotenuse and is offset from the sketch toward the side opposite the hypotenuse.",right_triangle_paralle_hypotenuse_ring_opposite,auto_23935,360.0|360.0
+02680_index_96/step18,2,"""A cylindrical pin with a tapered pointed end and a flared head at the opposite end, formed by revolving a long slender trapezoid with a flared top and a pointed base, 360 degrees around the longest edge.""",unknown,model_index_1494,360.0|360.0
+02680_index_96/step19,4,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02680_index_96/step2,2,"A partial ring-shaped solid with beveled ends on the inner side, formed by revolving a symmetric sketch composed of a central rectangle and two chamfered corners, 9 degrees around an axis that is parallel to the edge between the chamfered corners and offset from the sketch on the side of that edge.",unknown,line_arc_mixed,9.0|9.0
+02680_index_96/step20,8,"""A cylindrical solid with a stepped feature on one side formed by revolving a profile composed of a rectangle with a beveled corner, 360 degrees around the longest flat edge.""",unknown,model_index_1494,360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0
+02680_index_96/step21,4,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02680_index_96/step22,1,"A half cylindrical solid with a chamfered base, formed by revolving a sketch composed of a large rectangle with a beveled top edge, 180 degrees around the longest straight edge of the rectangle.",unknown,model_index_1494,180.0
+02680_index_96/step23,4,A cylindrical solid with beveled top edges formed by revolving a rectangle with a chamfered top corner 360 degrees around the longest flat base.,unknown,model_index_1494,360.0|360.0|360.0|360.0
+02680_index_96/step24,4,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02680_index_96/step25,4,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02680_index_96/step26,2,"2 elongated triangular prisms formed by extruding a right-angled triangle sketch, arranged as mirror images.",unknown,model_4583,
+02680_index_96/step27,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02680_index_96/step28,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02680_index_96/step29,2,"A cylindrical body with a pointed conical tip and a flat base, formed by revolving a sketch consisting of a tall rectangle with a triangular protrusion at one end, 360 degrees around the longest edge.",unknown,model_index_1494,360.0|360.0
+02680_index_96/step3,1,A prism extruded from a rounded rectangle,rounded_rectangle,auto_54652,
+02680_index_96/step30,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02680_index_96/step31,2,"A solid with a cylindrical body and conical tip formed by revolving a sketch composed of a tall rectangle with one slanted short edge, 360 degrees around the opposite long edge.",unknown,model_index_1494,360.0|360.0
+02680_index_96/step32,1,A thin cylindrical disc formed by revolving a slender rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0
+02680_index_96/step33,1,A short cylinder formed by revolving a rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0
+02680_index_96/step34,1,A thin cylindrical disc formed by revolving a slender rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0
+02680_index_96/step35,1,A thin cylindrical disc formed by revolving a slender rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0
+02680_index_96/step4,1,A tall rectangular prism with one chamfered edge formed by extruding a rectangle sketch with a single beveled corner.,unknown,model_4583,
+02680_index_96/step5,2,"A partial cylindrical model with both ends featuring beveled edges formed by revolving a sketch composed of a rectangle with angled cuts on both short edges, 45 degrees around the opposite long edge.",unknown,line_arc_mixed,45.0|45.0
+02680_index_96/step6,1,"A long rectangular bar with chamfered ends, formed by extruding a straight line with angled terminations.",,model_4583,
+02680_index_96/step7,1,A slender plate with beveled ends formed by extruding a closed profile with two beveled edges and parallel sides.,,model_4583,
+02680_index_96/step8,2,"A slender, elongated prismatic solid with chamfered ends, formed by revolving a tall rectangular sketch with angled top and bottom edges, 45.0 degrees around the longest vertical edge.",unknown,amend,45.0|45.0
+02680_index_96/step9,2,"2 elongated hexagonal prisms formed by extruding a six-sided sketch with beveled corners, arranged symmetrically and parallel to each other.",unknown,model_4583,
+02685_index_79/step0,1,"A cylindrical solid with a filleted base edge, formed by revolving a profile composed of a wide rectangle with a bottom fillet, 360.0 degrees around the long straight edge.",,line_arc_mixed,360.0
+02685_index_79/step1,1,"A rounded square plate with four evenly spaced through-holes at the corners, formed by extruding a sketch composed of a rounded square outer profile and four circular inner profiles.",unknown,auto_1698,
+02685_index_79/step10,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02685_index_79/step11,1,"A disc-shaped solid with a central rounded cylindrical protrusion and a circumferential arc-shaped ridge near the edge, formed by revolving a half-bottle-like profile—with an arc-shaped bulge near the neck—360 degrees around the base.",unknown,line_arc_mixed,360.0
+02685_index_79/step12,1,"A quarter disc-shaped solid with a central rounded cylindrical protrusion and a circumferential arc-shaped ridge near the edge, formed by revolving a half-bottle-like profile—with an arc-shaped bulge near the neck—90 degrees around the base.",unknown,line_arc_mixed,90.0
+02685_index_79/step13,1,A thin rectangular plate with slightly inset corners formed by extruding a rectangle sketch with small corner cutouts.,,model_4583,
+02685_index_79/step14,2,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02685_index_79/step15,1,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0
+02685_index_79/step16,2,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0|360.0
+02685_index_79/step17,1,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0
+02685_index_79/step18,1,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0
+02685_index_79/step19,1,A rectangular block with chamfered corners formed by extruding a sketch of a rectangle with two beveled edges.,unknown,model_4583,
+02685_index_79/step2,1,"""A cylindrical solid with a slightly tapered profile and a small bevel at the base, formed by revolving a rectangular sketch with a small angled cut at the bottom right corner, 360 degrees around the longest vertical edge.""",unknown,model_index_1494,360.0
+02685_index_79/step20,1,A polygonal thin plate with rounded corners formed by extruding a sketch composed of a polygonal profile with rounded corners.,unknown,auto_1698,
+02685_index_79/step21,4,"A cylindrical solid with a pointed tip and a flat base, formed by revolving a triangular profile with a long slanted side and a perpendicular base, 360 degrees around the longest straight edge.",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02685_index_79/step22,1,A solid with a rounded rectangular cross-section formed by extruding a rounded rectangle.,unknown,model_4583,
+02685_index_79/step23,1,A solid with a rounded rectangular cross-section formed by extruding a rounded rectangle.,unknown,model_4583,
+02685_index_79/step24,1,"A rectangular block with one rounded edge and fifteen circular through-holes arranged in three vertical columns, formed by extruding a sketch composed of a rounded rectangle with fifteen circular inner profiles.",unknown,auto_1698,
+02685_index_79/step25,1,A solid with a rounded rectangular cross-section formed by extruding a rounded rectangle.,unknown,model_4583,
+02685_index_79/step26,1,"A rounded rectangular block with nine circular holes arranged in a grid pattern, formed by extruding a sketch with a rounded rectangular outer profile and nine equally spaced circular inner profiles.",unknown,auto_1698,
+02685_index_79/step27,4,A short cylinder formed by revolving a square 360.0 degrees around one of its edges.,cylinder_from_square,auto_23935,360.0|360.0|360.0|360.0
+02685_index_79/step28,1,A thin quarter cylindrical disc formed by revolving a slender rectangle 90.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,90.0
+02685_index_79/step29,1,"A stepped cylindrical solid with a rounded dome but flat-topped head, a shoulder in the middle, and a stepped flange at the bottom connected via a relatively thin cylindrical segment, formed by revolving a profile composed of an arc-line-combined cap, a tall vertical rectangle, and two recessed rectangular steps, 360.0 degrees around the longest edge.",flat_dome_shouldered_flanged_cylinder,auto_23935,360.0
+02685_index_79/step3,2,"""A semi-cylindrical solid with a flat back and an open front formed by revolving a sketch composed of a large rectangle with a small triangular notch at one end, 180.0 degrees around the longest vertical edge.""",unknown,model_index_1494,180.0|180.0
+02685_index_79/step30,1,A rectangular plate with an octagonal through-cutout formed by extruding a sketch consisting of a rectangle with a concentric octagonal inner profile.,unknown,auto_1698,
+02685_index_79/step31,1,"A rectangular frame with a large central octagonal through-hole, formed by extruding a rectangular outer profile with an internal octagonal contour.",unknown,auto_1698,
+02685_index_79/step32,1,"A stepped cylindrical solid with a rounded dome but flat-topped head, a shoulder in the middle, and a stepped flange at the bottom connected via a relatively thin cylindrical segment, formed by revolving a profile composed of an arc-line-combined cap, a tall vertical rectangle, and two recessed rectangular steps, 360.0 degrees around the longest edge.",flat_dome_shouldered_flanged_cylinder,auto_23935,360.0
+02685_index_79/step33,1,A thick rectangular plate with a large central octagonal cutout formed by extruding a sketch composed of a rectangle with an inner profile made of eight connected straight lines.,unknown,auto_1698,
+02685_index_79/step34,1,"A rectangular block with a central octagonal through-hole, formed by extruding a sketch composed of a large outer rectangle with an inner octagonal profile.",unknown,auto_1698,
+02685_index_79/step35,4,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0|360.0|360.0|360.0
+02685_index_79/step36,5,A cylinder extruded from a circle,cylinder,auto_54652,
+02685_index_79/step37,4,"A three-stepped cylindrical solid with increasing diameters from top to bottom, featuring a concentric through hole and a small thin cylindrical protrusion at the bottom of the largest section, formed by revolving a profile composed of three vertically stacked rectangles of increasing size with a thin rectangular protrusion at the bottom, 360.0 degrees around the common edge on this side.",three_step_cylinder_with_bottom_protrusion_and_through_hole,auto_23935,360.0|360.0|360.0|360.0
+02685_index_79/step38,1,"A long three-stepped cylindrical solid with a large central through hole, featuring increasing diameters from one end to the other, formed by revolving a profile composed of three vertically stacked rectangles sharing a common edge, 360.0 degrees around an axis parallel to the common edge and positioned at that side.",three_step_cylinder_with_increasing_diameter,auto_23935,360.0
+02685_index_79/step39,1,A teardrop-shaped solid formed by extruding a circular sketch with one flattened side.,unknown,model_4583,
+02685_index_79/step4,1,A long prismatic beam with a sloped end formed by extruding a sketch composed of a long rectangle with one corner angled.,unknown,model_4583,
+02685_index_79/step40,1,"A droplet-shaped solid with a rounded top and tapered bottom, formed by extruding a sketch composed of a large upper arc and a smaller lower arc joined by two straight lines.",unknown,model_4583,
+02685_index_79/step41,1,"A droplet-shaped solid with a rounded top and tapered bottom, formed by extruding a sketch composed of a large upper arc and a smaller lower arc joined by two straight lines.",unknown,model_4583,
+02685_index_79/step42,8,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0
+02685_index_79/step43,1,"A three-stepped cylindrical solid with a narrow top, a mid-sized middle section, and a wide thick base, formed by revolving a sketch composed of three vertically stacked rectangles with aligned long edges, 360.0 degrees around the long vertical base edge.",three_step_cylinder_with_flat_top,auto_23935,360.0
+02685_index_79/step44,8,"A small cylindrical solid with a large concentric rounded-edge cylindrical blind hole on one end, formed by revolving a sketch composed of two slender rectangles merged at a right angle with a rounded arc at the inner corner, 360.0 degrees around the short edge of one rectangle.",cylinder_with_large_concentric_rounded_blind_hole,auto_23935,360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0
+02685_index_79/step45,8,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02685_index_79/step46,1,"A flanged cylindrical solid formed by revolving a rectangle with angled ends, 360 degrees around one of its long edges.",unknown,model_index_1494,360.0
+02685_index_79/step47,2,A cylinder extruded from a circle,cylinder,auto_54652,
+02685_index_79/step48,1,"A symmetric cylindrical drum with flared rims at both ends, formed by revolving a wide trapezoidal sketch with equal-length sides, 360 degrees around the longest horizontal edge.",unknown,model_index_1494,360.0
+02685_index_79/step49,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02685_index_79/step5,1,A flat square frame with inward-rounded corners formed by extruding a square sketch with rounded corner cutouts.,unknown,auto_1698,
+02685_index_79/step50,3,A cylinder extruded from a circle,cylinder,auto_54652,
+02685_index_79/step6,1,"A thick, irregularly shaped block with a slanted top edge formed by extruding a polygonal sketch with one corner rounded.",,model_4583,
+02685_index_79/step7,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02685_index_79/step8,1,A short quarter cylinder formed by revolving a rectangle 90.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,90.0
+02685_index_79/step9,1,A short cylinder formed by revolving a rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0
+02686_index_3/step0,1,"A symmetric dumbbell-shaped solid with two flat cylindrical ends — the top featuring a chamfered edge and the bottom a filleted edge — connected by a slender cylindrical shaft, formed by revolving a profile composed of two wide rectangles joined by a tall narrow rectangle, 360.0 degrees around the long straight edge.",dumbbell_chamfer_fillet,auto_23935,360.0
+02686_index_3/step1,2,"2 identical I-beams with chamfered flanges, formed by extruding a symmetric I-shaped sketch, arranged symmetrically.",unknown,model_4583,
+02686_index_3/step10,1,"A thin, elongated block with two slanted and filleted edges, formed by extruding a closed sketch with two symmetrical sloped sections connected by straight lines.",unknown,model_4583,
+02686_index_3/step11,4,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02686_index_3/step12,4,"A solid cylindrical form with a slight taper on one end, formed by revolving a trapezoidal profile 360 degrees around its left edge.",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02686_index_3/step13,4,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02686_index_3/step14,4,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02686_index_3/step15,4,"""A cylinder with a chamfered base formed by revolving a trapezoid, 360 degrees around its longest edge.""",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02686_index_3/step16,4,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02686_index_3/step17,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02686_index_3/step18,1,"A cylindrical solid with a slanted top surface, formed by revolving a trapezoidal profile with a slanted top edge and a flat base 360 degrees around its longest base edge.",unknown,model_index_1494,360.0
+02686_index_3/step19,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02686_index_3/step2,1,"A symmetric dumbbell-shaped solid with two flat cylindrical ends — the top featuring a chamfered edge and the bottom a filleted edge — connected by a slender cylindrical shaft, formed by revolving a profile composed of two wide rectangles joined by a tall narrow rectangle, 360.0 degrees around the long straight edge.",dumbbell_chamfer_fillet,auto_23935,360.0
+02686_index_3/step20,2,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02686_index_3/step21,2,"""A cylindrical solid formed by revolving a trapezoidal profile 360 degrees around an axis aligned with its longest edge""",unknown,model_index_1494,360.0|360.0
+02686_index_3/step22,2,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02686_index_3/step23,1,"A slanted cylindrical solid with a conical top formed by revolving a trapezoidal sketch with a slightly inclined top side and a long straight bottom, 360 degrees around the longest edge.",unknown,model_index_1494,360.0
+02686_index_3/step24,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02686_index_3/step25,4,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0|360.0|360.0|360.0
+02686_index_3/step26,1,"A cylindrical solid with a sloped top edge, formed by revolving a rectangle with a slanted top edge, 360 degrees around the longest horizontal edge.",unknown,model_index_1494,360.0
+02686_index_3/step27,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02686_index_3/step28,1,"A thin cylindrical solid with a small flare at one end, formed by revolving a tall vertical rectangle with a tiny sharp protrusion at one short edge, 360.0 degrees around the opposite short edge.",thin_cylinder_with_end_flare,auto_23935,360.0
+02686_index_3/step29,1,A thin cylindrical disc formed by revolving a slender rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0
+02686_index_3/step3,2,"2 identical half-I-shaped brackets formed by extruding a sketch with horizontal lines capped by angled ends, arranged in a mirrored configuration.",,model_4583,
+02686_index_3/step30,1,A thin cylindrical disc formed by revolving a slender rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0
+02686_index_3/step31,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02686_index_3/step4,2,"A partial cylindrical solid with an internal step, formed by revolving a sketch composed of a tall rectangle with a notch at one end, 38 degrees around an axis that is parallel to the rectangle's longest edge and located opposite from it.",unknown,line_arc_mixed,38.0|38.0
+02686_index_3/step5,1,"A symmetric dumbbell-shaped solid with two flat cylindrical ends — the top featuring a chamfered edge and the bottom a filleted edge — connected by a slender cylindrical shaft, formed by revolving a profile composed of two wide rectangles joined by a tall narrow rectangle, 360.0 degrees around the long straight edge.",dumbbell_chamfer_fillet,auto_23935,360.0
+02686_index_3/step6,1,"A U-shaped block with extended ends, each having a sloped top edge, formed by extruding a profile with parallel lines connected by arcs at the corners and additional angled lines at the ends.",,model_4583,
+02686_index_3/step7,1,A slender rectangular beam with beveled ends and recessed edges formed by extruding a sketch featuring a long vertical line with two short horizontal extensions at the ends.,,model_4583,
+02686_index_3/step8,1,A eight-sided block with rounded edge formed by extruding a sketch with a combination of straight and curved lines.,unknown,model_4583,
+02686_index_3/step9,1,A solid block with a slanted top edge formed by extruding a closed sketch with a combination of straight lines and a curved segment.,unknown,model_4583,
+02686_index_54/step0,1,"A symmetric dumbbell-shaped solid with two flat cylindrical ends — the top featuring a chamfered edge and the bottom a filleted edge — connected by a slender cylindrical shaft, formed by revolving a profile composed of two wide rectangles joined by a tall narrow rectangle, 360.0 degrees around the long straight edge.",dumbbell_chamfer_fillet,auto_23935,360.0
+02686_index_54/step1,2,"2 identical I-beams with chamfered flanges, formed by extruding a symmetric I-shaped sketch, arranged symmetrically.",unknown,model_4583,
+02686_index_54/step10,4,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02686_index_54/step11,4,"A solid cylindrical form with a slight taper on one end, formed by revolving a trapezoidal profile 360 degrees around its left edge.",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02686_index_54/step12,4,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02686_index_54/step13,4,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02686_index_54/step14,4,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02686_index_54/step15,4,"""A cylinder with a chamfered base formed by revolving a trapezoid, 360 degrees around its longest edge.""",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02686_index_54/step16,4,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02686_index_54/step17,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02686_index_54/step18,1,"A cylindrical solid with a slanted top surface, formed by revolving a trapezoidal profile with a slanted top edge and a flat base 360 degrees around its longest base edge.",unknown,model_index_1494,360.0
+02686_index_54/step19,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02686_index_54/step2,1,"A symmetric dumbbell-shaped solid with two flat cylindrical ends — the top featuring a chamfered edge and the bottom a filleted edge — connected by a slender cylindrical shaft, formed by revolving a profile composed of two wide rectangles joined by a tall narrow rectangle, 360.0 degrees around the long straight edge.",dumbbell_chamfer_fillet,auto_23935,360.0
+02686_index_54/step20,2,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02686_index_54/step21,2,"""A cylindrical solid formed by revolving a trapezoidal profile 360 degrees around an axis aligned with its longest edge""",unknown,model_index_1494,360.0|360.0
+02686_index_54/step22,2,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02686_index_54/step23,1,"A slanted cylindrical solid with a conical top formed by revolving a trapezoidal sketch with a slightly inclined top side and a long straight bottom, 360 degrees around the longest edge.",unknown,model_index_1494,360.0
+02686_index_54/step24,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02686_index_54/step25,4,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0|360.0|360.0|360.0
+02686_index_54/step26,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02686_index_54/step27,1,"A thin cylindrical solid with a small flare at one end, formed by revolving a tall vertical rectangle with a tiny sharp protrusion at one short edge, 360.0 degrees around the opposite short edge.",thin_cylinder_with_end_flare,auto_23935,360.0
+02686_index_54/step28,1,A thin cylindrical disc formed by revolving a slender rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0
+02686_index_54/step29,1,A thin cylindrical disc formed by revolving a slender rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0
+02686_index_54/step3,2,"2 identical half-I-shaped brackets formed by extruding a sketch with horizontal lines capped by angled ends, arranged in a mirrored configuration.",,model_4583,
+02686_index_54/step30,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02686_index_54/step4,1,A U-shaped channel with beveled corners formed by extruding a sketch consisting of a long horizontal base with raised sides at each end.,,model_4583,
+02686_index_54/step5,2,"A partial cylindrical solid with an internal step, formed by revolving a sketch composed of a tall rectangle with a notch at one end, 38 degrees around an axis that is parallel to the rectangle's longest edge and located opposite from it.",unknown,line_arc_mixed,38.0|38.0
+02686_index_54/step6,1,A blocky U-shaped structure with beveled outer corners formed by extruding a straight-edged sketch with two rounded and two chamfered corners.,,model_4583,
+02686_index_54/step7,1,A eight-sided block with rounded edge formed by extruding a sketch with a combination of straight and curved lines.,,model_4583,
+02686_index_54/step8,1,A solid block with a slanted top edge formed by extruding a closed sketch with a combination of straight lines and a curved segment.,,model_4583,
+02686_index_54/step9,1,"A thin, elongated block with two slanted and filleted edges, formed by extruding a closed sketch with two symmetrical sloped sections connected by straight lines.",,model_4583,
+02702_index_1/step0,1,"A thin rectangular-like plate with symmetric concave arcs on two opposing sides, formed by extruding a polyline sketch with curved cutouts on opposite edges.",,model_4583,
+02702_index_1/step1,1,A rectangular block with a trapezoidal cutout through its length formed by extruding a rectangle sketch with a trapezoidal cutout.,,auto_1698,
+02702_index_1/step2,3,"A simple cylindrical solid with a rounded bottom edge, formed by revolving a profile composed of a rectangle with a filleted bottom corner, 360.0 degrees around the long straight edge.",,line_arc_mixed,360.0|360.0|360.0
+02702_index_1/step3,1,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0
+02702_index_1/step4,1,A C-shaped bracket formed by extruding a vertical sketch composed of three perpendicular line segments with one rounded corner.,,model_4583,
+02724_index_11/step0,1,"A cylindrical solid with one rounded edge, formed by revolving a rectangle with one filleted corner 360.0 degrees around the edge opposite the rounded corner.",one_fillet_edged_cylinder,auto_23935,360.0
+02724_index_11/step1,1,A block with four symmetrically rounded indentations formed by extruding a square with rounded concave corners.,unknown,model_4583,
+02724_index_11/step2,1,"""A tapered cylinder formed by revolving a trapezoid 360 degrees around its shortest edge.""",unknown,model_index_1494,360.0
+02724_index_11/step3,4,A short cylinder formed by revolving a rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0|360.0|360.0|360.0
+02724_index_11/step4,4,A half-cylinder formed by revolving a rectangular sketch with one side having an arc-shaped contour 360 degrees around the opposite long edge.,unknown,model_index_1494,360.0|360.0|360.0|360.0
+02724_index_3/step0,1,"A cylindrical solid with one rounded edge, formed by revolving a rectangle with one filleted corner 360.0 degrees around the edge opposite the rounded corner.",one_fillet_edged_cylinder,auto_23935,360.0
+02724_index_3/step1,1,A block with four symmetrically rounded indentations formed by extruding a square with rounded concave corners.,unknown,model_4583,
+02724_index_3/step2,1,"""A tapered cylinder formed by revolving a trapezoid 360 degrees around its shortest edge.""",unknown,model_index_1494,360.0
+02724_index_3/step3,4,A short cylinder formed by revolving a rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0|360.0|360.0|360.0
+02724_index_3/step4,4,A half-cylinder formed by revolving a rectangular sketch with one side having an arc-shaped contour 360 degrees around the opposite long edge.,unknown,model_index_1494,360.0|360.0|360.0|360.0
+02724_index_3/step5,3,"A cylindrical solid with one flat end and one rounded end, formed by revolving a sketch composed of a straight vertical edge and an arc-shaped bottom, 360.0 degrees around the longest straight edge.",,model_1494,360.0|360.0|360.0
+02739_index_35/step0,1,"A thick rectangular block with rounded corners, formed by extruding a rectangle with filleted corners.",,model_4583,
+02739_index_35/step1,1,"A stepped cylindrical part with a flanged base connected via a chamfer, a two-step middle cylindrical section connected using fillets, and a domed cap at the top. The shape is formed by revolving a three-step profile with chamfered and filleted transitions and an arc at the top, all joined along a common long edge and revolved 360.0 degrees around it.",stepped_cylindrical_with_flange_dome,auto_23935,360.0
+02739_index_35/step10,1,A prism extruded from a rounded rectangle,rounded_rectangle,auto_54652,
+02739_index_35/step11,1,A symmetrical V-shaped solid with a rectangular base formed by extruding a sketch of a rectangle with an inwardly extended triangular cutout at the top center.,unknown,model_4583,
+02739_index_35/step12,1,A twisted columnar shape formed by extruding an S-shaped sketch featuring smooth curves and alternating straight sections.,unknown,model_4583,
+02739_index_35/step13,1,"A thick double-arched block with two smaller arched through holes, formed by extruding a sketch consisting of two large outer arched profiles with two smaller internal arched contours.",unknown,auto_1698,
+02739_index_35/step14,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02739_index_35/step15,4,A cylinder extruded from a circle,cylinder,auto_54652,
+02739_index_35/step16,3,A cylinder extruded from a circle,cylinder,auto_54652,
+02739_index_35/step17,1,A complex dual-pronged prism formed by extruding a sketch composed of two connected rectangles with a central chevron cutout.,unknown,model_4583,
+02739_index_35/step18,1,"A block with a continuous, smooth double curve formed by extruding a sketch featuring two overlapping arc-shaped profiles with straight edges.",unknown,model_4583,
+02739_index_35/step19,1,"A double-arched block with two internal arched vertical slots, formed by extruding a sketch composed of two semi-circular tops connected by straight lines and two internal arched profiles.",unknown,auto_1698,
+02739_index_35/step2,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02739_index_35/step20,1,A tapered elongated prism with a pointed end formed by extruding an asymmetrical triangular sketch.,unknown,model_4583,
+02739_index_35/step21,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02739_index_35/step22,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02739_index_35/step23,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02739_index_35/step3,1,"A flat cylindrical solid with a wide base and a smaller concentric raised tapered ring at one end, formed by revolving a rectangular profile with a small isosceles trapezoidal protrusion near the middle of one long edge, 360.0 degrees around the short edge adjacent to the protrusion.",flat_disc_with_central_tapered_ring,auto_23935,360.0
+02739_index_35/step4,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02739_index_35/step5,1,"A flat cylindrical solid with a wide base and a smaller concentric raised tapered ring at one end, formed by revolving a rectangular profile with a small isosceles trapezoidal protrusion near the middle of one long edge, 360.0 degrees around the short edge adjacent to the protrusion.",flat_disc_with_central_tapered_ring,auto_23935,360.0
+02739_index_35/step6,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02739_index_35/step7,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02739_index_35/step8,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02739_index_35/step9,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02746_index_36/step0,1,A open torus segment formed by revolving a circle 20.0 degrees,circle_ring,auto_23935,20.0
+02746_index_36/step1,1,A open torus segment formed by revolving a circle 80.0 degrees,circle_ring,auto_23935,80.0
+02746_index_36/step10,2,A open torus segment formed by revolving a circle 4.0 degrees,circle_ring,auto_23935,4.0|4.0
+02746_index_36/step11,4,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0|360.0|360.0|360.0
+02746_index_36/step12,1,A prism extruded from a rounded rectangle,rounded_rectangle,auto_54652,
+02746_index_36/step13,1,A K-shaped bracket with a rectangular base formed by extruding a sketch composed of a rectangle with a V-shaped cutout on one side.,,model_4583,
+02746_index_36/step14,1,A continuous curved serpentine-like solid formed by extruding an S-shaped sketch.,unknown,model_4583,
+02746_index_36/step15,1,"A block with two rounded rectangular arch-shaped cutouts, formed by extruding a sketch composed of a large outer profile with two inner rounded arch-shaped profiles.",unknown,auto_1698,
+02746_index_36/step16,1,A V-shaped beam with extended ends formed by extruding a sketch composed of two intersecting rectangles.,unknown,model_4583,
+02746_index_36/step17,1,"A twisted, elongated solid formed by extruding a continuous wave-shaped sketch.",unknown,model_4583,
+02746_index_36/step18,1,A solid model with two parallel rounded rectangular notches formed by extruding a sketch with an outer profile consisting of two connected semicircular arcs and two inner arc-shaped profiles.,unknown,auto_1698,
+02746_index_36/step19,1,A slender arrow-shaped solid formed by extruding a sketch with a triangular head and elongated tail.,unknown,model_4583,
+02746_index_36/step2,1,A open torus segment formed by revolving a circle 17.0 degrees,circle_ring,auto_23935,17.0
+02746_index_36/step3,2,"A stepped cylindrical plate with rounded outer edges and a shallow central protrusion, formed by revolving a sketch composed of a wide short rectangle and a narrow extension connected by a short slanted line, 360.0 degrees around the short edge of the rectangle adjoining the extension.",step_plate_center_bump,auto_23935,360.0|360.0
+02746_index_36/step4,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02746_index_36/step5,1,A prism extruded from a rounded square,rounded_square,auto_54652,
+02746_index_36/step6,1,A right trapezoidal prism extruded from a right trapezoid,right_trapezoid,auto_54652,
+02746_index_36/step7,1,A right trapezoidal prism extruded from a right trapezoid,right_trapezoid,auto_54652,
+02746_index_36/step8,1,A solid with two adjacent right-angle corners and a slanted side formed by extruding an irregular pentagonal sketch.,,model_4583,
+02746_index_36/step9,6,"A cylinder formed by revolving a rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0|360.0|360.0|360.0|360.0|360.0
+02747_index_6/step0,1,"A cylindrical solid with a flat top surface and a stepped circumferential feature near the base, formed by revolving a sketch composed of a wide rectangle with a trapezoidal protrusion along one long edge, a small rectangular protrusion at one end, and a small stepped rectangular cut-out on the same end, 360.0 degrees around the opposite long edge without protrusions.",,model_1494,360.0
+02747_index_6/step1,1,A prism extruded from a rounded square,rounded_square,auto_54652,
+02747_index_6/step10,1,"A cylindrical solid with a square through-hole centered within the circular face, formed by extruding a sketch composed of a circular outer profile and a square inner profile.",unknown,auto_1698,
+02747_index_6/step2,1,"""A multi-stepped cylindrical solid featuring a coaxial slender cylindrical protrusion at small end and a wide flange at opposite end, formed by revolving a stepped profile 360 degrees around its longest edge.""",unknown,model_index_1494,360.0
+02747_index_6/step3,1,A square-shaped block with an inward rounded square cutout formed by extruding a sketch composed of a square outer profile with an inward rounded square inner profile.,unknown,auto_1698,
+02747_index_6/step4,1,"A cylindrical solid with a conical end formed by revolving a sketch with a trapezoidal protrusion on one short edge, 360 degrees around the opposite long edge.",unknown,model_index_1494,360.0
+02747_index_6/step5,4,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02747_index_6/step6,3,A solid cylindrical shape with a hexagonal base formed by revolving a sketch profile of a rectangle with a chamfered edge 360 degrees around the long flat base edge.,unknown,model_index_1494,360.0|360.0|360.0
+02747_index_6/step7,2,"A cylindrical solid with chamfered edges formed by revolving a sketch composed of a rectangle with beveled corners at both ends, 360 degrees around its longest straight edge.",unknown,model_index_1494,360.0|360.0
+02747_index_6/step8,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02747_index_6/step9,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02756_index_5/step0,1,"A symmetric spherical connector with a central axial through-hole and two flat circular flanges, formed by revolving a profile composed of a large semicircular arc flanked by two rectangular segments, 360.0 degrees around an axis that is parallel to the longest straight edge and located on the side of that edge.",a1l12_spherical_connector,auto_23935,360.0
+02756_index_5/step1,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02756_index_5/step2,1,"A half three-tiered cylindrical solid with a two-stepped main cylindrical body and a top protrusion composed of a slender cylinder and a coaxial frustum near the center of the upper section, formed by revolving a sketch composed of a tall main rectangle with a small rectangular recess and a smaller rectangle topped with a trapezoidal protrusion extending upward, 180.0 degrees around the bottom longest edge.",stepped_cylinder_with_nested_top_protrusions,auto_23935,180.0
+02756_index_5/step3,1,A square prism extruded from a square,square,auto_54652,
+02768_index_4/step0,1,"A cylindrical solid with a wide flange at one end and a slightly tapered section leading to a smaller diameter, formed by revolving a sketch composed of a long horizontal rectangle with several outward steps along one edge, 360.0 degrees around the opposite longest edge.",,model_1494,360.0
+02768_index_4/step1,1,"A cylindrical solid with one end slightly domed and the opposite end chamfered at the edge, formed by revolving a sketch resembling a rectangle with one long edge replaced by a slanted arc and a chamfered corner on the opposite side, 360.0 degrees around the edge opposite the chamfered corner.",domed_and_chamfered_end_cylinder,auto_23935,360.0
+02768_index_4/step2,1,A rectangular block with a centered square cutout formed by extruding a rectangle sketch with a smaller centered square inside.,unknown,auto_1698,
+02768_index_4/step3,1,A hollow rectangular prism formed by extruding a sketch consisting of a large rectangle with a smaller concentric rectangular cutout.,unknown,auto_1698,
+02768_index_4/step4,1,A square plate with a hexagonal through-hole in the center formed by extruding a sketch with a square outer profile and a regular hexagonal inner profile.,unknown,auto_1698,
+02768_index_4/step5,2,"2 symmetric solids with curved sides formed by extruding sketches consisting of a large arc cut off by a straight line, arranged symmetrically across a vertical plane.",unknown,model_4583,
+02779_index_9/step0,1,"A cylindrical solid with tapered ends formed by revolving a profile composed of a tall vertical rectangle with tapered segments at the top and bottom, 360.0 degrees around the long straight edge.",,model_1494,360.0
+02779_index_9/step1,1,"A long hollow cylinder with small rectangular steps at both ends of the inner wall, formed by revolving a tall narrow rectangular profile with small rectangular protrusions at both ends, 360.0 degrees around an axis parallel to the long edge and positioned at the side of the protrusions.",long_hollow_cylinder_with_end_protrusions,auto_23935,360.0
+02779_index_9/step10,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02779_index_9/step11,1,"A stepped cylinder-frustum-alternated solid with a wide cylindrical base and alternating cylindrical and frustum segments transitioning to a narrower frustum top, formed by revolving a sketch composed of a vertical rectangle with an alternating slanted and horizontal line at one short edge, 360.0 degrees around the opposite short edge.",stepped_alternating_cylinder_frustum,auto_23935,360.0
+02779_index_9/step12,1,A symmetrical hourglass-shaped plate formed by extruding a sketch with two opposing trapezoidal ends connected by straight lines.,unknown,model_4583,
+02779_index_9/step13,1,"A solid composed of a cylinder and a cone, formed by revolving a right trapezoid 360.0 degrees around its bottom base",right_trapezoid_bot_aligned,auto_23935,360.0
+02779_index_9/step14,1,A prism extruded from a rounded rectangle,rounded_rectangle,auto_54652,
+02779_index_9/step15,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02779_index_9/step16,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02779_index_9/step17,1,"A short cylindrical solid with a central through-hole, formed by extruding a sketch composed of two concentric circles.",short_cylinder_with_center_hole,auto_index_1698,
+02779_index_9/step18,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02779_index_9/step19,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02779_index_9/step2,2,A short cylinder formed by revolving a rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0|360.0
+02779_index_9/step20,1,"A short cylindrical solid with a central through-hole, formed by extruding a sketch composed of two concentric circles.",short_cylinder_with_center_hole,auto_index_1698,
+02779_index_9/step21,2,"A cylindrical solid with a conical bottom tapering to a point and a flat top, formed by revolving a sketch composed of a vertical trapezoid with a long top edge and a slanted bottom edge tapering to a point, 360 degrees around the longest horizontal edge.",unknown,model_index_1494,360.0|360.0
+02779_index_9/step22,4,"""A cylindrical solid with a conical tip formed by revolving a sketch composed of a rectangle with one pointed end, 360 degrees around the longest straight edge opposite the pointed side.""",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02779_index_9/step23,4,"""A cylindrical solid featuring a conical tapered base and a flanged top, formed by revolving a sketch with a long horizontal rectangle and a triangular extension at one end, 360 degrees around the longest horizontal edge.""",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02779_index_9/step3,4,A cylinder extruded from a circle,cylinder,auto_54652,
+02779_index_9/step4,1,A rectangular block with a protruding base formed by extruding a sketch featuring a rectangle with rounded corners and a central bottom extension.,,model_4583,
+02779_index_9/step5,1,A prism extruded from a rounded rectangle,rounded_rectangle,auto_54652,
+02779_index_9/step6,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02779_index_9/step7,4,A cylinder extruded from a circle,cylinder,auto_54652,
+02779_index_9/step8,3,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02779_index_9/step9,3,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02781_index_57/step0,1,"A half cylindrical solid with tapered ends formed by revolving a profile composed of a tall vertical rectangle with tapered segments at the top and bottom, 180 degrees around the long straight edge.",unknown,model_index_1494,180.0
+02781_index_57/step1,1,"A long hollow cylinder with small rectangular steps at both ends of the inner wall, formed by revolving a tall narrow rectangular profile with small rectangular protrusions at both ends, 360.0 degrees around an axis parallel to the long edge and positioned at the side of the protrusions.",long_hollow_cylinder_with_end_protrusions,auto_23935,360.0
+02781_index_57/step10,3,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02781_index_57/step11,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02781_index_57/step12,1,"A stepped cylinder-frustum-alternated solid with a wide cylindrical base and alternating cylindrical and frustum segments transitioning to a narrower frustum top, formed by revolving a sketch composed of a vertical rectangle with an alternating slanted and horizontal line at one short edge, 360.0 degrees around the opposite short edge.",stepped_alternating_cylinder_frustum,auto_23935,360.0
+02781_index_57/step13,1,A symmetrical hourglass-shaped plate formed by extruding a sketch with two opposing trapezoidal ends connected by straight lines.,unknown,model_4583,
+02781_index_57/step14,1,"A solid composed of a cylinder and a cone, formed by revolving a right trapezoid 360.0 degrees around its bottom base",right_trapezoid_bot_aligned,auto_23935,360.0
+02781_index_57/step15,1,A prism extruded from a rounded rectangle,rounded_rectangle,auto_54652,
+02781_index_57/step16,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02781_index_57/step17,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02781_index_57/step18,1,"A short cylindrical solid with a central through-hole, formed by extruding a sketch composed of two concentric circles.",short_cylinder_with_center_hole,auto_index_1698,
+02781_index_57/step19,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02781_index_57/step2,2,A short cylinder formed by revolving a rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0|360.0
+02781_index_57/step20,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02781_index_57/step21,1,"A short cylindrical solid with a central through-hole, formed by extruding a sketch composed of two concentric circles.",short_cylinder_with_center_hole,auto_index_1698,
+02781_index_57/step22,2,"A cylindrical solid with a conical bottom tapering to a point and a flat top, formed by revolving a sketch composed of a vertical trapezoid with a long top edge and a slanted bottom edge tapering to a point, 360 degrees around the longest horizontal edge.",unknown,model_index_1494,360.0|360.0
+02781_index_57/step23,4,"""A cylindrical solid with a conical tip formed by revolving a sketch composed of a rectangle with one pointed end, 360 degrees around the longest straight edge opposite the pointed side.""",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02781_index_57/step24,4,"""A cylindrical solid featuring a conical tapered base and a flanged top, formed by revolving a sketch with a long horizontal rectangle and a triangular extension at one end, 360 degrees around the longest horizontal edge.""",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02781_index_57/step3,4,A cylinder extruded from a circle,cylinder,auto_54652,
+02781_index_57/step4,1,"A rectangular block with a protruding tab, formed by extruding a sketch featuring a rectangle with rounded corners and a centered extension at one edge.",unknown,model_4583,
+02781_index_57/step5,1,A prism extruded from a rounded rectangle,rounded_rectangle,auto_54652,
+02781_index_57/step6,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02781_index_57/step7,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02781_index_57/step8,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02781_index_57/step9,3,A cylinder extruded from a circle,cylinder,auto_54652,
+02788_index_44/step0,1,A octagonal prism extruded from a regular 8-gon,regular_8_gon,auto_54652,
+02788_index_44/step1,1,"A hollow cylinder with a thin wall and tapered ends on the inner wall, formed by revolving a thin profile composed of a long narrow rectangle with two right triangle protrusions at both ends of one long edge, 360.0 degrees around an axis parallel to the long edge of the rectangle and positioned on the side of the protrusions.",thin_walled_cylinder_with_inner_tapered_ends,auto_23935,360.0
+02788_index_44/step10,4,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02788_index_44/step11,4,"A long cylindrical rod formed by revolving a slender rectangle, 360 degrees around one of its long edges.",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02788_index_44/step12,4,A cylinder extruded from a circle,cylinder,auto_54652,
+02788_index_44/step13,4,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02788_index_44/step14,1,"A symmetric three-segment cylindrical shaft with a long central cylinder and two shorter wider cylindrical ends with slightly flared tips, connected by slanted transitions, formed by revolving a sketch composed of a tall central rectangle flanked by two shorter wider rectangles with tip protrusions, connected through angled lines, 360.0 degrees around the long vertical edge.",three_segment_shaft_with_frustum_transitions,auto_23935,360.0
+02788_index_44/step15,1,A washer-shaped solid formed by extruding a sketch composed of two concentric circles.,concentric_circles_washer_shaped_solid,auto_index_1698,
+02788_index_44/step16,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02788_index_44/step17,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02788_index_44/step18,3,A cylinder extruded from a circle,cylinder,auto_54652,
+02788_index_44/step19,3,A cylinder extruded from a circle,cylinder,auto_54652,
+02788_index_44/step2,1,"A short cylindrical solid with two symmetric narrow annular shoulders, formed by revolving a sketch composed of a tall vertical rectangle with two small outward steps positioned symmetrically along its sides, 360.0 degrees around the longest edge.",short_cylinder_with_two_symmetric_shoulders,auto_23935,360.0
+02788_index_44/step20,4,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02788_index_44/step3,1,A rounded cross-shaped 3D block with four symmetric bulges formed by extruding a sketch composed of a central circle with four equally spaced outward extensions.,unknown,model_4583,
+02788_index_44/step4,1,A block with symmetrically rounded extensions formed by extruding a square with four outward-facing semi-circular arcs at each edge.,unknown,model_4583,
+02788_index_44/step5,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02788_index_44/step6,1,A square prism extruded from a square,square,auto_54652,
+02788_index_44/step7,1,"A circular ring with a central rounded square through hole, formed by extruding a circular profile with an internal rounded square contour.",unknown,auto_1698,
+02788_index_44/step8,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02788_index_44/step9,1,A square prism extruded from a square,square,auto_54652,
+02789_index_49/step0,1,"""A cylindrical solid with a chamfered top and a filleted base, formed by revolving a sketch composed of a long vertical rectangle joined with a wider short rectangle at the bottom and a narrow trapezoid at the top, 360.0 degrees around the long straight edge.""",,model_1494,360.0
+02789_index_49/step1,1,"A long hollow cylinder with small rectangular steps at both ends of the inner wall, formed by revolving a tall narrow rectangular profile with small rectangular protrusions at both ends, 360.0 degrees around an axis parallel to the long edge and positioned at the side of the protrusions.",long_hollow_cylinder_with_end_protrusions,auto_23935,360.0
+02789_index_49/step10,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02789_index_49/step11,3,A cylinder extruded from a circle,cylinder,auto_54652,
+02789_index_49/step12,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02789_index_49/step13,3,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02789_index_49/step14,1,"A stepped cylinder-frustum-alternated solid with a wide cylindrical base and alternating cylindrical and frustum segments transitioning to a narrower frustum top, formed by revolving a sketch composed of a vertical rectangle with an alternating slanted and horizontal line at one short edge, 360.0 degrees around the opposite short edge.",stepped_alternating_cylinder_frustum,auto_23935,360.0
+02789_index_49/step15,1,A thin hourglass-shaped block formed by extruding a sketch with straight and curved edges.,unknown,model_4583,
+02789_index_49/step16,1,"A solid composed of a cylinder and a cone, formed by revolving a right trapezoid 360.0 degrees around its bottom base",right_trapezoid_bot_aligned,auto_23935,360.0
+02789_index_49/step17,1,A prism extruded from a rounded rectangle,rounded_rectangle,auto_54652,
+02789_index_49/step18,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02789_index_49/step19,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02789_index_49/step2,2,A short cylinder formed by revolving a rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0|360.0
+02789_index_49/step20,1,"A short cylindrical solid with a central through-hole, formed by extruding a sketch composed of two concentric circles.",short_cylinder_with_center_hole,auto_index_1698,
+02789_index_49/step21,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02789_index_49/step22,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02789_index_49/step23,1,"A short cylindrical solid with a central through-hole, formed by extruding a sketch composed of two concentric circles.",short_cylinder_with_center_hole,auto_index_1698,
+02789_index_49/step24,2,"A cylindrical solid with a conical base formed by revolving a profile consisting of a vertical line connected to a horizontal line and a slanted line, 360 degrees around the longest horizontal edge.",unknown,model_index_1494,360.0|360.0
+02789_index_49/step25,4,"""A cylindrical pin with a flared end and a pointed tip formed by revolving a sketch composed of a tall rectangle with a triangular bottom and a flared top, 360 degrees around the longest vertical edge.""",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02789_index_49/step26,4,"A cylindrical solid with a protruding disc at one end and a conical taper at the other, formed by revolving a sketch composed of a rectangle with a vertical extension on one side and a slanted edge on the opposite side, 360 degrees around the longest horizontal edge.",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02789_index_49/step3,4,A cylinder extruded from a circle,cylinder,auto_54652,
+02789_index_49/step4,1,"A thin, asymmetrical block with various recessed and raised features along its edges, formed by extruding a polyline sketch with multiple rounded and angled corners.",,model_4583,
+02789_index_49/step5,1,A narrow elongated solid with triangular ends formed by extruding a long vertical sketch with angled tips.,unknown,model_4583,
+02789_index_49/step6,1,An isosceles trapezoidal prism extruded from an isosceles trapezoid,isosceles_trapezoid,auto_54652,
+02789_index_49/step7,1,"A thin, elongated rectangular block with one rounded end, formed by extruding a long rectangle with one filleted corner.",unknown,model_4583,
+02789_index_49/step8,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02789_index_49/step9,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02808_index_64/step0,1,"A compound revolved solid consisting of a rounded rectangular drum-shaped body with a concentric filleted circular ridge along its midsection. A slender, axially aligned rod extends from the center, featuring multiple stepped segments and ring notches. The shape is formed by revolving a complex profile 360.0 degrees around the bottom edge.",rounded_rectangular_drum-shaped_body_slender_rod_bottom,auto_23935,360.0
+02808_index_64/step1,1,"A cylindrical rod with stepped features at both ends and a slightly reduced diameter near the center, formed by revolving a sketch composed of a long horizontal rectangle with multiple inward steps along one long edge and a small rectangle at one end, 360.0 degrees around the opposite long edge.",,model_1494,360.0
+02808_index_64/step10,2,A cylinder extruded from a circle,cylinder,auto_54652,
+02808_index_64/step11,2,A cylinder extruded from a circle,cylinder,auto_54652,
+02808_index_64/step12,2,A cylinder extruded from a circle,cylinder,auto_54652,
+02808_index_64/step2,16,"A nut-cap-like solid with a cylindrical base smoothly connected to a relatively small-radius dome head via a rounded transition, formed by revolving a profile composed of a rectangle and a large-radius arc merged through a smooth arc transition along a common edge, 360.0 degrees around this edge.",nut_cap_smooth_transition,auto_23935,360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0
+02808_index_64/step3,15,"A nut-cap-like solid with a cylindrical base smoothly connected to a relatively small-radius dome head via a rounded transition, formed by revolving a profile composed of a rectangle and a large-radius arc merged through a smooth arc transition along a common edge, 360.0 degrees around this edge.",nut_cap_smooth_transition,auto_23935,360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0
+02808_index_64/step4,4,A cylinder extruded from a circle,cylinder,auto_54652,
+02808_index_64/step5,1,A rectangular bar with rounded ends and two circular through-holes formed by extruding a sketch composed of a rectangle with semicircular ends and two smaller circular inner profiles.,,auto_1698,
+02808_index_64/step6,2,"A cylindrical stepped shaft formed by revolving a rectangular sketch with a smaller rectangular step on one end and a longer rectangular step on the opposite end, 360.0 degrees around the longest edge.",,model_1494,360.0|360.0
+02808_index_64/step7,2,A cylinder extruded from a circle,cylinder,auto_54652,
+02808_index_64/step8,2,A cylinder extruded from a circle,cylinder,auto_54652,
+02808_index_64/step9,2,A cylinder extruded from a circle,cylinder,auto_54652,
+02811_index_87/step0,1,"A compound revolved solid consisting of a rounded rectangular drum-shaped body with a concentric filleted circular ridge along its midsection. A slender, axially aligned rod extends from the center, featuring multiple stepped segments and ring notches. The shape is formed by revolving a complex profile 360.0 degrees around the bottom edge.",rounded_rectangular_drum-shaped_body_slender_rod_bottom,auto_23935,360.0
+02811_index_87/step1,1,"A cylindrical rod with stepped features at both ends and a slightly reduced diameter near the center, formed by revolving a sketch composed of a long horizontal rectangle with multiple inward steps along one long edge and a small rectangle at one end, 360.0 degrees around the opposite long edge.",,model_1494,360.0
+02811_index_87/step10,2,A cylinder extruded from a circle,cylinder,auto_54652,
+02811_index_87/step11,2,A cylinder extruded from a circle,cylinder,auto_54652,
+02811_index_87/step2,16,"A nut-cap-like solid with a cylindrical base smoothly connected to a relatively small-radius dome head via a rounded transition, formed by revolving a profile composed of a rectangle and a large-radius arc merged through a smooth arc transition along a common edge, 360.0 degrees around this edge.",nut_cap_smooth_transition,auto_23935,360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0
+02811_index_87/step3,15,"A nut-cap-like solid with a cylindrical base smoothly connected to a relatively small-radius dome head via a rounded transition, formed by revolving a profile composed of a rectangle and a large-radius arc merged through a smooth arc transition along a common edge, 360.0 degrees around this edge.",nut_cap_smooth_transition,auto_23935,360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0
+02811_index_87/step4,4,A cylinder extruded from a circle,cylinder,auto_54652,
+02811_index_87/step5,1,A rectangular bar with rounded ends and two circular through-holes formed by extruding a sketch composed of a rectangle with semicircular ends and two smaller circular inner profiles.,,auto_1698,
+02811_index_87/step6,2,"A cylindrical stepped shaft formed by revolving a rectangular sketch with a smaller rectangular step on one end and a longer rectangular step on the opposite end, 360.0 degrees around the longest edge.",,model_1494,360.0|360.0
+02811_index_87/step7,2,A cylinder extruded from a circle,cylinder,auto_54652,
+02811_index_87/step8,2,A cylinder extruded from a circle,cylinder,auto_54652,
+02811_index_87/step9,2,A cylinder extruded from a circle,cylinder,auto_54652,
+02844_index_8/step0,1,"A rounded rectangle plate with four symmetrically placed capsule-shaped through holes at the corners, formed by extruding a rounded rectangular profile with four internal capsule-shaped contours located near each corner.",,auto_1698,
+02844_index_8/step1,1,"A cylindrical solid with a rounded base and a stepped top surface, formed by revolving a rectangular sketch with a large semicircular arc at one end and a small rectangular step at the opposite end, 360 degrees around an axis aligned with the top straight edge.",unknown,line_arc_mixed,360.0
+02844_index_8/step2,1,"A circular ring with four evenly spaced rectangular notches on the inner edge, formed by extruding a sketch composed of a large outer circle with an inner circle featuring four rectangular cutouts.",unknown,auto_1698,
+02844_index_8/step3,1,"A wedge-shaped solid with a rounded end and a circular through-hole near the curved edge, formed by extruding a sketch with a triangular profile having a rounded corner and a circular inner profile.",unknown,auto_1698,
+02844_index_8/step4,1,A rectangular block with two stepped recesses formed by extruding a sketch consisting of two parallel lines connected by angled lines on each end.,unknown,model_4583,
+02844_index_8/step5,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02844_index_8/step6,1,"A flat cylindrical solid with rounded edges and a wedge-shaped side groove, formed by revolving a slender rectangle with a rounded top corner and an inward-slanted chamfered notch along the long edge, 360.0 degrees around the opposite short edge without the fillet.",flat_cylinder_side_wedge_notch,auto_23935,360.0
+02844_index_8/step7,1,"""A cylindrical body with a wide base tapering into a conical shape featuring a toroidal bulge and a small protrusion at the apex, formed by revolving a sketch with a slanted top and a curved bottom edge, 360 degrees around the longest slanted edge.""",unknown,line_arc_mixed,360.0
+02849_index_13/step0,1,"A thin, slightly curved rectangular plate with rounded corners and four circular holes near each corner, formed by extruding a sketch composed of a rectangular outer profile with arc-shaped edges and four symmetric circular inner profiles at the corners.",,auto_1698,
+02849_index_13/step1,1,"A bell-shaped solid with a flared base and a central cylindrical protrusion, formed by revolving a profile made of a large arc transitioning into a narrow rectangle with a small arc cutout at the top, 360 degrees around the longest edge.",unknown,line_arc_mixed,360.0
+02849_index_13/step10,1,An isosceles trapezoidal prism extruded from an isosceles trapezoid,isosceles_trapezoid,auto_54652,
+02849_index_13/step11,1,"A block featuring a round end with a tapered, multi-angled body formed by extruding a sketch consisting of a circular top attached to an angular base.",unknown,model_4583,
+02849_index_13/step2,1,A cylindrical ring formed by revolving a rectangle 360.0 degrees around an axis parallel to its short edge.,ring_from_rectangle_short,auto_23935,360.0
+02849_index_13/step3,1,A ring formed by revolving a square 360.0 degrees around an axis parallel to its edge.,ring_from_square,auto_23935,360.0
+02849_index_13/step4,1,A symmetrical cross-shaped bar formed by extruding a cross sketch with equal-length arms.,unknown,model_4583,
+02849_index_13/step5,1,A block with a slanted top and rounded end formed by extruding a sketch featuring an angled straight line transitioning smoothly into a curved profile.,,model_4583,
+02849_index_13/step6,1,"A thin, asymmetrical block with one large rounded side and a small protrusion on the opposite edge, formed by extruding a closed sketch with an arc-shaped side and a small notch feature.",unknown,model_4583,
+02849_index_13/step7,1,"A dome-shaped solid with a flat cylindrical base formed by revolving a profile composed of a large convex arc smoothly transitioning to a short vertical segment and connected to a horizontal line, 360 degrees around the coincident long flat base edge.",unknown,model_index_1494,360.0
+02849_index_13/step8,1,"A thin, L-shaped block with a concave arc on one side formed by extruding a right-angled polyline sketch with a curved inner edge.",unknown,model_4583,
+02849_index_13/step9,1,"A wheel-like solid featuring a bulged cylindrical body, with both ends containing concentric ring grooves and asymmetrical protruding stepped features. The shape is formed by revolving a stamp-like profile with asymmetrically raised ends 360.0 degrees around the bottom edge.",wheel_like_solid_with_end_protrude,auto_23935,360.0
+02858_index_2/step0,1,"A flat cylindrical solid with a stepped cylindrical protrusion on one side, formed by revolving a sketch resembling a rectangle with one corner including a step and a curve, 360.0 degrees around the longest edge opposite the step and curve.",,line_arc_mixed,360.0
+02858_index_2/step1,1,A cylindrical solid with rounded ends formed by revolving a sketch composed of a rectangle with one corner rounded into an arc 360.0 degrees around its longest edge.,,line_arc_mixed,360.0
+02858_index_2/step10,1,A square plate with a central hexagonal cutout formed by extruding a sketch composed of a square outer profile and a regular hexagonal inner profile.,unknown,auto_1698,
+02858_index_2/step2,1,A solid with a rounded base and tapered top edge formed by extruding a trapezoidal sketch with one filleted corner.,unknown,model_4583,
+02858_index_2/step3,1,A wedge-shaped block with a rounded edge formed by extruding a right triangle sketch with one filleted corner.,unknown,model_4583,
+02858_index_2/step4,1,A rectangular solid with an inclined edge formed by extruding a sketch composed of a rectangle with one slanted side.,unknown,model_4583,
+02858_index_2/step5,1,An arc-shaped ring segment formed by revolving a rectangle 35.0 degrees around an axis parallel to its short edge.,arc_segment_from_rectangle_short,auto_23935,35.0
+02858_index_2/step6,1,"A cylindrical solid with a smoothly rounded top edge, formed by revolving a profile composed of a wide rectangle with a rounded corner, 360 degrees around the long straight edge.",unknown,line_arc_mixed,360.0
+02858_index_2/step7,4,A short cylinder formed by revolving a rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0|360.0|360.0|360.0
+02858_index_2/step8,1,"A flat cylindrical solid with concentric raised rings at the edge and the middle section of one end, formed by revolving a slender F-shaped profile, 360.0 degrees around the short edge at the tail of the F.",double_concentric_raised_ring_disc,auto_23935,360.0
+02858_index_2/step9,1,"A wheel-like solid featuring a bulged cylindrical body, with both ends containing concentric ring grooves and asymmetrical protruding stepped features. The shape is formed by revolving a stamp-like profile with asymmetrically raised ends 360.0 degrees around the bottom edge.",wheel_like_solid_with_end_protrude,auto_23935,360.0
+02892_index_1/step0,1,"A float-level switch composed of a cylindrical driving unit with stepped body and large flange base, connected via a cable to a capsule-shaped float. The model is formed by revolving a sketch made of several parallel lines connected to a half-rectangle with semicircular ends, 360 degrees around its longest straight edge.",float_level_switch,auto_23935,360.0
+02892_index_1/step1,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02892_index_1/step2,2,"2 identical semi-circular plates formed by extruding a semi-circle with a flat base, arranged in a mirrored configuration.",,model_4583,
+02892_index_1/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02892_index_1/step4,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02892_index_1/step5,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02892_index_1/step6,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02892_index_1/step7,1,A prism extruded from a capsule-like profile,perpendicular_capsule,auto_54652,
+02892_index_1/step8,1,A rectangular prism formed by extruding a shape with two pairs of perpendicular parallel lines.,,model_4583,
+02894_index_13/step0,1,"A stepped cylindrical part with one slightly tapered end, composed of multiple coaxial circular segments with varying diameters and sharp transitions between steps. The geometry is formed by revolving a sketch featuring a wavy stepped side composed of connected parallel line segments and a straight opposite edge, 360.0 degrees around the straight edge.",stepped_cylindrical_part_with_tapered_end,auto_23935,360.0
+02894_index_13/step1,1,A prism extruded from a rounded rectangle,rounded_rectangle,auto_54652,
+02894_index_13/step10,1,"A thin elongated block with one rounded corner, formed by extruding a closed sketch composed of a triangle with one filleted corner.",unknown,model_4583,
+02894_index_13/step11,1,"A thin elongated block with one rounded corner, formed by extruding a closed sketch composed of a triangle with one filleted corner.",unknown,model_4583,
+02894_index_13/step12,2,"A curved L-shaped solid with a bent wall and a filleted inner transition, formed by revolving a pistol-shaped sketch composed of two rectangles connected at a right angle with a smooth arc transition, 37.5 degrees around an axis that is parallel to the long edge of the sketch and positioned on the side of the handle.",curved_L_shape_with_handle_base,auto_23935,37.5|37.5
+02894_index_13/step13,1,"A solid, diamond-shaped block with one rounded corner formed by extruding a closed sketch composed of straight line segments and a single arc.",unknown,model_4583,
+02894_index_13/step14,1,A curved thin elongated block formed by extruding a sketch featuring a sweeping arc with tapered ends.,unknown,model_4583,
+02894_index_13/step2,1,A U-shaped channel with flared edges formed by extruding a straight-line sketch with rounded corners at both ends.,unknown,model_4583,
+02894_index_13/step3,2,"""A conical stepped cylindrical component with a central through-hole, featuring a base flange and a tapered shaft, formed by revolving a sketch composed of straight edges and an angled line, 360 degrees around an axis parallel to the longest edge.""",unknown,line_arc_mixed,360.0|360.0
+02894_index_13/step4,1,"""A round cylindrical container with a stepped lip at each end, formed by revolving a stepped profile constructed from a series of aligned rectangles along the longest edge, 360 degrees around this edge.""",unknown,line_arc_mixed,360.0
+02894_index_13/step5,1,"A three-quarter round cylindrical container with a stepped lip at each end, formed by revolving a stepped profile constructed from a series of aligned rectangles along the longest edge, 270 degrees around this edge.",unknown,line_arc_mixed,270.0
+02894_index_13/step6,2,A prism extruded from a capsule-like profile,perpendicular_capsule,auto_54652,
+02894_index_13/step7,1,A prism extruded from a rounded square,rounded_square,auto_54652,
+02894_index_13/step8,1,"A short, thick cylinder with a domed top, formed by revolving a sketch in which one long edge of a rectangle is replaced by an asymmetric arc 360.0 degrees around an axis that coincides with the longer edge connected to the arc.",domed_cylinder,auto_23935,360.0
+02894_index_13/step9,2,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02896_index_11/step0,1,A rectangular block with rounded corners and symmetric notches on each side formed by extruding a sketch composed of a rectangle with rounded corners and equally spaced rectangular cutouts.,,model_4583,
+02896_index_11/step1,1,"A triangular prism with a rounded edge, formed by extruding a right triangle with one curved corner.",unknown,model_4583,
+02896_index_11/step10,1,A block with concave arcs on all four corners and rectangular cutouts on each side formed by extruding a rounded square with symmetrical arc cutouts and rectangular indents.,unknown,model_4583,
+02896_index_11/step11,1,"A solid composed of a right triangular prism with one side featuring a concave arc near the vertex, formed by extruding a sketch consisting of a triangle with one corner removed by a circular arc.",unknown,model_4583,
+02896_index_11/step12,1,"A flat elongated strip with triangular ends, formed by extruding a zigzag line pattern with angular ends.",unknown,model_4583,
+02896_index_11/step13,1,A square block with cylindrical extensions at each corner formed by extruding a square sketch with quarter-circle arcs at each corner.,unknown,model_4583,
+02896_index_11/step14,1,A decorative block with concave edges formed by extruding a rectangle with scalloped corners.,unknown,model_4583,
+02896_index_11/step15,2,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02896_index_11/step16,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02896_index_11/step17,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02896_index_11/step18,1,A cylindrical solid formed by revolving a rectangular sketch with one rounded corner 360 degrees around the longest edge.,unknown,line_arc_mixed,360.0
+02896_index_11/step19,1,A solid block with a curved cut and a wavy profile formed by extruding a sketch with a large arc and a smaller concave feature.,unknown,model_4583,
+02896_index_11/step2,1,A zigzagged elongated prism formed by extruding a zigzagged line sketch.,unknown,model_4583,
+02896_index_11/step20,2,"A cylindrical solid with a recessed section at one end, formed by revolving a rectangular profile with a smaller rectangle protruding from one side, 360 degrees around the longest edge.",unknown,model_index_1494,360.0|360.0
+02896_index_11/step21,1,"A cylindrical solid with a base flange formed by revolving a sketch composed of a rectangle with a triangular extension at one corner, 360 degrees around its longest vertical edge.",unknown,model_index_1494,360.0
+02896_index_11/step22,1,"A stepped cylindrical shaft with three stacked cylindrical segments of decreasing diameter from base to top, where the second and third segments are connected via slanted transitions, formed by revolving a sketch composed of three vertically aligned rectangles with stepped and angled transitions, 360.0 degrees around the longest vertical edge.",three_stepped_shaft,auto_23935,360.0
+02896_index_11/step23,1,"A cylindrical solid with a concave base edge, formed by revolving a sketch composed of a tall rectangle with a slanted bottom edge and a small triangular base extension, 360 degrees around the longest straight edge.",unknown,model_index_1494,360.0
+02896_index_11/step24,1,"A stepped cylindrical shaft with three stacked cylindrical segments of decreasing diameter from base to top, where the second and third segments are connected via slanted transitions, formed by revolving a sketch composed of three vertically aligned rectangles with stepped and angled transitions, 360.0 degrees around the longest vertical edge.",three_stepped_shaft,auto_23935,360.0
+02896_index_11/step25,1,"A multi-stepped cylindrical shaft with a long central thick cylinder and two small-diameter cylindrical ends, one of which is connected by short stepped transitions, formed by revolving a sketch composed of a tall central rectangle connected to a small rectangle at one end and a two-stepped rectangle at the other end, 360.0 degrees around the longest edge.",multi_step_central_thick_shaft,auto_23935,360.0
+02896_index_11/step26,1,A short cylinder formed by revolving a rectangle 360.0 degrees around one of its short edges.,cylinder_from_rectangle_short_edge,auto_23935,360.0
+02896_index_11/step27,1,A cylindrical ring formed by revolving a rectangle 360.0 degrees around an axis parallel to its short edge.,ring_from_rectangle_short,auto_23935,360.0
+02896_index_11/step3,1,A block with rounded bulges at each corner formed by extruding a square sketch with quarter-circle extensions on all corners.,unknown,model_4583,
+02896_index_11/step4,1,A decorative solid with scalloped edges formed by extruding a rectangular sketch with symmetric curved indentations on each side.,unknown,model_4583,
+02896_index_11/step5,2,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02896_index_11/step6,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02896_index_11/step7,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+02896_index_11/step8,1,"A cylindrical block with a stepped base formed by revolving a sketch composed of a tall rectangle with a smaller, offset rectangle at the bottom, 360 degrees around its longest straight edge.",unknown,line_arc_mixed,360.0
+02896_index_11/step9,1,A complex extruded profile featuring four circular holes formed by extruding a sketch composed of a square with rounded corners and additional detailed contouring.,unknown,auto_1698,
+02900_index_16/step0,1,A rectangular solid with rounded notches at each corner formed by extruding a square sketch with filleted corners.,,model_4583,
+02900_index_16/step1,1,"A stepped cylindrical solid with a prominent flange at one end and a smooth cylindrical body formed by revolving a profile consisting of a rectangle with an offset protrusion at the top, 360 degrees around the longest edge of the profile.",unknown,model_index_1494,360.0
+02900_index_16/step10,2,"2 identical curved trapezoidal blocks formed by extruding a sketch with curved and straight edges, arranged in vertical symmetry.",unknown,model_4583,
+02900_index_16/step11,2,"2 identical arc-shaped plates with straight edges, formed by extruding a sketch composed of two symmetrical arcs connected by straight lines, arranged in a mirrored configuration.",unknown,model_4583,
+02900_index_16/step2,1,A rectangular block with chamfered corners formed by extruding a rectangle with four beveled corners.,,model_4583,
+02900_index_16/step3,1,A rectangular block with beveled edges formed by extruding a sketch composed of a rectangle with chamfered corners.,,model_4583,
+02900_index_16/step4,2,"""A half-cylinder with chamfered ends formed by revolving a profile composed of a rectangle with chamfered corners, 180.0 degrees around its longest edge.""",unknown,model_index_1494,180.0|180.0
+02900_index_16/step5,1,"""A simple cylindrical solid with a uniform diameter formed by revolving a sketch composed of a tall vertical rectangle, 360 degrees around the long vertical edge.""",unknown,model_index_1494,360.0
+02900_index_16/step6,1,"A long chamfered cylindrical solid with symmetric narrow grooves near both ends, formed by revolving a sketch composed of a tall vertical rectangle with small rectangular recesses at both short ends along one long edge, 360.0 degrees around the opposite long edge.",long_cylinder_with_two_end_grooves,auto_23935,360.0
+02900_index_16/step7,1,"A double-stepped cylindrical solid with a wide cylinder, a narrower cylinder beneath it, and a tiny tapered ring at the bottom edge of the wide cylinder, formed by revolving a sketch composed of a tall vertical rectangle with a small step featuring a short slanted expansion at its base on one short edge, 360.0 degrees around the opposite short edge.",double_step_with_taper_ring_base,auto_23935,360.0
+02900_index_16/step8,1,"A curved solid with two inward-facing symmetric protrusions, formed by extruding a symmetrical arc-shaped sketch with twin internal arcs.",unknown,model_4583,
+02900_index_16/step9,1,"A thick, curved ring with two symmetrical inward depressions, formed by extruding a circular sketch with two symmetric inner arcs.",unknown,model_4583,
+02916_index_75/step0,1,"A block with a slanted top edge and a small tab on one side, formed by extruding a polygonal sketch with a chamfered top and a rectangular protrusion at the bottom.",,model_4583,
+02916_index_75/step1,1,A rounded octagonal prism formed by extruding a sketch composed of a central octagon with slightly rounded corners.,,model_4583,
+02916_index_75/step10,4,"A cylindrical part with a conical end and a circular flange on the opposite side, formed by revolving a trapezoidal sketch having a straight bottom edge and a linear sloping top, 360 degrees around the longest top edge.",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02916_index_75/step11,8,"A cylindrical solid with a rounded edge on one end, formed by revolving a profile composed of a tall vertical rectangle with a rounded top corner 360.0 degrees around the long straight edge.",,line_arc_mixed,360.0|360.0|360.0|360.0|360.0|360.0|360.0|360.0
+02916_index_75/step12,8,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02916_index_75/step13,1,A long rectangular block with one rounded end formed by extruding a rectangle with a single filleted corner.,unknown,model_4583,
+02916_index_75/step14,2,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02916_index_75/step15,1,A short cylinder formed by revolving a square 360.0 degrees around one of its edges.,cylinder_from_square,auto_23935,360.0
+02916_index_75/step16,1,"A symmetric stepped cylindrical solid with a wide central section and two symmetric coaxial two-stepped ends connected by smaller sections, formed by revolving a sketch composed of a tall vertical rectangle with two outward steps at both ends along one long edge, 360.0 degrees around the longest edge.",symmetric_step_symmetric_shaft,auto_23935,360.0
+02916_index_75/step17,2,"A thick square plate with a central regular octagonal hole, formed by extruding a sketch composed of a square with an inner regular octagon.",unknown,auto_1698,
+02916_index_75/step18,1,A block with four rounded protrusions formed by extruding a sketch of four outward arcs connected by straight lines.,unknown,model_4583,
+02916_index_75/step19,1,A block with four rounded lobes formed by extruding a symmetrical sketch with circular arcs at each corner.,unknown,model_4583,
+02916_index_75/step2,1,A rounded octagonal 3D block formed by extruding an octagonal sketch with slightly curved edges.,unknown,model_4583,
+02916_index_75/step20,1,"A symmetric three-segment cylindrical shaft with a long central cylinder and two shorter wider cylindrical ends with slightly flared tips, connected by slanted transitions, formed by revolving a sketch composed of a tall central rectangle flanked by two shorter wider rectangles with tip protrusions, connected through angled lines, 360.0 degrees around the long vertical edge.",three_segment_shaft_with_frustum_transitions,auto_23935,360.0
+02916_index_75/step21,4,A cylinder extruded from a circle,cylinder,auto_54652,
+02916_index_75/step22,8,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02916_index_75/step23,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02916_index_75/step24,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+02916_index_75/step3,2,"A round-top-edge truncated cone with a coaxial cylindrical blind hole on the top end, formed by revolving a sketch created by adding a rectangular indentation along the right leg of a right trapezoid with a rounded corner, 360.0 degrees around the left leg of the trapezoid.",truncated_cone_with_top_blind_hole,auto_23935,360.0|360.0
+02916_index_75/step4,1,"A cylindrical solid with a recessed midsection, formed by extruding a sketch composed of a semicircle joined by parallel straight lines.",unknown,model_4583,
+02916_index_75/step5,1,"A cylindrical solid with a recessed midsection, formed by extruding a sketch composed of a semicircle joined by parallel straight lines.",unknown,model_4583,
+02916_index_75/step6,1,A trapezoidal prism formed by extruding a sketch resembling a trapezoid with longer top and bottom edges.,unknown,model_4583,
+02916_index_75/step7,2,"A cylindrical solid with a conical tip at one end and a slightly flared base, formed by revolving a sketch composed of a large rectangle with a wide flat base and a narrow triangular top, 360 degrees around the longest edge.",unknown,model_index_1494,360.0|360.0
+02916_index_75/step8,2,"A cylindrical solid with a conical tip at one end and a slightly flared base, formed by revolving a sketch composed of a large rectangle with a wide flat base and a narrow triangular top, 360 degrees around the longest edge.",unknown,model_index_1494,360.0|360.0
+02916_index_75/step9,4,"A conical-capped cylindrical solid with a flat top formed by revolving a trapezoidal sketch with a slanted long edge on one side, 360 degrees around the opposite long edge.",unknown,model_index_1494,360.0|360.0|360.0|360.0
+02929_index_56/step0,1,A curved quadrilateral prism formed by extruding a skewed quadrilateral composed of two slightly bent arcs connected by straight lines.,,model_4583,
+02929_index_56/step1,1,A square prism extruded from a square,square,auto_54652,
+02929_index_56/step10,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+02929_index_56/step11,1,"A thin, rounded square plate formed by extruding a square with filleted corners.",unknown,model_4583,
+02929_index_56/step12,1,A square frame with a regular dodecagonal cutout formed by extruding a sketch consisting of a square with a concentric regular 12-sided polygon.,unknown,auto_1698,
+02929_index_56/step13,1,A block-shaped object with a protruding tab at the bottom formed by extruding a sketch composed of a rectangle with a rectangular notch at its base.,unknown,model_4583,
+02929_index_56/step14,1,A rectangular solid with stepped features along the top and bottom edges formed by extruding an elongated sketch with symmetrical notches on both ends.,unknown,model_4583,
+02929_index_56/step15,2,A square prism extruded from a square,square,auto_54652,
+02929_index_56/step16,1,A cylinder extruded from a circle,cylinder,auto_54652,
+02929_index_56/step17,1,A symmetrical cross-shaped prism formed by extruding a cross sketch with equal-length arms.,unknown,model_4583,
+02929_index_56/step18,1,A curved quadrilateral prism formed by extruding a rectangular sketch with slightly concave sides.,unknown,model_4583,
+02929_index_56/step19,1,A thin rectangular plate with rounded corners formed by extruding a filleted rectangle sketch.,unknown,model_4583,
+02929_index_56/step2,1,A rectangular block with symmetrical notched sides formed by extruding a sketch composed of a rectangle with two symmetrical stepped cutouts on opposing sides.,unknown,model_4583,
+02929_index_56/step20,1,A square prism extruded from a square,square,auto_54652,
+02929_index_56/step21,1,A square prism extruded from a square,square,auto_54652,
+02929_index_56/step22,1,"A solid extruded from a sketch combining a central rectangular body with two large semicircular bulges on the top and bottom edges, and slightly curved side edges.",unknown,model_4583,
+02929_index_56/step23,1,A hollow rectangular frame with inward-facing flanges on the long sides formed by extruding a rectangular sketch with extended flanges.,unknown,model_4583,
+02929_index_56/step24,1,"A stepped cylindrical solid with two concentric flanges on one end, connected via a small cylindrical segment, formed by revolving a profile composed of multiple stacked rectangles with an upper recess and a chamfered corner, 360.0 degrees around the long flat base edge.",double_flanged_cylinder,auto_23935,360.0
+02929_index_56/step25,1,A thin cylindrical shell formed by revolving a rectangle with one rounded end 360 degrees around its shortest edge.,unknown,model_index_1494,360.0
+02929_index_56/step26,1,"A block with a T-shaped profile and rounded top, formed by extruding a T-shaped sketch with rounded ends.",unknown,model_4583,
+02929_index_56/step27,1,A rectangular frame-shaped solid formed by extruding a rectangular sketch with interior notched details.,unknown,model_4583,
+02929_index_56/step28,1,"A short cylindrical solid with a small flare at one end, formed by revolving a short vertical rectangle with a tiny sharp protrusion at one short edge, 360.0 degrees around the opposite short edge.",short_cylinder_with_end_flare,auto_23935,360.0
+02929_index_56/step29,1,"A thin rectangular beam with a recessed curve along one side, formed by extruding a polyline sketch featuring a curved indent on one edge.",unknown,model_4583,
+02929_index_56/step3,1,"A quarter cylindrical pin-like solid with a thickened base flange, formed by revolving a sketch composed of a long vertical rectangle joined with a wider short rectangle at the bottom with a rounded corner transition, 90.0 degrees around the long straight edge of the slender body.",pin_with_thick_base_flange,auto_23935,90.0
+02929_index_56/step30,2,A prism extruded from a capsule-like profile,perpendicular_capsule,auto_54652,
+02929_index_56/step31,2,A cylinder extruded from a circle,cylinder,auto_54652,
+02929_index_56/step32,2,"2 extruded cross-shaped blocks formed by extruding a sketch with four equal-length arms, arranged in mirrored symmetry.",unknown,model_4583,
+02929_index_56/step33,1,"A hat-shaped solid with a cylindrical main body capped by a chamfered frustum and supported by a wide flat circular base with a sharply narrowing edge, formed by revolving a sketch composed of a long horizontal base, two slanted tapering segments with stepped transitions, and a tall slender pointed protrusion at the end, 360.0 degrees around the flat bottom edge.",hat_shaped_angled_frustum_with_flared_base,auto_23935,360.0
+02929_index_56/step34,1,"A valve-cap-like solid with a stepped cylindrical body connected to a large slanted flange at one end via a stepped notch, and a tapering shaft at the other end featuring multiple concentric segments and a small top extrusion, formed by revolving a profile composed of a wide angled base, several stacked rectangular sections, and a progressively narrowing extension, 360.0 degrees around the longest edge.",valve_cap_shaft_step,auto_23935,360.0
+02929_index_56/step4,1,A square prism extruded from a square,square,auto_54652,
+02929_index_56/step5,1,A square prism extruded from a square,square,auto_54652,
+02929_index_56/step6,1,"A solid extruded from a sketch combining a central rectangular body with two large semicircular bulges on the top and bottom edges, and slightly curved side edges.",unknown,model_4583,
+02929_index_56/step7,1,"A cylindrical solid with a smooth wide upper section and a multi-grooved stepped base, featuring a series of narrow concentric grooves of varying widths. The shape is formed by revolving a sketch composed of a tall vertical rectangle connected to multiple stacked rectangular recesses near the base, 360.0 degrees around the long horizontal edge at the bottom.",grooved_base_cylinder_with_plain_top,auto_23935,360.0
+02929_index_56/step8,1,"A cylindrical shell with internal geometric features, formed by extruding a complex polygonal ring with multiple indentations.",unknown,model_4583,
+02929_index_56/step9,1,"A short cylindrical solid with a small flare at one end, formed by revolving a short vertical rectangle with a tiny sharp protrusion at one short edge, 360.0 degrees around the opposite short edge.",short_cylinder_with_end_flare,auto_23935,360.0
+02997_index_4/step0,1,"A three-quarter conical base cylinder featuring a sharp top edge and a smooth cylindrical surface, formed by revolving a profile composed of a tall vertical rectangle with a triangular bottom extension and a chamfered bottom corner, 270 degrees around the long straight edge opposite the extension.",unknown,model_index_1494,270.0
+02997_index_4/step1,1,A thin cross-shaped plate formed by extruding a closed sketch composed of two intersecting rectangles.,unknown,model_4583,
+02997_index_4/step2,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+03170_index_7/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+03170_index_7/step2,1,A conical frustum formed by revolving a right trapezoid 360.0 degrees around an axis coinciding with its right-angle leg,right_trapezoid_aligned_right_leg,auto_23935,360.0
+03170_index_7/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+03170_index_7/step4,1,A cylinder extruded from a circle,cylinder,auto_54652,
+03172_index_3/step0,1,"A solid with a wide top flange, a narrow central section, and a broader base formed by revolving a stepped profile with a rectangular base and an extending L-shaped notch on one side 360.0 degrees around the edge opposite the notch.",,model_1494,360.0
+03172_index_3/step2,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+03210_index_3/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+03210_index_3/step2,1,A cylinder extruded from a circle,cylinder,auto_54652,
+03223_index_1/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+03223_index_1/step1,1,A long thin rectangular block with rounded ends formed by extruding a rectangle with curved edges.,,model_4583,
+03223_index_1/step2,2,A cylinder extruded from a circle,cylinder,auto_54652,
+03223_index_1/step3,1,A prism extruded from a capsule-like profile,perpendicular_capsule,auto_54652,
+03435_index_5/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+03435_index_5/step2,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+03458_index_2/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+03458_index_2/step1,1,A cylinder extruded from a circle,cylinder,auto_54652,
+03732_index_2/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+03732_index_2/step1,1,A cylinder extruded from a circle,cylinder,auto_54652,
+03810_index_3/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+03810_index_3/step1,2,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+03810_index_3/step2,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+03810_index_3/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+03853_index_1/step0,1,"A long cylindrical rod formed by revolving a slender rectangle, 360.0 degrees around one of its long edges.",cylinder_from_rectangle_long_edge,auto_23935,360.0
+03853_index_1/step1,1,A cylinder extruded from a circle,cylinder,auto_54652,
+03963_index_1/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+03963_index_1/step1,1,A cylinder extruded from a circle,cylinder,auto_54652,
+04064_index_5/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+04064_index_5/step1,1,A cylinder extruded from a circle,cylinder,auto_54652,
+04064_index_5/step2,2,A cylinder extruded from a circle,cylinder,auto_54652,
+04064_index_5/step3,4,A cylinder extruded from a circle,cylinder,auto_54652,
+04076_index_1/step0,1,A rounded cross-shaped 3D model with four symmetric rectangular notches formed by extruding a sketch composed of a central circle with four equally spaced outward straight extensions.,,model_4583,
+04188_index_3/step0,1,"A cylindrical solid with a flat base, formed by revolving a sketch composed of a long vertical rectangle joined to a slanted triangular foot, 360.0 degrees around the longest straight edge.",,model_1494,360.0
+04188_index_3/step1,1,"A solid composed of a cylinder and a cone, formed by revolving a right trapezoid 360.0 degrees around its bottom base",right_trapezoid_bot_aligned,auto_23935,360.0
+04284_index_2/step0,1,An elongated hexagonal plate with circular holes at each end formed by extruding a sketch composed of an elongated hexagonal profile and two circles on opposite ends.,,auto_1698,
+04284_index_2/step1,1,"A short cylindrical solid with a central through-hole, formed by extruding a sketch composed of two concentric circles.",short_cylinder_with_center_hole,auto_1698,
+04316_index_3/step0,1,A tall open-ended rectangular channel formed by extruding two parallel lines connected by short perpendicular lines at one end.,,model_4583,
+04316_index_3/step1,1,A cylinder extruded from a circle,cylinder,auto_54652,
+04316_index_3/step2,2,A cylinder extruded from a circle,cylinder,auto_54652,
+04316_index_3/step3,2,A cylinder extruded from a circle,cylinder,auto_54652,
+04457_index_4/step0,1,"A short cylinder with a large concentric stepped through hole featuring a big step at one end and a small rectangular groove near the midsection, formed by revolving a stepped profile composed of a tall rectangle with a small rectangular notch along one long side and a larger rectangular protrusion at the end of this side, 360.0 degrees around an axis parallel to the longest edge and positioned at the notched side.",short_cylinder_with_stepped_hole_and_mid_groove,auto_23935,360.0
+04457_index_4/step1,1,A ring-shaped solid formed by extruding a circular ring composed of two concentric circles.,concentric_circles_thin_ring,auto_1698,
+04457_index_4/step2,1,A washer-shaped solid formed by extruding a sketch composed of two concentric circles.,concentric_circles_washer_shaped_solid,auto_index_1698,
+04470_index_4/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+04470_index_4/step1,6,A cylinder extruded from a circle,cylinder,auto_54652,
+04470_index_4/step2,6,A cylinder extruded from a circle,cylinder,auto_54652,
+04470_index_4/step3,4,A prism extruded from a capsule-like profile,perpendicular_capsule,auto_54652,
+04479_index_5/step0,1,A rectangular prism extruded from a slender rectangle,slender_rectangle,auto_54652,
+04479_index_5/step1,2,A cylinder extruded from a circle,cylinder,auto_54652,
+04479_index_5/step2,6,A cylinder extruded from a circle,cylinder,auto_54652,
+04479_index_5/step3,8,A cylinder extruded from a circle,cylinder,auto_54652,
+04479_index_5/step4,1,A cylinder extruded from a circle,cylinder,auto_54652,
+04542_index_1/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+04627_index_6/step0,1,"A tapered wedge with two circular through holes, formed by extruding a sketch composed of a tapering outline and two internal circular profiles.",,auto_1698,
+04627_index_6/step1,1,A tapered solid formed by extruding a triangular sketch.,,model_4583,
+04627_index_6/step2,1,A cylinder extruded from a circle,cylinder,auto_54652,
+04627_index_6/step3,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+04760_index_2/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+04760_index_2/step1,1,A cylinder extruded from a circle,cylinder,auto_54652,
+04863_index_1/step0,1,A slender rectangular bar with four circular holes formed by extruding a sketch consisting of a rectangle with four circular cutouts.,,auto_1698,
+04863_index_1/step1,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+04863_index_1/step2,2,A rectangular prism extruded from a slender rectangle,slender_rectangle,auto_54652,
+04863_index_1/step3,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+04870_index_2/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+04870_index_2/step1,1,"A short cylindrical solid with a central through-hole, formed by extruding a sketch composed of two concentric circles.",short_cylinder_with_center_hole,auto_1698,
+04870_index_2/step2,1,A cylinder extruded from a circle,cylinder,auto_54652,
+04908_index_5/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+04908_index_5/step1,1,A cylinder extruded from a circle,cylinder,auto_54652,
+04908_index_5/step2,1,A cylinder extruded from a circle,cylinder,auto_54652,
+04908_index_5/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+04908_index_5/step4,2,"2 symmetric solids with curved sides formed by extruding sketches consisting of a large arc cut off by a straight line, arranged symmetrically across a vertical plane.",,model_4583,
+04911_index_3/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+04911_index_3/step1,1,A cylinder extruded from a circle,cylinder,auto_54652,
+04911_index_3/step3,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+04972_index_4/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+04972_index_4/step2,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+04972_index_4/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+04986_index_4/step0,1,A symmetrical block with various stepped and angled features formed by extruding a sketch composed of straight lines and angular profiles.,,model_4583,
+04986_index_4/step2,1,A cylinder extruded from a circle,cylinder,auto_54652,
+04986_index_4/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05011_index_4/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05011_index_4/step1,1,A square prism extruded from a square,square,auto_54652,
+05011_index_4/step2,1,A square prism extruded from a square,square,auto_54652,
+05011_index_4/step3,1,A cylindrical tube formed by extruding a circular ring composed of two concentric circles.,cylindrical_tube,auto_1698,
+05015_index_2/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05015_index_2/step2,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05015_index_2/step4,2,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05020_index_7/step0,1,"A long prismatic body with a small rectangular protrusion on one side, formed by extruding a sketch composed of a tall rectangle with a small rectangular notch.",,model_4583,
+05020_index_7/step1,2,A prism extruded from a capsule-like profile,perpendicular_capsule,auto_54652,
+05020_index_7/step3,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05020_index_7/step5,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05020_index_7/step6,4,A cylinder extruded from a circle,cylinder,auto_54652,
+05029_index_3/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05029_index_3/step1,3,A cylinder extruded from a circle,cylinder,auto_54652,
+05029_index_3/step10,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05029_index_3/step11,2,A cylinder extruded from a circle,cylinder,auto_54652,
+05029_index_3/step12,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05029_index_3/step13,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05029_index_3/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05029_index_3/step4,2,A triangular prism extruded from a right triangle,right_triangle,auto_54652,
+05029_index_3/step5,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05029_index_3/step6,2,A cylinder extruded from a circle,cylinder,auto_54652,
+05029_index_3/step7,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05029_index_3/step8,4,A cylinder extruded from a circle,cylinder,auto_54652,
+05029_index_3/step9,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05040_index_11/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05040_index_11/step1,1,"A square block with a circular hole at each corner, formed by extruding a sketch composed of a square outer profile with four circular inner profiles positioned at the corners.",unknown,auto_1698,
+05040_index_11/step2,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05040_index_11/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05040_index_11/step4,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05040_index_11/step6,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05111_index_9/step0,1,A square prism extruded from a square,square,auto_54652,
+05111_index_9/step1,4,A square prism extruded from a square,square,auto_54652,
+05111_index_9/step2,4,A cylinder extruded from a circle,cylinder,auto_54652,
+05111_index_9/step3,4,A cylinder extruded from a circle,cylinder,auto_54652,
+05111_index_9/step4,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05111_index_9/step5,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05125_index_7/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05125_index_7/step1,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05125_index_7/step2,1,A cylindrical tube formed by extruding a circular ring composed of two concentric circles.,cylindrical_tube,auto_index_1698,
+05125_index_7/step3,1,"A cylindrical solid with a central through-hole, formed by extruding a sketch composed of two concentric circles.",cylinder_with_center_hole,auto_1698,
+05125_index_7/step4,2,A cylinder extruded from a circle,cylinder,auto_54652,
+05141_index_6/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05141_index_6/step1,2,A cylinder extruded from a circle,cylinder,auto_54652,
+05141_index_6/step2,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05141_index_6/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05141_index_6/step4,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05176_index_4/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05176_index_4/step1,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05176_index_4/step2,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05185_index_3/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05185_index_3/step1,2,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05185_index_3/step2,2,A cylinder extruded from a circle,cylinder,auto_54652,
+05185_index_3/step3,2,A cylinder extruded from a circle,cylinder,auto_54652,
+05234_index_2/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05234_index_2/step1,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05234_index_2/step2,1,A solid with a star-shaped cross-section formed by extruding a sketch consisting of alternating straight and concave arc segments arranged in a hexagonal pattern.,unknown,model_4583,
+05237_index_10/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05237_index_10/step1,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05237_index_10/step2,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05237_index_10/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05237_index_10/step4,1,A solid with a star-shaped cross-section formed by extruding a sketch consisting of alternating straight and concave arc segments arranged in a hexagonal pattern.,unknown,model_4583,
+05237_index_10/step5,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05252_index_3/step0,1,"A solid resembling a cone with a rounded base, formed by extruding a sketch composed of a large arc at one end tapering to a point.",,model_4583,
+05252_index_3/step1,1,A rectangular prism extruded from a slender rectangle,slender_rectangle,auto_54652,
+05252_index_3/step2,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05255_index_2/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05255_index_2/step1,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05255_index_2/step2,1,A rectangular prism extruded from a slender rectangle,slender_rectangle,auto_54652,
+05255_index_2/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05255_index_2/step4,2,A cylinder extruded from a circle,cylinder,auto_54652,
+05255_index_2/step5,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05288_index_2/step0,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+05288_index_2/step1,1,"""A simple cylindrical rod with a consistent diameter formed by revolving a long rectangle with a horizontal offset near the end, 360.0 degrees around the longest vertical edge.""",,model_1494,360.0
+05300_index_11/step0,1,A vertically oriented L-shaped block with a large circular protrusion at one end formed by extruding a closed sketch consisting of perpendicular straight lines and a semicircular arc.,,model_4583,
+05300_index_11/step1,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05300_index_11/step2,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05300_index_11/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05300_index_11/step5,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05300_index_11/step6,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05319_index_9/step0,1,"A circular ring with a keyhole-shaped cutout, formed by extruding a sketch composed of a large outer circle with a keyhole-shaped inner profile.",,auto_1698,
+05319_index_9/step2,39,"39 wedge-shaped solids formed by extruding a sketch consisting of a trapezoid with inward-curved sides, arranged in a circular pattern.",,model_4583,
+05319_index_9/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05319_index_9/step4,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05319_index_9/step5,1,A cylindrical block with an extended tab formed by extruding a circular sketch with a protruding rectangular segment.,unknown,model_4583,
+05334_index_3/step0,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+05334_index_3/step1,1,"A cylindrical rod with a chamfered end formed by revolving a sketch composed of a long vertical rectangle with a chamfer on one end, 360.0 degrees around the longest vertical edge.",,model_1494,360.0
+05334_index_3/step2,1,"A cylindrical ring with a concentric through hole and a large chamfered inner edge at one end, formed by revolving a rectangle with one beveled corner, 360.0 degrees around an axis parallel to the long edge and positioned on the side of the beveled corner.",ring_with_one_chamfered_edge,auto_23935,360.0
+05369_index_6/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05369_index_6/step2,1,A tapered trapezoidal solid formed by extruding a sketch composed of two straight lines connected by two curved lines.,,model_4583,
+05369_index_6/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05369_index_6/step4,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05371_index_4/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05371_index_4/step1,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05371_index_4/step2,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05371_index_4/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05374_index_1/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05374_index_1/step1,1,"A circular plate with a small central through-hole, formed by extruding two concentric circles with a large difference in radii.",circular_plate_with_small_center_hole,auto_1698,
+05374_index_1/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05374_index_1/step4,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05378_index_10/step0,1,A cylindrical ring formed by revolving a rectangle 360.0 degrees around an axis parallel to its short edge.,ring_from_rectangle_short,auto_23935,360.0
+05378_index_10/step1,1,A closed solid sphere formed by revolving a semicircular sketch 360 degrees around an axis that is aligned with the diameter,semicircle_sphere,auto_23935,360.0
+05378_index_10/step2,2,"A pair of concentric thin-walled cylindrical rings with a shared central through hole, formed by revolving two rectangular profiles 360.0 degrees around axes parallel to their long edges, respectively.",double_concentric_thin_walled_rings,auto_23935,360.0|360.0
+05378_index_10/step3,1,A quarter-spherical solid formed by revolving a semicircular sketch 90 degrees around an axis that is aligned with the diameter,semicircle_sphere,auto_23935,90.0
+05378_index_10/step4,1,"""A cylindrical solid featuring a concave groove around its midsection formed by revolving a rectangular sketch with a concave arc on one long edge, 360.0 degrees around an axis parallel to the longest edge opposite from the arc.""",,line_arc_mixed,360.0
+05378_index_10/step5,1,"A ring-shaped solid with a concave groove along its outer wall, formed by revolving a rectangular sketch with a concave arc on one long edge 360.0 degrees around an axis parallel to the long edge and located on the opposite side to the arc.",right_a3l5_ring_not_opposite,auto_23935,360.0
+05378_index_10/step6,1,A cylindrical ring formed by revolving a slender rectangle 360.0 degrees around an axis parallel to its short edge.,ring_from_rectangle_short,auto_23935,360.0
+05386_index_11/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05386_index_11/step2,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05386_index_11/step3,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05386_index_11/step4,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05386_index_11/step5,1,A prism extruded from a rectangle with one semicircular end,semicircular_rectangle,auto_54652,
+05386_index_11/step6,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05386_index_11/step8,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05448_index_1/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05448_index_1/step1,2,A ring-shaped solid formed by extruding a circular ring composed of two concentric circles.,concentric_circles_thin_ring,auto_1698,
+05448_index_1/step2,16,A cylinder extruded from a circle,cylinder,auto_54652,
+05448_index_1/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+05448_index_1/step4,1,"A short cylindrical solid with a central through-hole, formed by extruding a sketch composed of two concentric circles.",short_cylinder_with_center_hole,auto_index_1698,
+05467_index_10/step0,1,A rectangular prism extruded from a slender rectangle,slender_rectangle,auto_54652,
+05467_index_10/step1,1,A rectangular prism extruded from a slender rectangle,slender_rectangle,auto_54652,
+05467_index_10/step2,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05467_index_10/step3,1,A rectangular prism extruded from a slender rectangle,slender_rectangle,auto_54652,
+05467_index_10/step4,1,A rectangular prism extruded from a slender rectangle,slender_rectangle,auto_54652,
+05467_index_10/step5,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05467_index_10/step6,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05467_index_10/step8,1,A square prism extruded from a square,square,auto_54652,
+05521_index_4/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05521_index_4/step1,1,"A long rectangular plate with a small triangular protrusion on one end, formed by extruding a sketch composed of a rectangle with a triangular extension at one corner.",,model_4583,
+05521_index_4/step2,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05521_index_4/step3,1,A triangular prism extruded from a right triangle,right_triangle,auto_54652,
+05522_index_3/step0,1,A triangular prism formed by extruding a right-angled triangular sketch.,,model_4583,
+05522_index_3/step1,1,A right trapezoidal prism extruded from a slender right trapezoid,slender_right_trapezoid,auto_54652,
+05522_index_3/step2,1,A right trapezoidal prism extruded from a slender right trapezoid,slender_right_trapezoid,auto_54652,
+05522_index_3/step3,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+05522_index_3/step4,2,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+06551_index_2/step0,1,"A rectangular bar with two circular through holes symmetrically placed along its length, formed by extruding a rectangular profile with two internal circular contours.",,auto_1698,
+06724_index_2/step0,1,A diamond-shaped wedge with a tapered edge formed by extruding a sketch composed of a stepped L-shape.,,model_4583,
+06724_index_2/step1,2,A cylinder extruded from a circle,cylinder,auto_54652,
+06971_index_1/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+06971_index_1/step1,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+07050_index_2/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+07050_index_2/step1,2,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+07685_index_2/step0,1,A right-angled solid bracket formed by extruding an L-shaped sketch.,,model_4583,
+07685_index_2/step1,1,A prism extruded from a capsule-like profile,perpendicular_capsule,auto_54652,
+07879_index_1/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+07968_index_2/step0,1,"A half two-level coaxial cylindrical part with a filleted transition between the larger and smaller segments. The larger cylinder features a stepped circular hole at the top, while the smaller cylinder has a thin recessed base with a slanted inner wall. The shape is formed by revolving a sketch composed of a large rectangle with an inner groove at the base, a thin rectangular extension along one long edge, and detailed fillets and chamfers, rotated 180.0 degrees around the opposite long edge.",two_step_cylinder_with_top_hole_and_bottom_recess,auto_23935,180.0
+07968_index_2/step1,1,A cylindrical gear-like solid formed by extruding a circular sketch with evenly spaced rectangular protrusions.,,model_4583,
+08133_index_3/step0,1,A hollow rounded square tube formed by extruding a sketch with a larger rounded square outer profile and a smaller concentric rounded square inner profile.,,auto_1698,
+08133_index_3/step1,1,A rounded square ring formed by extruding a sketch consisting of a rounded square with a concentric circular cutout.,,auto_1698,
+08358_index_2/step0,1,"A quarter-cylinder solid with a chamfered edge and a groove on the flat face, formed by revolving a rectangular sketch with a small semicircular cut on one edge and a chamfered opposite end, 90.0 degrees around the longer edge opposite the cut.",,line_arc_mixed,90.0
+08358_index_2/step1,1,A cylinder extruded from a circle,cylinder,auto_54652,
+08657_index_4/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+08657_index_4/step1,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+08715_index_3/step0,1,"A cylindrical solid with a central through-hole, formed by extruding a sketch composed of two concentric circles.",cylinder_with_center_hole,auto_1698,
+08715_index_3/step1,1,"A block with a central cylindrical cutout and four circular holes at the corners, formed by extruding a sketch composed of a large central circle and four smaller circles within a rounded square profile.",,auto_1698,
+08862_index_4/step0,1,A C-shaped solid formed by extruding a sketch composed entirely of straight lines.,,model_4583,
+08862_index_4/step1,2,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09241_index_1/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+09547_index_12/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09547_index_12/step1,2,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09547_index_12/step10,2,A cylinder extruded from a circle,cylinder,auto_54652,
+09547_index_12/step11,6,A cylinder extruded from a circle,cylinder,auto_54652,
+09547_index_12/step2,4,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09547_index_12/step3,2,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09547_index_12/step4,2,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09547_index_12/step6,4,A cylinder extruded from a circle,cylinder,auto_54652,
+09547_index_12/step7,4,A cylinder extruded from a circle,cylinder,auto_54652,
+09547_index_12/step8,2,A cylinder extruded from a circle,cylinder,auto_54652,
+09547_index_12/step9,4,A cylinder extruded from a circle,cylinder,auto_54652,
+09563_index_8/step0,1,A vertical plate with a triangular notch formed by extruding a rectangular sketch with a diagonal cut.,,model_4583,
+09563_index_8/step2,1,A rectangular prism extruded from a slender rectangle,slender_rectangle,auto_54652,
+09563_index_8/step3,1,A rectangular prism extruded from a slender rectangle,slender_rectangle,auto_54652,
+09563_index_8/step4,1,A rectangular prism extruded from a slender rectangle,slender_rectangle,auto_54652,
+09563_index_8/step5,1,"A solid with a series of evenly spaced, rounded protrusions along one side formed by extruding a vertical sketch with a sawtooth pattern of semi-circles and straight lines.",unknown,model_4583,
+09563_index_8/step6,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09563_index_8/step7,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09563_index_8/step8,1,"A solid with a series of evenly spaced, rounded protrusions along one side formed by extruding a vertical sketch with a sawtooth pattern of semi-circles and straight lines.",unknown,model_4583,
+09563_index_8/step9,1,A cylinder extruded from a circle,cylinder,auto_54652,
+09576_index_9/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09576_index_9/step1,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+09576_index_9/step2,1,A cylinder extruded from a circle,cylinder,auto_54652,
+09576_index_9/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+09576_index_9/step4,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+09576_index_9/step5,1,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+09576_index_9/step6,1,A cylinder extruded from a circle,cylinder,auto_54652,
+09576_index_9/step7,1,A cylinder extruded from a circle,cylinder,auto_54652,
+09576_index_9/step8,1,A cylinder extruded from a circle,cylinder,auto_54652,
+09576_index_9/step9,2,A cylinder extruded from a circle,cylinder,auto_54652,
+09579_index_31/step0,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09579_index_31/step1,1,A prismatic model with stepped and notched edges formed by extruding a vertically elongated zigzag-edged sketch.,unknown,model_4583,
+09579_index_31/step10,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09579_index_31/step11,1,"A prismatic model composed of an L-shaped body, formed by extruding an L-shaped sketch.",unknown,model_4583,
+09579_index_31/step12,4,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+09579_index_31/step13,1,A rectangular prism extruded from a slender rectangle,slender_rectangle,auto_54652,
+09579_index_31/step14,4,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+09579_index_31/step15,4,A cylinder extruded from a circle,cylinder,auto_54652,
+09579_index_31/step2,1,A rectangular block with two parallel indents formed by extruding an H-shaped sketch.,unknown,model_4583,
+09579_index_31/step3,2,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09579_index_31/step4,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09579_index_31/step5,1,"A complex plate with a large circular through-hole near one end and a notch on the opposite end, formed by extruding a sketch composed of a circular inner profile within a larger arc-shaped outer contour with straight lines extending from the ends of the arc.",unknown,auto_1698,
+09579_index_31/step6,4,A cylinder extruded from a circle,cylinder,auto_54652,
+09579_index_31/step7,8,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+09579_index_31/step8,4,A hexagonal prism extruded from a regular 6-gon,regular_6_gon,auto_54652,
+09579_index_31/step9,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09582_index_5/step0,1,A cylinder extruded from a circle,cylinder,auto_54652,
+09582_index_5/step1,1,A square prism extruded from a square,square,auto_54652,
+09582_index_5/step2,1,A square prism extruded from a square,square,auto_54652,
+09582_index_5/step3,1,A cylinder extruded from a circle,cylinder,auto_54652,
+09582_index_5/step4,1,A cylinder extruded from a circle,cylinder,auto_54652,
+09615_index_27/step0,1,A tall rectangular block with one filleted corner formed by extruding a rectangle with one rounded corner.,,model_4583,
+09615_index_27/step1,1,A right trapezoidal prism extruded from a right trapezoid,right_trapezoid,auto_54652,
+09615_index_27/step10,1,A complex block with a protruding angular feature at the bottom formed by extruding a vertical profile with a stepped and angled extension at the base.,unknown,model_4583,
+09615_index_27/step11,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09615_index_27/step12,4,A cylinder extruded from a circle,cylinder,auto_54652,
+09615_index_27/step14,22,A cylinder extruded from a circle,cylinder,auto_54652,
+09615_index_27/step15,1,A cylinder extruded from a circle,cylinder,auto_54652,
+09615_index_27/step16,1,A short cylindrical shell formed by extruding a circular ring composed of two concentric circles with similar radii.,short_cylindrical_shell,auto_index_1698,
+09615_index_27/step17,3,A cylinder extruded from a circle,cylinder,auto_54652,
+09615_index_27/step19,1,A T-shaped block with extended flange-like ends formed by extruding a T-shaped sketch with perpendicular extensions.,unknown,model_4583,
+09615_index_27/step2,1,A right trapezoidal prism extruded from a right trapezoid,right_trapezoid,auto_54652,
+09615_index_27/step20,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09615_index_27/step21,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09615_index_27/step3,2,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09615_index_27/step4,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09615_index_27/step5,6,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09615_index_27/step6,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09615_index_27/step7,1,A parallelogram prism extruded from a parallelogram,parallelogram,auto_54652,
+09615_index_27/step8,2,"A rounded rectangular plate with a central rectangular slot and two vertically aligned capsule-shaped slots on one side, formed by extruding a sketch composed of a rounded rectangle with a central rectangular inner profile and two capsule-shaped inner profiles.",unknown,auto_1698,
+09615_index_27/step9,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09619_index_21/step0,1,A vertical plate with a triangular notch formed by extruding a rectangular sketch with a diagonal cut.,,model_4583,
+09619_index_21/step10,1,A cylinder extruded from a circle,cylinder,auto_54652,
+09619_index_21/step11,1,A cylinder extruded from a circle,cylinder,auto_54652,
+09619_index_21/step12,1,A triangular prism extruded from a right triangle,right_triangle,auto_54652,
+09619_index_21/step13,1,A cylinder extruded from a circle,cylinder,auto_54652,
+09619_index_21/step14,1,A cylinder extruded from a circle,cylinder,auto_54652,
+09619_index_21/step16,1,"A block with a stepped profile and one rounded edge formed by extruding a sketch with perpendicular and parallel lines, some connected by arcs.",unknown,model_4583,
+09619_index_21/step2,1,A rectangular prism extruded from a slender rectangle,slender_rectangle,auto_54652,
+09619_index_21/step3,1,A rectangular prism extruded from a slender rectangle,slender_rectangle,auto_54652,
+09619_index_21/step4,1,A rectangular prism extruded from a slender rectangle,slender_rectangle,auto_54652,
+09619_index_21/step5,1,"A solid with a series of evenly spaced, rounded protrusions along one side formed by extruding a vertical sketch with a sawtooth pattern of semi-circles and straight lines.",unknown,model_4583,
+09619_index_21/step6,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09619_index_21/step7,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09619_index_21/step8,1,A rectangular prism extruded from a rectangle,rectangle,auto_54652,
+09619_index_21/step9,1,"A solid with a series of evenly spaced, rounded protrusions along one side formed by extruding a vertical sketch with a sawtooth pattern of semi-circles and straight lines.",,model_4583,

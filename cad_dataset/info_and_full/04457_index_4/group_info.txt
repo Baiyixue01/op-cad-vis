@@ -1,0 +1,4 @@
+step0: [{0: 'Sketch-Revolve pair 0'}]
+step1: [{1: 'Sketch-Extrude pair 1'}]
+step2: [{2: 'Sketch-Extrude pair 2'}]
+step3: [{3: 'Chamfer 3'}]

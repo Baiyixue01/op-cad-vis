@@ -1,0 +1,258 @@
+[
+  {
+    "Sketch-Extrude pair 0": {
+      "origin": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 1,
+      "type": 0,
+      "extent_one": 0.025,
+      "extent_two": -0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              0.0,
+              0.0
+            ],
+            "radius": 0.00475
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Chamfer 1": {
+      "edge": [
+        [
+          -0.004750000000000001,
+          0.0,
+          0.0
+        ]
+      ],
+      "distance_one": 0.0005,
+      "distance_two": 0.0005,
+      "chamfer_type": 0
+    }
+  },
+  {
+    "Sketch-Revolve pair 2": {
+      "origin": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "operation": 1,
+      "merge": true,
+      "axis_start": [
+        0.0,
+        0.025,
+        0.0
+      ],
+      "axis_end": [
+        0.0,
+        0.045,
+        0.0
+      ],
+      "angle": 360.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Line",
+            "start": [
+              -0.004750000000000006,
+              0.025
+            ],
+            "end": [
+              0.0,
+              0.025
+            ]
+          },
+          {
+            "type": "Line",
+            "start": [
+              0.0,
+              0.025
+            ],
+            "end": [
+              0.0,
+              0.045
+            ]
+          },
+          {
+            "type": "Line",
+            "start": [
+              0.0,
+              0.045
+            ],
+            "end": [
+              -0.00325,
+              0.045
+            ]
+          },
+          {
+            "type": "Line",
+            "start": [
+              -0.00325,
+              0.045
+            ],
+            "end": [
+              -0.004750000000000006,
+              0.025
+            ]
+          }
+        ]
+      },
+      "flip": false
+    }
+  },
+  {
+    "Sketch-Extrude pair 3": {
+      "origin": [
+        -0.0,
+        0.045,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 1,
+      "type": 0,
+      "extent_one": 0.00033562537018937307,
+      "extent_two": -0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              0.0,
+              0.0
+            ],
+            "radius": 0.002
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Sketch-Extrude pair 4": {
+      "origin": [
+        -0.0,
+        0.04533562537018937,
+        -0.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "x_axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y_axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "operation": 1,
+      "type": 0,
+      "extent_one": 0.0055,
+      "extent_two": -0.0,
+      "Profile": {
+        "loop0": [
+          {
+            "type": "Circle",
+            "center": [
+              0.0,
+              0.0
+            ],
+            "radius": 0.0025
+          }
+        ]
+      },
+      "isreversed": false,
+      "flip": false
+    }
+  },
+  {
+    "Chamfer 5": {
+      "edge": [
+        [
+          0.0025000000000000005,
+          0.05083562537018937,
+          0.0
+        ]
+      ],
+      "distance_one": 0.0005,
+      "distance_two": 0.0005,
+      "chamfer_type": 0
+    }
+  },
+  {
+    "properties": {
+      "bounding_box": {
+        "max_point": {
+          "z": 0.004750000000000001,
+          "x": 0.004750000000000001,
+          "y": 0.05083562537018937
+        },
+        "min_point": {
+          "z": -0.004750000000000001,
+          "x": -0.004750000000000001,
+          "y": 0.0
+        }
+      }
+    }
+  }
+]
